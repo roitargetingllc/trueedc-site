@@ -795,5 +795,78 @@
    "best-edc-gifts-2026",
    "gear/watches"
   ]
+ },
+ {
+  "slug": "edc-for-fishing",
+  "title": "EDC for Fishing: What to Carry on the Water",
+  "seo_title": "EDC for Fishing: Pliers, Knife and Light to Carry on the Water | True EDC",
+  "description": "A small everyday carry for anglers: belt-carried fishing pliers, a stainless pocket knife, a keychain light and a watch that doesn't mind getting wet.",
+  "date": "2026-12-02",
+  "tag": "Outdoors",
+  "answer": "For fishing, carry a pair of fishing pliers on your belt, a small stainless knife, a keychain light for dawn and dusk, and a water-resistant watch. The pliers do the most work: they pull hooks, open split rings and cut braid, which pocket multitools struggle with.",
+  "sections": [
+   {
+    "h2": "On the belt: fishing pliers",
+    "paras": [
+     "Dedicated fishing pliers have long, thin jaws for reaching a hook in a fish's mouth and hard cutters for braided line, which can chew up ordinary scissors. A sheath and lanyard keep them on you instead of at the bottom of the tackle box."
+    ],
+    "products": [
+     "piscifun-aluminum-fishing-pliers"
+    ]
+   },
+   {
+    "h2": "In the pocket: a multitool for everything else",
+    "paras": [
+     "Fishing pliers are single-minded. A compact multitool covers the rest: a blade, scissors for mono and small repairs on the boat or bank. See [which Leatherman to buy](/blog/which-leatherman-to-buy/) if you want to compare."
+    ],
+    "products": [
+     "leatherman-wingman"
+    ]
+   },
+   {
+    "h2": "A plain stainless knife",
+    "paras": [
+     "For cutting bait, rope or a sandwich, a simple folder with a stainless blade is easy to clean and hard to ruin. Rinse and dry it after salt water."
+    ],
+    "products": [
+     "opinel-no8-inox"
+    ]
+   },
+   {
+    "h2": "Light and time for early starts",
+    "paras": [
+     "The best bite is often at first and last light. A clip-on light lets you tie knots in the dark, and a water-resistant watch keeps track of tides and the drive home."
+    ],
+    "products": [
+     "nitecore-thumb",
+     "gshock-dw5600ue"
+    ]
+   },
+   {
+    "h2": "Keeping it simple",
+    "paras": [
+     "Everything here fits on a belt and in two pockets. Rinse your gear in fresh water after a day on the salt, and you won't need to replace it often."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need fishing pliers if I have a multitool?",
+    "a": "It helps. Fishing pliers have longer, thinner jaws for unhooking fish and cutters made for braided line, while most multitool pliers are short and blunt."
+   },
+   {
+    "q": "What knife is good for fishing?",
+    "a": "Any simple knife with a stainless blade that's easy to rinse and dry. A folding knife covers bait and line; a fillet knife is for cleaning fish."
+   },
+   {
+    "q": "How do I keep fishing tools from rusting?",
+    "a": "Rinse them in fresh water after use, dry them, and add a drop of oil to pivots now and then, especially after salt water."
+   }
+  ],
+  "related": [
+   "best-pocket-multitool",
+   "gifts-for-hikers-and-campers",
+   "gear/multitools"
+  ]
  }
 ]

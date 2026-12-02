@@ -666,5 +666,31 @@
   "image_license": "CC BY-SA 2.0",
   "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "image_note": "Cropped."
+ },
+ {
+  "id": "piscifun-aluminum-fishing-pliers",
+  "name": "Piscifun III Aluminum Fishing Pliers",
+  "brand": "Piscifun",
+  "category": "Multitool",
+  "price": 21.99,
+  "checked": "2026-12-02",
+  "facts": [
+   "Aluminum handles, coated stainless jaws",
+   "Replaceable tungsten carbide braid cutters",
+   "Nylon belt sheath and coiled lanyard included"
+  ],
+  "pitch": "Light, spring-loaded pliers for anyone who fishes. The jaws pull hooks and open split rings, the cutters go through braid, and the sheath rides on a belt so they're on you, not lost in the tackle box.",
+  "image": "https://www.piscifun.com/cdn/shop/files/fishing-pliers-_5.jpg?v=1688105816",
+  "image_page": "https://www.piscifun.com/products/piscifun-aluminum-fishing-pliers-braid-cutters-1",
+  "image_author": "Piscifun",
+  "image_license": "brand photo",
+  "image_fit": "contain",
+  "store": {
+   "name": "Piscifun",
+   "awin_mid": 89509,
+   "url": "https://www.piscifun.com/products/piscifun-aluminum-fishing-pliers-braid-cutters-1",
+   "price": 21.99,
+   "checked": "2026-12-02"
+  }
  }
 ]

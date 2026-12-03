@@ -364,7 +364,8 @@ def product_card(p, top=False, show_tier=True):
     chips = f'<span class="chip c">{esc(p["category"])}</span>'
     if show_tier: chips += f'<span class="chip t">{esc(tier_label(p["price"]))}</span>'
     if top: chips += '<span class="chip top">Top pick</span>'
-    return f"""<article class="card" id="{esc(p['id'])}">
+    alias = "".join(f'<span id="{esc(a)}"></span>' for a in p.get("old_ids", []))  # keeps old pin links landing on the swap
+    return f"""<article class="card" id="{esc(p['id'])}">{alias}
 <div class="plate">{plate_art(p)}{chips}</div>
 <div class="body">
 {photo_credit(p)}<div class="brand-line">{esc(p['brand'])}</div>

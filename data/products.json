@@ -224,8 +224,8 @@
   "brand": "Opinel",
   "category": "Knife",
   "asin": "B000UGYWTO",
-  "price": 17.67,
-  "checked": "2026-11-22",
+  "price": 19.1,
+  "checked": "2026-12-03",
   "facts": [
    "3.3 inch Sandvik 12C27 stainless blade",
    "Beech wood handle",
@@ -241,29 +241,32 @@
   "image_fit": "contain"
  },
  {
-  "id": "sencut-mims",
-  "name": "SENCUT Mims",
+  "id": "sencut-tauron",
+  "old_ids": [
+   "sencut-mims"
+  ],
+  "name": "SENCUT Tauron",
   "brand": "SENCUT",
   "category": "Knife",
-  "price": 38.25,
-  "checked": "2026-11-22",
+  "price": 34.88,
+  "checked": "2026-12-03",
   "facts": [
-   "3.48 inch 9Cr18MoV stainless blade",
-   "Natural G10 handle",
-   "Flipper opening, liner lock"
+   "3.48 inch D2 steel blade, stonewashed",
+   "Black G10 handle",
+   "Flipper or thumb stud, ball-bearing pivot, liner lock"
   ],
-  "pitch": "A full-size folder with a grippy G10 handle and a stainless blade, for camping, yard work and a lot of cardboard.",
-  "image": "https://cdn.shopify.com/s/files/1/0477/0968/3874/products/sencut-mims-flipper-knife-natural-g10-handle-348-satin-finished-9cr18mov-blade-s21013-2-385005.jpg?v=1681314409",
-  "image_page": "https://www.sencut.com/products/sencut-mims-s21013-2",
+  "pitch": "A full-size folder with a grippy G10 handle and a hard-wearing D2 blade, for camping, yard work and a lot of cardboard.",
+  "image": "https://www.sencut.com/cdn/shop/files/sencut-tauron-flipper-thumb-stud-knife-black-g10-handle-348-stonewashed-d2-blade-s25060-1-sencut-5926045_1024x.jpg?v=1767690010",
+  "image_page": "https://www.sencut.com/products/sencut-tauron-s25060-1",
   "image_author": "SENCUT",
   "image_license": "brand photo",
   "image_fit": "contain",
   "store": {
    "name": "SENCUT",
    "awin_mid": 51423,
-   "url": "https://www.sencut.com/products/sencut-mims-s21013-2",
-   "price": 38.25,
-   "checked": "2026-11-22"
+   "url": "https://www.sencut.com/products/sencut-tauron-s25060-1",
+   "price": 34.88,
+   "checked": "2026-12-03"
   }
  },
  {

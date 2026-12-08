@@ -563,15 +563,15 @@
  },
  {
   "id": "timex-expedition-scout",
-  "name": "Timex Expedition Scout 40mm",
+  "name": "Timex Expedition Scout 40mm (blue dial, green strap)",
   "brand": "Timex",
   "category": "Watch",
-  "asin": "B00HF49WWG",
-  "price": 75.0,
-  "checked": "2026-11-22",
+  "asin": "B0D138Q5PK",
+  "price": 38.19,
+  "checked": "2026-12-08",
   "facts": [
-   "40 mm case",
-   "Indiglo backlight",
+   "40 mm case, blue dial",
+   "Indiglo backlight, date window",
    "50 m water resistant, fabric strap"
   ],
   "pitch": "A plain field watch with hands, a date and a backlight. Easy to read at a glance and casual enough for every day.",
@@ -580,7 +580,7 @@
   "image_author": "Clyde94",
   "image_license": "CC BY-SA 4.0",
   "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "image_note": "Cropped."
+  "image_note": "Cropped. Dial and strap colors shown differ from the one linked."
  },
  {
   "id": "gshock-dw5600ue",

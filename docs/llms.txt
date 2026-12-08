@@ -25,18 +25,18 @@ True EDC is an independent site that picks everyday carry (EDC) gear by budget. 
 - [EDC for Fishing: What to Carry on the Water](https://trueedc.com/blog/edc-for-fishing/): For fishing, carry a pair of fishing pliers on your belt, a small stainless knife, a keychain light for dawn and dusk, and a water-resistant watch. The pliers do the most work: they pull hooks, open split rings and cut braid, which pocket multitools struggle with.
 
 ## Shop by budget
-- [Under $25](https://trueedc.com/budget/under-25/): Stocking stuffers and keychain upgrades.
-- [Under $50](https://trueedc.com/budget/under-50/): The sweet spot: real tools, real brands.
-- [Worth the splurge](https://trueedc.com/budget/splurge/): Buy once, carry for a decade.
+- [Under $25](https://trueedc.com/budget/under-25/): Everyday carry gear under $25: keychain tools, lights, pens and notebooks that make useful stocking stuffers and Secret Santa gifts.
+- [Under $50](https://trueedc.com/budget/under-50/): The sweet spot for everyday carry: real multitools, knives and lights from trusted brands, all under $50, with checked prices.
+- [Worth the splurge](https://trueedc.com/budget/splurge/): Everyday carry gear worth the splurge: full size multitools, premium lights and tough watches built to carry for a decade.
 
 ## Shop by gear
-- [All gear](https://trueedc.com/gear/): Every knife, light, multitool, pen, watch and clip we recommend, in one place, grouped by type and sorted by price.
-- [Knives](https://trueedc.com/gear/knives/): Folders that open clean and carry light.
-- [Flashlights](https://trueedc.com/gear/flashlights/): Keychain lights that beat a phone torch.
-- [Multitools](https://trueedc.com/gear/multitools/): Pliers, drivers and blades in one.
-- [Pens & notebooks](https://trueedc.com/gear/pens-notebooks/): Write it down. Anywhere, any weather.
-- [Watches](https://trueedc.com/gear/watches/): Tough, simple, always on the wrist.
-- [Keychain gear](https://trueedc.com/gear/keychain/): Clips and carabiners that sort your keys.
+- [All gear](https://trueedc.com/gear/): Every piece of everyday carry gear True EDC recommends, from keychain lights to full size multitools, with prices checked this month.
+- [Knives](https://trueedc.com/gear/knives/): Folding knives for everyday carry, from small keychain blades to full size folders, grouped by budget with checked prices.
+- [Flashlights](https://trueedc.com/gear/flashlights/): Keychain and pocket flashlights that beat a phone torch, sorted by budget from under $25 to splurge, with prices checked this month.
+- [Multitools](https://trueedc.com/gear/multitools/): Pocket multitools for everyday carry, from keychain size to full size Leathermans, grouped by budget with checked listings.
+- [Pens & notebooks](https://trueedc.com/gear/pens-notebooks/): Pocket pens and notebooks for everyday carry, with answers on writing in the rain and flying with pens.
+- [Watches](https://trueedc.com/gear/watches/): Tough, simple watches for everyday carry, from the Casio F-91W to solar G-Shocks, with a guide to straps and water resistance.
+- [Keychain gear](https://trueedc.com/gear/keychain/): Keychain clips and carabiners that sort your keys, plus simple alternatives to the split ring.
 
 ## Data
 - [All products as JSON](https://trueedc.com/products.json): names, brands, categories, budget tiers, facts and page links

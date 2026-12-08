@@ -27,7 +27,8 @@ def due(site, today=None):
     today = today or today_israel()
     base = site["base_url"].rstrip("/")
     return [{"id": it["id"], "title": it["title"], "desc": it["desc"], "link": it["link"], "image": base + it["image"]}
-            for it in json.loads(SCHEDULED.read_text()) if datetime.date.fromisoformat(it["release"]) <= today]
+            for it in json.loads(SCHEDULED.read_text())
+            if datetime.date.fromisoformat(it["release"]) <= today and not it.get("retired")]  # retired: names a removed product, or repeats a title
 
 def rss(site, items):
     dates = json.loads(DATES.read_text()) if DATES.exists() else {}

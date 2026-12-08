@@ -1,0 +1,59 @@
+{
+ "/gear/flashlights/": {
+  "updated": "2026-12-08",
+  "notes": [
+   "**For the glovebox:** the [Mini Maglite LED AA](/gear/flashlights/#maglite-mini-led-aa) runs on AA batteries you can buy at any gas station. Use lithium AAs if your car gets cold; see [batteries in the cold](/blog/best-edc-flashlight/)."
+  ],
+  "card_notes": {
+   "nitecore-thumb-leo": "Battery: built-in, rechargeable by USB.",
+   "nitecore-thumb": "Battery: built-in, rechargeable by USB.",
+   "maglite-mini-led-aa": "Battery: 2 AA.",
+   "streamlight-protac-hl": "Battery: CR123A cells."
+  }
+ },
+ "/gear/knives/": {
+  "updated": "2026-12-08",
+  "card_notes": {
+   "opinel-no8-inox": "Handle: beech wood.",
+   "sencut-tauron": "Handle: black G10.",
+   "gerber-paraframe-1": "Handle: open stainless steel frame.",
+   "sencut-arcblast": "Handle: black aluminum.",
+   "spyderco-tenacious": "Handle: G-10.",
+   "buck-110-lt": "Handle: molded nylon.",
+   "sencut-squiggy": "Handle: G10.",
+   "sencut-serene": "Handle: black aluminum.",
+   "sencut-sachse": "Handle: natural G10.",
+   "kershaw-leek": "Handle: stainless steel with a black coating."
+  }
+ },
+ "/gear/watches/": {
+  "updated": "2026-12-08",
+  "notes": [
+   "**Picking a strap:** rubber or nylon for sweat and rain, leather for the office. More on straps and water resistance in [the best EDC watches](/blog/best-edc-watch/)."
+  ]
+ },
+ "/gear/keychain/": {
+  "updated": "2026-12-08",
+  "notes": [
+   "**Skip the split ring:** split rings are hard on fingernails and slow to swap. A locking clip like the [S-Biner MicroLock](/gear/keychain/#nite-ize-s-biner-microlock) lets keys come off in a second, and its gates lock so they don't fall off.",
+   "A key organizer that stacks keys flat in a holder is the other option, if you carry a handful of keys and want them quiet in a pocket."
+  ]
+ },
+ "/gear/pens-notebooks/": {
+  "updated": "2026-12-08",
+  "faq": [
+   {
+    "q": "Which pocket notebook works in rain?",
+    "a": "Neither paper notebook here is waterproof. For real rain, look for all-weather paper like Rite in the Rain or Field Notes Expedition, or keep a paper notebook in a zip bag. A pressurized pen like the Fisher Space Pen Bullet writes on damp paper where most ballpoints skip."
+   },
+   {
+    "q": "Field Notes or Moleskine?",
+    "a": "Field Notes is a thin, cheap 3-pack with 48 ruled pages each, made to fill and replace. The Moleskine pocket notebook is one hard-cover book with 192 ruled pages and an elastic closure, made to last. Both are 3.5 x 5.5 inches."
+   },
+   {
+    "q": "Can I fly with a pen?",
+    "a": "Yes. Ballpoint and gel pens are fine in a carry-on. Fountain pens are allowed too, but cabin pressure can push ink out, so fly with one full or empty and keep it nib up."
+   }
+  ]
+ }
+}

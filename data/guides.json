@@ -43,7 +43,14 @@
    "best-edc-gifts-for-dads",
    "edc-stocking-stuffers-under-25",
    "best-pocket-multitool"
-  ]
+  ],
+  "jump_extra": [
+   [
+    "Gifts for him under $50",
+    "#under-50"
+   ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "edc-stocking-stuffers-under-25",
@@ -52,7 +59,9 @@
   "season": "holiday",
   "description": "Small, useful, under $25: the everyday-carry stocking stuffers people keep using in March.",
   "intro": [
-   "A good stocking stuffer is small, cheap and still in use months later. These all fit in a stocking and all came in under $25 when we checked."
+   "Check each brand's holiday shipping cutoff before you order, since most stop promising Christmas delivery in mid December.",
+   "A good stocking stuffer is small, cheap and still in use months later. These all fit in a stocking and all came in under $25 when we checked.",
+   "For someone who fishes, the Piscifun aluminum fishing pliers were $21.99 at Piscifun's own store when we checked, with braid cutters and a belt sheath."
   ],
   "mode": "under",
   "max_price": 25,
@@ -60,7 +69,8 @@
    "victorinox-classic-sd",
    "nitecore-thumb-leo",
    "nite-ize-s-biner-microlock",
-   "field-notes-kraft-3"
+   "field-notes-kraft-3",
+   "piscifun-aluminum-fishing-pliers"
   ],
   "outro": "Want to go a little bigger? The full list, up to the splurge picks, is in our main gift guide.",
   "answer": "The best EDC stocking stuffers under $25 are a keychain multitool like the Victorinox Classic SD, a rechargeable keychain light and a pocket notebook. All three fit a stocking and get used all year.",
@@ -77,7 +87,8 @@
   "related": [
    "best-keychain-flashlight",
    "what-is-edc"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "first-edc-kit-under-100",

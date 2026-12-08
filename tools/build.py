@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the True EDC static site into docs/ (served by GitHub Pages).
 
-Inputs:  site.json, data/products.json, data/guides.json
+Inputs:  site.json, data/products.json, data/guides.json, data/posts.json, data/gear_pages.json (notes, FAQs and per-card lines on gear pages)
 Outputs: docs/ (HTML pages, feed.xml for Pinterest auto-publish, sitemap, pins/*.png)
 
 Run:  python3 tools/build.py
@@ -32,6 +32,8 @@ products = {p["id"]: p for p in json.loads((ROOT / "data/products.json").read_te
 guides = json.loads((ROOT / "data/guides.json").read_text())
 posts_path = ROOT / "data/posts.json"
 posts = json.loads(posts_path.read_text()) if posts_path.exists() else []
+gear_path = ROOT / "data/gear_pages.json"
+GEAR_EXTRA = json.loads(gear_path.read_text()) if gear_path.exists() else {}
 photos_path = ROOT / "data/photos.json"
 PHOTOS = json.loads(photos_path.read_text()) if photos_path.exists() else {}
 
@@ -43,7 +45,8 @@ def photo_bg(ph, strength="side"):
     grad = ("linear-gradient(90deg,rgba(14,14,13,.96) 0%,rgba(14,14,13,.82) 42%,rgba(14,14,13,.35) 100%)" if strength == "side"
             else "linear-gradient(180deg,rgba(14,14,13,.62) 0%,rgba(14,14,13,.8) 45%,rgba(14,14,13,.96) 100%)")
     return f' style="background:{grad},url({esc(photo_url(ph))}) {ph.get("pos", "50% 50%")}/cover no-repeat,var(--bg)"'
-BUILD_DATE = max([p["checked"] for p in products.values()] + [p["date"] for p in posts])
+BUILD_DATE = max([p["checked"] for p in products.values()] + [p["date"] for p in posts]
+                 + [x["updated"] for x in posts + guides if x.get("updated")])
 
 AMAZON_LINE = "As an Amazon Associate, True EDC earns from qualifying purchases."
 FTC_LINE = ("Some links on this page are affiliate links. If you buy through them, True EDC may earn a commission "
@@ -69,9 +72,12 @@ def esc(s): return html.escape(str(s), quote=True)
 LINK_RE = re.compile(r"\[([^\]]+)\]\((/[^)\s]*)\)")
 def plain(s):
     """Text with [words](/internal/path/) markup reduced to the words (for JSON-LD and llms.txt)."""
-    return LINK_RE.sub(lambda m: m.group(1), str(s))
+    return LINK_RE.sub(lambda m: m.group(1), str(s)).replace("**", "")
+BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 def rich(s, path):
-    """Escaped text where [words](/internal/path/) becomes an internal link. Only site-relative paths."""
+    """Escaped text where [words](/internal/path/) becomes an internal link (only site-relative paths) and **words** bold."""
+    return BOLD_RE.sub(r"<b>\1</b>", _rich(s, path))
+def _rich(s, path):
     out, last = [], 0
     for m in LINK_RE.finditer(str(s)):
         out.append(esc(s[last:m.start()]))
@@ -187,7 +193,8 @@ section.band{padding:72px 0;border-bottom:1px solid var(--line)}
 .card li{display:flex;gap:8px}.card li:before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:2px;background:var(--olive)}
 .buy{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .paid{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.04em}
-.store-note{margin:0}
+.store-note{margin:0}.card-note{margin:10px 0 0;font-size:14px;color:#d4cec1}.card-note b{color:var(--ink)}
+.notes{max-width:760px;margin:24px 0 0}.notes p{margin:0 0 12px;color:#d4cec1}.notes h2{font-size:22px;margin:22px 0 10px}
 .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .guide{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;text-decoration:none;color:var(--ink);border-radius:var(--r);padding:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,107,26,.08),transparent 55%),var(--panel);overflow:hidden;transition:border-color .15s,transform .15s}
 .guide:hover{border-color:var(--blaze);transform:translateY(-2px)}
@@ -356,10 +363,13 @@ def buy_row(p):
     if not st:
         return f'<div class="buy">{amz}<span class="paid">Paid link</span></div>'
     own = f'<a class="btn" href="{esc(store_url(st))}" rel="sponsored nofollow noopener" target="_blank">${st["price"]:.2f} at {esc(st["name"])}</a>'
+    sale = ""
+    if st.get("was") and st["was"] > st["price"]:
+        sale = f' That is {round((1 - st["price"] / st["was"]) * 100)}% off its ${st["was"]:.2f} list price.'
     return (f'<div class="buy">{own}{amz}</div>'
-            f'<p class="paid store-note">Paid link{"s" if amz else ""}. {esc(st["name"])} price checked {short_date(st["checked"])}; it can change.</p>')
+            f'<p class="paid store-note">Paid link{"s" if amz else ""}. {esc(st["name"])} price checked {short_date(st["checked"])}; it can change.{sale}</p>')
 
-def product_card(p, top=False, show_tier=True):
+def product_card(p, top=False, show_tier=True, note=None, path="/"):
     facts = "".join(f"<li>{esc(f)}</li>" for f in p["facts"])
     chips = f'<span class="chip c">{esc(p["category"])}</span>'
     if show_tier: chips += f'<span class="chip t">{esc(tier_label(p["price"]))}</span>'
@@ -372,7 +382,7 @@ def product_card(p, top=False, show_tier=True):
 <h3>{esc(p['name'])}</h3>
 <p>{esc(p['pitch'])}</p>
 <ul>{facts}</ul>
-{buy_row(p)}
+{f'<p class="card-note">{rich(note, path)}</p>' if note else ""}{buy_row(p)}
 </div></article>"""
 
 def photo_credit(p):
@@ -418,7 +428,8 @@ def build_guide(g):
     warnings, body, jump = [], [], ""
     if g["mode"] == "tiers":
         present = [(s, l) for s, l, _ in TIERS if any(tier_slug(products[i]["price"]) == s for i in ids)]
-        jump = '<div class="jump">' + "".join(f'<a href="#{s}">{esc(l)}</a>' for s, l in present) + "</div>"
+        jump = ('<div class="jump">' + "".join(f'<a href="#{s}">{esc(l)}</a>' for s, l in present)
+                + "".join(f'<a href="{esc(h)}">{esc(l)}</a>' for l, h in g.get("jump_extra", [])) + "</div>")
         for s, l, _ in TIERS:
             items = [products[i] for i in ids if tier_slug(products[i]["price"]) == s]
             if not items: continue
@@ -451,10 +462,17 @@ def build_guide(g):
              + f'<div class="prose" style="margin-top:28px">{intro}</div>{"".join(body)}</div>')
     ld = [crumbs_ld(trail[:1] + trail[2:]), itemlist_ld(g["title"], path, [products[i] for i in ids]),
           {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": dek,
-           "datePublished": "2026-11-15", "dateModified": latest_checked(ids), "author": ORG, "publisher": ORG,
+           "datePublished": "2026-11-15", "dateModified": guide_modified(g), "author": ORG, "publisher": ORG,
            "mainEntityOfPage": BASE + path, "image": BASE + "/og.png"}]
     if g.get("faq"): ld.append(faq_ld(g["faq"]))
     return path, page(f"{g['title']} | True EDC", dek, html_, path, ld, "article"), warnings
+
+def guide_modified(g):
+    return max([latest_checked([i for i in g["products"] if i in products])] + ([g["updated"]] if g.get("updated") else []))
+
+def post_modified(po):
+    items = post_products(po)
+    return max([p["checked"] for p in items] + [po["date"]] + ([po["updated"]] if po.get("updated") else []))
 
 def page_title(slug):
     for g in guides:
@@ -495,7 +513,8 @@ def build_post(po):
         ps = [products[i] for i in sec.get("products", []) if i in products]
         missing = [i for i in sec.get("products", []) if i not in products]
         if missing: print("WARN", po["slug"], "unknown products", missing, file=sys.stderr)
-        if ps: secs.append('<div class="grid">' + "".join(product_card(p) for p in ps) + "</div>")
+        notes = po.get("card_notes", {})
+        if ps: secs.append('<div class="grid">' + "".join(product_card(p, note=notes.get(p["id"]), path=path) for p in ps) + "</div>")
     trail = [("Home", "/"), ("Blog", "/blog/"), (po["title"], path)]
     pills = [f"{po['tag']}", f"Updated {checked}"] + ([f"{len(items)} real products", "Affiliate links labeled"] if items else [])
     body = (ghero("True EDC blog", po["title"], po["description"], pills, "", crumbs_html(path, trail), PHOTOS.get("posts", {}).get(po["slug"]))
@@ -505,7 +524,7 @@ def build_post(po):
             + f'<div class="post prose" style="max-width:none">{"".join(secs)}</div>'
             + (f'<p class="muted" style="margin:28px 0 0;font-size:14px">Listings checked {checked}. Prices and stock change, so the buttons always show today\'s price on Amazon.</p>' if items else "")
             + faq_html(po.get("faq", []), path) + related_html(path, po.get("related", [])) + "</div>")
-    modified = max([p["checked"] for p in items] + [po["date"]])
+    modified = post_modified(po)
     ld = [crumbs_ld(trail),
           {"@context": "https://schema.org", "@type": "BlogPosting", "headline": po["title"], "description": po["description"],
            "datePublished": po["date"], "dateModified": modified, "author": ORG, "publisher": ORG,
@@ -538,14 +557,18 @@ def blog_index():
     return path, page("The EDC Blog: Buying Guides and Comparisons | True EDC", dek, body, path, ld)
 
 def listing_page(path, eyebrow, title, dek, items, trail_mid=None):
-    cards = "".join(product_card(p) for p in items)
+    ex = GEAR_EXTRA.get(path, {})
+    cards = "".join(product_card(p, note=ex.get("card_notes", {}).get(p["id"]), path=path) for p in items)
+    notes = "".join(f"<p>{rich(t, path)}</p>" for t in ex.get("notes", []))
     checked = nice_date(latest_checked([p["id"] for p in items]))
     trail = [("Home", "/"), trail_mid, (title, path)]
     body = (ghero(eyebrow, title, dek, [f"{len(items)} pick{'s' if len(items) > 1 else ''}", f"Checked {checked}"], "",
                   crumbs_html(path, trail), PHOTOS.get("pages", {}).get(path))
             + f'<div class="wrap" style="padding-top:36px;padding-bottom:72px"><p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>'
-            + f'<div class="grid" style="margin-top:28px">{cards}</div></div>')
+            + (f'<div class="notes prose">{notes}</div>' if notes else "")
+            + f'<div class="grid" style="margin-top:28px">{cards}</div>' + faq_html(ex.get("faq", []), path) + '</div>')
     ld = [crumbs_ld([trail[0], trail[2]]), itemlist_ld(title, path, items)]
+    if ex.get("faq"): ld.append(faq_ld(ex["faq"]))
     return page(f"{title} | True EDC", META_DESC.get(path, dek), body, path, ld)
 
 ALL_BLURB = "Every knife, light, multitool, pen, watch and clip we recommend, in one place, grouped by type and sorted by price."
@@ -554,6 +577,10 @@ META_DESC = {  # search descriptions for listing pages (SEO fixes, Nov 20 2026)
     "/gear/": "Every piece of everyday carry gear True EDC recommends, from keychain lights to full size multitools, with prices checked this month.",
     "/gear/flashlights/": "Keychain and pocket flashlights that beat a phone torch, sorted by budget from under $25 to splurge, with prices checked this month.",
     "/gear/knives/": "Folding knives for everyday carry, from small keychain blades to full size folders, grouped by budget with checked prices.",
+    "/gear/multitools/": "Pocket multitools for everyday carry, from keychain size to full size Leathermans, grouped by budget with checked listings.",
+    "/gear/pens-notebooks/": "Pocket pens and notebooks for everyday carry, with answers on writing in the rain and flying with pens.",
+    "/gear/watches/": "Tough, simple watches for everyday carry, from the Casio F-91W to solar G-Shocks, with a guide to straps and water resistance.",
+    "/gear/keychain/": "Keychain clips and carabiners that sort your keys, plus simple alternatives to the split ring.",
     "/budget/under-25/": "Everyday carry gear under $25: keychain tools, lights, pens and notebooks that make useful stocking stuffers and Secret Santa gifts.",
     "/budget/under-50/": "The sweet spot for everyday carry: real multitools, knives and lights from trusted brands, all under $50, with checked prices.",
     "/budget/splurge/": "Everyday carry gear worth the splurge: full size multitools, premium lights and tough watches built to carry for a decade.",
@@ -643,10 +670,14 @@ def home():
            "description": HOME_DESC, "publisher": {"@id": BASE + "/#org"}, "inLanguage": "en-US"}]
     return page("True EDC | Everyday carry gear and gift guides, picked by budget", HOME_DESC, body, path, ld)
 
+STATIC_UPDATED = {"/about/": "2026-12-08"}
+
 def static_pages():
     about = """<span class="eyebrow">About</span><h1 style="margin-top:14px">Gear worth carrying.</h1>
 <p>True EDC picks everyday-carry gear by budget: small tools, lights, pens, watches and the rest of what people actually keep on them.</p>
 <p>Every pick is a real product with a real listing, and every page shows the date its listings were last checked. We do not use AI pictures of products, and we do not list anything we could not verify.</p>
+<h2 style="margin-top:28px">How we pick and check prices</h2>
+<p>We start from what people actually carry and pick real products from known brands, with a listing we can link to. Before a pick goes up we check its listing by hand: the model, the specs we quote and the price, which only decides its budget tier. We do not show Amazon prices, since Amazon only allows live prices from its own system, so the button always shows today's price. Prices from a brand's own store are shown with the date we checked them. We rely on brand specs and listings, not hands-on testing, and we swap out anything that is discontinued or no longer sold.</p>
 <p>True EDC is supported by affiliate links. See the <a href="../disclosure/">affiliate disclosure</a>.</p>"""
     disclosure = f"""<span class="eyebrow">Disclosure</span><h1 style="margin-top:14px">How we make money</h1>
 <p>{esc(FTC_LINE)}</p>
@@ -678,7 +709,11 @@ def products_feed():
                     "Retailer links are affiliate links (paid links).",
             "products": [{"id": p["id"], "name": p["name"], "brand": p["brand"], "category": p["category"],
                           "budget": tier_label(p["price"]), "facts": p["facts"], "summary": p["pitch"],
-                          "listing_checked": p["checked"], "page": BASE + product_home(p["id"]) + "#" + p["id"],
+                          "listing_checked": p["checked"], "price_checked": p["checked"],
+                          **({"image": (BASE + p["image"]) if p["image"].startswith("/") else p["image"],
+                              "image_credit": p.get("image_author") or p.get("image_source", ""),
+                              "image_license": p.get("image_license", ""), "image_page": p.get("image_page", "")} if p.get("image") else {}),
+                          "page": BASE + product_home(p["id"]) + "#" + p["id"],
                           **({"retailer_link": amazon_url(p["asin"]), "retailer_link_is_paid": True} if p.get("asin") else {}), **({"brand_store": st["name"], "brand_store_link": store_url(st), "brand_store_price_usd": st["price"], "brand_store_price_checked": st["checked"]} if (st := p.get("store")) else {})}
                          for p in products.values()]}
 
@@ -694,8 +729,9 @@ def llms_txt():
     L += ["", "## Blog"]
     for po in posts:
         L.append(f"- [{po['title']}]({BASE}/blog/{po['slug']}/): {po['answer']}")
-    L += ["", "## Shop by budget"] + [f"- [{l}]({BASE}/budget/{s}/): {b}" for s, l, b in TIERS]
-    L += ["", "## Shop by gear", f"- [All gear]({BASE}/gear/): {ALL_BLURB}"] + [f"- [{lab}]({BASE}/gear/{sl}/): {b}" for sl, lab, _, b in CATS]
+    L += ["", "## Shop by budget"] + [f"- [{l}]({BASE}/budget/{s}/): {META_DESC.get(f'/budget/{s}/', b)}" for s, l, b in TIERS]
+    L += ["", "## Shop by gear", f"- [All gear]({BASE}/gear/): {META_DESC.get('/gear/', ALL_BLURB)}"] + [
+        f"- [{lab}]({BASE}/gear/{sl}/): {META_DESC.get(f'/gear/{sl}/', b)}" for sl, lab, _, b in CATS]
     L += ["", "## Data", f"- [All products as JSON]({BASE}/products.json): names, brands, categories, budget tiers, facts and page links",
           f"- [Sitemap]({BASE}/sitemap.xml)", f"- [RSS feed]({BASE}/feed.xml)", "",
           "## Policies", f"- [Affiliate disclosure]({BASE}/disclosure/)", f"- [About]({BASE}/about/)", ""]
@@ -736,36 +772,39 @@ def main():
     if (ROOT / "data" / "pimg").exists():  # cropped copies of openly licensed product photos
         shutil.copytree(ROOT / "data" / "pimg", OUT / "pimg", dirs_exist_ok=True)
     urls, all_warn = ["/"], []
+    lastmod = {"/": BUILD_DATE}
+    def listing_mod(path, items):
+        return max([latest_checked([p["id"] for p in items])] + ([GEAR_EXTRA[path]["updated"]] if GEAR_EXTRA.get(path, {}).get("updated") else []))
     for g in guides:
         path, htmltext, w = build_guide(g)
-        write(path, htmltext); urls.append(path); all_warn += w
+        write(path, htmltext); urls.append(path); all_warn += w; lastmod[path] = guide_modified(g)
     allp = list(products.values())
     for s, l, b in TIERS:
         items = sorted([p for p in allp if tier_slug(p["price"]) == s], key=lambda p: p["price"])
         if not items: continue
         path = f"/budget/{s}/"
         title = "EDC gear worth the splurge" if s == "splurge" else f"EDC gear {l.lower()}"
-        write(path, listing_page(path, "Shop by budget", title, b, items, ("Budget", "/#budget"))); urls.append(path)
+        write(path, listing_page(path, "Shop by budget", title, b, items, ("Budget", "/#budget"))); urls.append(path); lastmod[path] = listing_mod(path, items)
     cat_order = [c for _, _, pcats, _ in CATS for c in pcats]
     items = sorted(allp, key=lambda p: (cat_order.index(p["category"]) if p["category"] in cat_order else 99, p["price"]))
     path = "/gear/"
-    write(path, listing_page(path, "Shop by gear", "All EDC gear we recommend", ALL_BLURB, items, ("Gear", "/#gear"))); urls.append(path)
+    write(path, listing_page(path, "Shop by gear", "All EDC gear we recommend", ALL_BLURB, items, ("Gear", "/#gear"))); urls.append(path); lastmod[path] = listing_mod(path, items)
     for slug, label, pcats, blurb in CATS:
         items = [p for p in allp if p["category"] in pcats]
         if not items: continue
         path = f"/gear/{slug}/"
-        write(path, listing_page(path, "Shop by gear", f"Best EDC {label.lower()}" if slug != "keychain" else "EDC keychain gear", blurb, items, ("Gear", "/#gear"))); urls.append(path)
+        write(path, listing_page(path, "Shop by gear", f"Best EDC {label.lower()}" if slug != "keychain" else "EDC keychain gear", blurb, items, ("Gear", "/#gear"))); urls.append(path); lastmod[path] = listing_mod(path, items)
     if posts:
-        path, h = blog_index(); write(path, h); urls.append(path)
+        path, h = blog_index(); write(path, h); urls.append(path); lastmod[path] = max(post_modified(po) for po in posts)
         for po in posts:
-            path, h = build_post(po); write(path, h); urls.append(path)
+            path, h = build_post(po); write(path, h); urls.append(path); lastmod[path] = post_modified(po)
     write("/", home())
     for path, (t, d, b) in static_pages().items():
         name = t.split(" | ")[0]
-        write(path, page(t, d, b, path, [crumbs_ld([("Home", "/"), (name, path)])])); urls.append(path)
+        write(path, page(t, d, b, path, [crumbs_ld([("Home", "/"), (name, path)])])); urls.append(path); lastmod[path] = STATIC_UPDATED.get(path, "2026-11-21")
     base = BASE
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + "".join(f"<url><loc>{base}{u}</loc><lastmod>{BUILD_DATE}</lastmod></url>" for u in urls) + "</urlset>\n")
+          + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lastmod.get(u, BUILD_DATE)}</lastmod></url>" for u in urls) + "</urlset>\n")
     bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
             "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "Bingbot", "Googlebot"]
     write("/robots.txt", "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)
@@ -783,6 +822,11 @@ def main():
     pin_items = pins.make_all(site, products, guides, OUT / "pins", posts)
     pin_items += pins.make_extra(site, ROOT, OUT / "pins")
     pin_items += feed.due(site)  # pre-made pins from data/pins_scheduled.json, released on their day
+    seen_titles, kept = set(), []
+    for it in pin_items:  # one pin per title in the feed (Dec 8 fix: same pick repeated up to 6 times)
+        if it["title"] in seen_titles: continue
+        seen_titles.add(it["title"]); kept.append(it)
+    pin_items = kept
     write("/feed.xml", feed.rss(site, pin_items))
     print(f"Built {len(urls)} pages and {len(pin_items)} pins into {OUT}")
     if all_warn:

@@ -159,7 +159,8 @@
    {
     "h2": "What outdoor people actually want",
     "paras": [
-     "People who hike and camp count every ounce, so a gift has to replace something or solve a real problem. Big, single-use gadgets tend to stay home. Small tools that do several jobs go in the pack every time."
+     "People who hike and camp count every ounce, so a gift has to replace something or solve a real problem. Big, single-use gadgets tend to stay home. Small tools that do several jobs go in the pack every time.",
+     "Shopping for someone who fishes? See [EDC for fishing](/blog/edc-for-fishing/) for pliers, a knife and a light that suit a day on the water."
     ]
    },
    {
@@ -229,7 +230,8 @@
   "related": [
    "best-edc-gifts-2026",
    "edc-flashlight-vs-headlamp"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "best-edc-flashlight",
@@ -273,6 +275,13 @@
     ]
    },
    {
+    "h2": "Batteries in the cold",
+    "paras": [
+     "Alkaline AA and AAA batteries lose a lot of their output in freezing weather. Lithium AA and AAA cells, the disposable kind sold as lithium, hold up far better in the cold and are lighter, so they suit a car, a winter pack or a light that sits unused for months.",
+     "Built-in rechargeable lights like the THUMB also run shorter in the cold. Keep one in an inside pocket, close to your body, on a winter night."
+    ]
+   },
+   {
     "h2": "How many lumens do you need?",
     "paras": [
      "For finding keys, reading a menu or walking a path, a few hundred lumens is plenty. High output is for scanning a yard, a trailhead or the side of a road. Most good EDC lights let you start low and step up, so a high maximum doesn't hurt, but it shouldn't be the only thing you compare."
@@ -296,7 +305,8 @@
   "related": [
    "best-keychain-flashlight",
    "edc-flashlight-vs-headlamp"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "what-is-edc",
@@ -503,7 +513,8 @@
   "related": [
    "best-edc-gifts-2026",
    "how-to-build-an-edc-kit"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "best-keychain-flashlight",
@@ -532,6 +543,12 @@
      "maglite-mini-led-aa",
      "streamlight-protac-hl"
     ]
+   },
+   {
+    "h2": "For cyclists",
+    "paras": [
+     "If you ride, a keychain light is a handy backup for fixing a flat after dark. A clip-on like the THUMB can hang from a bag strap and point at the wheel while both hands work. It doesn't replace real front and rear bike lights."
+    ]
    }
   ],
   "faq": [
@@ -551,7 +568,8 @@
   "related": [
    "edc-flashlight-vs-headlamp",
    "edc-stocking-stuffers-under-25"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "edc-flashlight-vs-headlamp",
@@ -665,13 +683,23 @@
    },
    {
     "q": "Can I fly with a multitool?",
-    "a": "Rules on blades and tools in carry-on bags vary by country and change over time. Check the current rules from your airport security agency before you fly, and pack it in checked bags if you are unsure."
+    "a": "In the US, TSA allows tools 7 inches or shorter in carry-on bags only if they have no blade. Every multitool on this page has a blade, so pack it in checked bags. Rules differ in other countries, so check before you fly abroad."
    }
   ],
   "related": [
    "best-edc-gifts-2026",
    "best-edc-gifts-for-dads"
-  ]
+  ],
+  "card_notes": {
+   "victorinox-classic-sd": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
+   "leatherman-micra": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
+   "leatherman-rev": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
+   "leatherman-wingman": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
+   "leatherman-skeletool-cx": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
+   "leatherman-sidekick": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
+   "leatherman-signal": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags."
+  },
+  "updated": "2026-12-08"
  },
  {
   "slug": "best-edc-gifts-for-dads",
@@ -710,7 +738,8 @@
    {
     "h2": "How to pick",
     "paras": [
-     "Think about what he already does. A dad who fixes things wants pliers and drivers. A dad who walks the dog at night wants a light. A dad who still writes lists wants a pen that always works. Check local knife laws before gifting a blade."
+     "Think about what he already does. A dad who fixes things wants pliers and drivers. A dad who walks the dog at night wants a light. A dad who still writes lists wants a pen that always works. Check local knife laws before gifting a blade.",
+     "A dad who fishes wants pliers that cut braided line. See [EDC for fishing](/blog/edc-for-fishing/)."
     ]
    }
   ],
@@ -731,7 +760,8 @@
   "related": [
    "best-edc-gifts-2026",
    "edc-stocking-stuffers-under-25"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "best-edc-watch",
@@ -770,6 +800,19 @@
     ]
    },
    {
+    "h2": "What water resistance means",
+    "paras": [
+     "The meters on a watch are a pressure rating, not a safe depth. 30 meters means splashes, rain and hand washing, not swimming. 50 meters, like the Timex Expedition Scout, is fine for light swimming. 100 meters or more handles swimming and snorkeling, and the G-Shocks here are rated to 200 meters.",
+     "The Casio F-91W is marked water resistant with no meter rating, so treat it as splash-proof only. Don't press its buttons underwater."
+    ]
+   },
+   {
+    "h2": "Which strap?",
+    "paras": [
+     "Rubber or nylon for sweat, rain and the gym, since both dry fast and rinse clean. Leather looks right at the office but doesn't like water. The F-91W and G-Shocks come on resin straps and the Timex on fabric."
+    ]
+   },
+   {
     "h2": "Digital, analog or solar?",
     "paras": [
      "Digital is easiest to read and usually toughest. Analog looks better with a dress shirt. Solar costs more up front but saves you from regular battery swaps. Pick based on where the watch will be worn most."
@@ -794,7 +837,8 @@
    "best-edc-gifts-for-dads",
    "best-edc-gifts-2026",
    "gear/watches"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "slug": "edc-for-fishing",
@@ -808,7 +852,8 @@
    {
     "h2": "On the belt: fishing pliers",
     "paras": [
-     "Dedicated fishing pliers have long, thin jaws for reaching a hook in a fish's mouth and hard cutters for braided line, which can chew up ordinary scissors. A sheath and lanyard keep them on you instead of at the bottom of the tackle box."
+     "Dedicated fishing pliers have long, thin jaws for reaching a hook in a fish's mouth and hard cutters for braided line, which can chew up ordinary scissors. A sheath and lanyard keep them on you instead of at the bottom of the tackle box.",
+     "They come in blue or black, and both were in stock at Piscifun when we checked on Dec 8."
     ],
     "products": [
      "piscifun-aluminum-fishing-pliers"
@@ -867,6 +912,7 @@
    "best-pocket-multitool",
    "gifts-for-hikers-and-campers",
    "gear/multitools"
-  ]
+  ],
+  "updated": "2026-12-08"
  }
 ]

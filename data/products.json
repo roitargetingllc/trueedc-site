@@ -722,5 +722,31 @@
    "price": 32.0,
    "checked": "2026-12-13"
   }
+ },
+ {
+  "id": "double-oak-key-organizer",
+  "name": "Double Oak Leather & Aluminum Key Organizer",
+  "brand": "Double Oak Essentials",
+  "category": "Keychain",
+  "price": 39.95,
+  "checked": "2026-12-13",
+  "facts": [
+   "Holds up to 5 standard keys",
+   "Full-grain leather over a 7075 aluminum frame",
+   "Keys go in or come out with a screwdriver"
+  ],
+  "pitch": "A leather and aluminum key holder that stacks up to five keys flat, so they stay quiet in a pocket. The leather is meant to darken with use, which makes it a good gift for someone who likes things that age well.",
+  "image": "https://cdn.shopify.com/s/files/1/0645/1481/8270/files/31_74392cd9-0377-432e-9900-1d315f6fa596.jpg",
+  "image_page": "https://www.doubleoakessentials.com/products/key-organizer-1",
+  "image_author": "Double Oak Essentials",
+  "image_license": "brand photo",
+  "image_fit": "contain",
+  "store": {
+   "name": "Double Oak",
+   "awin_mid": 110166,
+   "url": "https://www.doubleoakessentials.com/products/key-organizer-1",
+   "price": 39.95,
+   "checked": "2026-12-13"
+  }
  }
 ]

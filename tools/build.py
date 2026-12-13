@@ -273,7 +273,8 @@ def rel(cur, target):
 
 BASE = site["base_url"].rstrip("/")
 ORG = {"@type": "Organization", "@id": BASE + "/#org", "name": "True EDC", "url": BASE + "/",
-       "logo": BASE + "/og.png", "sameAs": [site["pinterest"], site["instagram"]]}
+       "logo": BASE + "/og.png", "sameAs": [site["pinterest"], site["instagram"]],
+       "parentOrganization": {"@type": "Organization", "name": "ROI Targeting LLC"}}
 
 def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
@@ -670,7 +671,7 @@ def home():
            "description": HOME_DESC, "publisher": {"@id": BASE + "/#org"}, "inLanguage": "en-US"}]
     return page("True EDC | Everyday carry gear and gift guides, picked by budget", HOME_DESC, body, path, ld)
 
-STATIC_UPDATED = {"/about/": "2026-12-08"}
+STATIC_UPDATED = {"/about/": "2026-12-13"}
 
 def static_pages():
     about = """<span class="eyebrow">About</span><h1 style="margin-top:14px">Gear worth carrying.</h1>
@@ -678,6 +679,8 @@ def static_pages():
 <p>Every pick is a real product with a real listing, and every page shows the date its listings were last checked. We do not use AI pictures of products, and we do not list anything we could not verify.</p>
 <h2 style="margin-top:28px">How we pick and check prices</h2>
 <p>We start from what people actually carry and pick real products from known brands, with a listing we can link to. Before a pick goes up we check its listing by hand: the model, the specs we quote and the price, which only decides its budget tier. We do not show Amazon prices, since Amazon only allows live prices from its own system, so the button always shows today's price. Prices from a brand's own store are shown with the date we checked them. We rely on brand specs and listings, not hands-on testing, and we swap out anything that is discontinued or no longer sold.</p>
+<h2 style="margin-top:28px">Who runs True EDC</h2>
+<p>True EDC is run by ROI Targeting LLC, a US company.</p>
 <p>True EDC is supported by affiliate links. See the <a href="../disclosure/">affiliate disclosure</a>.</p>"""
     disclosure = f"""<span class="eyebrow">Disclosure</span><h1 style="margin-top:14px">How we make money</h1>
 <p>{esc(FTC_LINE)}</p>

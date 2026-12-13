@@ -12,17 +12,17 @@
   }
  },
  "/gear/knives/": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "card_notes": {
    "opinel-no8-inox": "Handle: beech wood.",
    "sencut-tauron": "Handle: black G10.",
    "gerber-paraframe-1": "Handle: open stainless steel frame.",
-   "sencut-arcblast": "Handle: black aluminum.",
+   "sencut-arcblast": "Handle: silver aluminum.",
    "spyderco-tenacious": "Handle: G-10.",
    "buck-110-lt": "Handle: molded nylon.",
    "sencut-squiggy": "Handle: G10.",
    "sencut-serene": "Handle: black aluminum.",
-   "sencut-sachse": "Handle: natural G10.",
+   "sencut-sachse": "Handle: ivory G10.",
    "kershaw-leek": "Handle: stainless steel with a black coating."
   }
  },
@@ -40,7 +40,7 @@
   ]
  },
  "/gear/pens-notebooks/": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "faq": [
    {
     "q": "Which pocket notebook works in rain?",
@@ -54,6 +54,9 @@
     "q": "Can I fly with a pen?",
     "a": "Yes. Ballpoint and gel pens are fine in a carry-on. Fountain pens are allowed too, but cabin pressure can push ink out, so fly with one full or empty and keep it nib up."
    }
+  ],
+  "notes": [
+   "**For readers:** if you carry a book to jot notes in, the [Moleskine Classic Pocket](/gear/pens-notebooks/#moleskine-pocket) has 192 ruled pages and a hard cover, and the [Parker Jotter](/gear/pens-notebooks/#parker-jotter) is a slim steel click pen that takes standard refills."
   ]
  }
 }

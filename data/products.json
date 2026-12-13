@@ -696,5 +696,31 @@
    "price": 21.99,
    "checked": "2026-12-08"
   }
+ },
+ {
+  "id": "keyport-pivot-2",
+  "name": "Keyport Pivot 2.0 Aluminum Key Organizer",
+  "brand": "Keyport",
+  "category": "Keychain",
+  "price": 32.0,
+  "checked": "2026-12-13",
+  "facts": [
+   "Holds up to 8 standard flat keys",
+   "Aluminum body, about 0.7 ounces",
+   "D-ring for a car fob, takes add-on modules"
+  ],
+  "pitch": "Stacks your existing keys flat in a slim aluminum holder so they stop jangling and poking holes in pockets. A D-ring holds the car fob, and Keyport sells add-ons like a mini light and a pen insert.",
+  "image": "https://cdn.shopify.com/s/files/1/0271/5336/7137/files/01-keyport-pivot-2-key-organizer-with-keys-black.jpg",
+  "image_page": "https://www.mykeyport.com/products/pivot-2-key-organizer",
+  "image_author": "Keyport",
+  "image_license": "brand photo",
+  "image_fit": "contain",
+  "store": {
+   "name": "Keyport",
+   "awin_mid": 88217,
+   "url": "https://www.mykeyport.com/products/pivot-2-key-organizer",
+   "price": 32.0,
+   "checked": "2026-12-13"
+  }
  }
 ]

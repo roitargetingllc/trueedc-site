@@ -510,7 +510,7 @@
    "Stainless steel"
   ],
   "pitch": "Leatherman's entry-level pocket tool. It has real pliers and drivers at a price that makes it an easy first Leatherman.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-22",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leatherman_Rev_%2849114781097%29.jpg/960px-Leatherman_Rev_%2849114781097%29.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Rev_(49114781097).jpg",
   "image_author": "Olgierd",
@@ -531,12 +531,34 @@
    "Stainless steel"
   ],
   "pitch": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-22",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
   "image_author": "GerifalteDelSabana",
   "image_license": "CC BY-SA 4.0",
   "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "image_pos": "50% 50%"
+ },
+ {
+  "id": "leatherman-wave-plus",
+  "name": "Leatherman Wave+",
+  "brand": "Leatherman",
+  "category": "Multitool",
+  "asin": "B079MJBP21",
+  "price": 129.95,
+  "facts": [
+   "18 tools, all but the plier head lock",
+   "Saw, scissors and two bit drivers",
+   "8.5 oz, 4 in closed"
+  ],
+  "pitch": "Leatherman's best-known full-size tool. It adds a saw, spring scissors, a serrated blade and bit drivers to the pliers, and almost everything locks open.",
+  "checked": "2026-12-22",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leatherman_Wave.jpg",
+  "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wave.jpg",
+  "image_author": "Andy / Andrew Fogg",
+  "image_license": "CC BY 2.0",
+  "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "image_note": "Photo shows an older Wave model.",
   "image_pos": "50% 50%"
  },
  {

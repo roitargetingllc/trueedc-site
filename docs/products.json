@@ -1,7 +1,7 @@
 {
  "site": "True EDC",
  "url": "https://trueedc.com/",
- "updated": "2026-12-13",
+ "updated": "2026-12-22",
  "note": "Real products picked by True EDC. Budget tiers are approximate; check the retailer for today's price. Retailer links are affiliate links (paid links).",
  "products": [
   {
@@ -509,13 +509,13 @@
     "Stainless steel"
    ],
    "summary": "Leatherman's entry-level pocket tool. It has real pliers and drivers at a price that makes it an easy first Leatherman.",
-   "listing_checked": "2026-11-16",
-   "price_checked": "2026-11-16",
+   "listing_checked": "2026-12-22",
+   "price_checked": "2026-12-22",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leatherman_Rev_%2849114781097%29.jpg/960px-Leatherman_Rev_%2849114781097%29.jpg",
    "image_credit": "Olgierd",
    "image_license": "CC BY 2.0",
    "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Rev_(49114781097).jpg",
-   "page": "https://trueedc.com/blog/which-leatherman-to-buy/#leatherman-rev",
+   "page": "https://trueedc.com/blog/leatherman-rev-vs-wave-plus/#leatherman-rev",
    "retailer_link": "https://www.amazon.com/dp/B00TQ3S3GK?tag=trueedc-20",
    "retailer_link_is_paid": true
   },
@@ -531,14 +531,36 @@
     "Stainless steel"
    ],
    "summary": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-   "listing_checked": "2026-11-16",
-   "price_checked": "2026-11-16",
+   "listing_checked": "2026-12-22",
+   "price_checked": "2026-12-22",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
    "image_credit": "GerifalteDelSabana",
    "image_license": "CC BY-SA 4.0",
    "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
-   "page": "https://trueedc.com/blog/which-leatherman-to-buy/#leatherman-wingman",
+   "page": "https://trueedc.com/blog/leatherman-wingman-vs-wave-plus/#leatherman-wingman",
    "retailer_link": "https://www.amazon.com/dp/B005DI0XM4?tag=trueedc-20",
+   "retailer_link_is_paid": true
+  },
+  {
+   "id": "leatherman-wave-plus",
+   "name": "Leatherman Wave+",
+   "brand": "Leatherman",
+   "category": "Multitool",
+   "budget": "Worth the splurge",
+   "facts": [
+    "18 tools, all but the plier head lock",
+    "Saw, scissors and two bit drivers",
+    "8.5 oz, 4 in closed"
+   ],
+   "summary": "Leatherman's best-known full-size tool. It adds a saw, spring scissors, a serrated blade and bit drivers to the pliers, and almost everything locks open.",
+   "listing_checked": "2026-12-22",
+   "price_checked": "2026-12-22",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leatherman_Wave.jpg",
+   "image_credit": "Andy / Andrew Fogg",
+   "image_license": "CC BY 2.0",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wave.jpg",
+   "page": "https://trueedc.com/blog/leatherman-rev-vs-wave-plus/#leatherman-wave-plus",
+   "retailer_link": "https://www.amazon.com/dp/B079MJBP21?tag=trueedc-20",
    "retailer_link_is_paid": true
   },
   {

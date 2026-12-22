@@ -216,7 +216,7 @@ section.band{padding:72px 0;border-bottom:1px solid var(--line)}
 .jump a{font-weight:700;font-size:14px;text-decoration:none;color:var(--ink);padding:9px 14px;border-radius:9px;background:var(--panel2);border:1px solid var(--line)}
 .jump a:hover{border-color:var(--blaze)}
 .disclosure{font-size:13px;color:var(--muted);border-left:3px solid var(--olive);padding:4px 0 4px 14px;margin:0}
-.prose{max-width:720px;font-size:17px;color:#d4cec1}.prose p{margin:0 0 16px}
+.prose{max-width:720px;font-size:17px;color:#d4cec1}.prose p{margin:0 0 16px}.tbl{overflow-x:auto;margin:0 0 20px}.tbl table{border-collapse:collapse;width:100%;font-size:16px}.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}.tbl th{color:#f3ede1;font-weight:600}
 .tier-head{display:flex;align-items:baseline;gap:14px;margin:56px 0 20px;scroll-margin-top:84px}
 .tier-head h2{font-size:clamp(28px,4.5vw,40px)}.tier-head span{color:var(--muted);font-weight:600}
 .kitbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:28px 0}
@@ -511,6 +511,11 @@ def build_post(po):
     for sec in po["sections"]:
         secs.append(f'<h2 id="{esc(sec["h2"].lower().replace(" ", "-").replace(":", "").replace("(", "").replace(")", ""))}">{esc(sec["h2"])}</h2>')
         secs.append("".join(f"<p>{rich(t, path)}</p>" for t in sec["paras"]))
+        if sec.get("table"):  # optional simple table: {"head": [...], "rows": [[...], ...]}
+            tb = sec["table"]
+            secs.append('<div class="tbl"><table><thead><tr>' + "".join(f"<th>{rich(h, path)}</th>" for h in tb["head"])
+                        + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{rich(c, path)}</td>" for c in r) + "</tr>"
+                        for r in tb["rows"]) + "</tbody></table></div>")
         ps = [products[i] for i in sec.get("products", []) if i in products]
         missing = [i for i in sec.get("products", []) if i not in products]
         if missing: print("WARN", po["slug"], "unknown products", missing, file=sys.stderr)

@@ -27,7 +27,7 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 24.99,
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "facts": [
    "45 lumens white plus UV",
    "Red and blue side light",
@@ -44,7 +44,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-leo-uv-usb-rechargeable-led-keychain-light",
    "price": 24.99,
-   "checked": "2026-11-22"
+   "checked": "2026-12-23"
   }
  },
  {
@@ -204,7 +204,7 @@
   "category": "Multitool",
   "asin": "B005DI2QTC",
   "price": 69.95,
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "facts": [
    "14 tools, including a saw",
    "Spring-action pliers",
@@ -457,7 +457,7 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 19.95,
-  "checked": "2026-11-19",
+  "checked": "2026-12-23",
   "facts": [
    "Up to 85 lumens white, plus a red side light",
    "Head tilts up to 90 degrees",
@@ -474,7 +474,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-usb-rechargeable-white-red-tiltable-led-keychain-light",
    "price": 19.95,
-   "checked": "2026-11-19"
+   "checked": "2026-12-23"
   }
  },
  {
@@ -531,7 +531,7 @@
    "Stainless steel"
   ],
   "pitch": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
   "image_author": "GerifalteDelSabana",
@@ -559,6 +559,43 @@
   "image_license": "CC BY 2.0",
   "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
   "image_note": "Photo shows an older Wave model.",
+  "image_pos": "50% 50%"
+ },
+ {
+  "id": "leatherman-surge",
+  "name": "Leatherman Surge",
+  "brand": "Leatherman",
+  "category": "Multitool",
+  "asin": "B0014VVVCK",
+  "price": 159.95,
+  "facts": [
+   "21 tools, all but the plier head lock",
+   "Saw, bit driver, replaceable cutters",
+   "12.5 oz, 4.5 in closed"
+  ],
+  "pitch": "Leatherman's heavy-duty full-size tool. It adds a saw, a large bit driver, replaceable wire cutters and a blade exchanger, and nearly every tool locks open.",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "leatherman-skeletool",
+  "name": "Leatherman Skeletool",
+  "brand": "Leatherman",
+  "category": "Multitool",
+  "asin": "B01ACC8ZFW",
+  "price": 89.95,
+  "facts": [
+   "7 tools at 5 oz",
+   "Bit driver with 4 bits",
+   "Carabiner bottle opener"
+  ],
+  "pitch": "The lightest full-size Leatherman: pliers, a combo blade and a bit driver in a 5 oz frame that clips to a belt loop.",
+  "checked": "2026-12-23",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg",
+  "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Skeletool_CX_(48710366323).jpg",
+  "image_author": "Olgierd",
+  "image_license": "CC BY 2.0",
+  "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "image_note": "Photo shows the Skeletool CX.",
   "image_pos": "50% 50%"
  },
  {

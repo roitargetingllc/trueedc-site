@@ -42,3 +42,8 @@ Pinterest auto-publishes from `https://trueedc.com/feed.xml` once the site is cl
 ### Scheduled pins
 
 `data/pins_scheduled.json` holds pre-made pins (images in `docs/pins/<batch>/`), each with a `release` date in Israel time. An item joins `feed.xml` only on or after its release date, so Pinterest posts it that day. `.github/workflows/release-pins.yml` runs `tools/release_pins.py` every morning (07:15 Israel), commits the feed and asks Pages to rebuild. A full `tools/build.py` run includes the same due pins. Check what is due with `python3 tools/release_pins.py --check`.
+
+## AI reach (Dec 23, 2026)
+- Posts can carry an optional `quick` field: one plain sentence ("Pick the X if..., the Y if..."). It shows as a "Quick answer" line at the top of the answer box and leads that post's line in llms.txt.
+- llms.txt is generated from posts and guides on every build, so new articles appear there automatically.
+- IndexNow key file is written by build.py at /dadfa7ad4fe76b5cbe73da7f355f5a7b.txt. Ping changed URLs after each deploy with a POST to https://api.indexnow.org/indexnow (host trueedc.com, that key, keyLocation https://trueedc.com/dadfa7ad4fe76b5cbe73da7f355f5a7b.txt, urlList).

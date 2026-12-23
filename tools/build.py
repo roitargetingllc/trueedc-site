@@ -229,7 +229,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
 footer .links{display:flex;gap:18px;flex-wrap:wrap}
 footer .fine{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
 .answer{max-width:760px;margin:28px 0 0;padding:20px 22px;border-radius:var(--r);background:linear-gradient(120deg,#1c1206,#171715 70%);border:1px solid #3a2a1c;font-size:17px;color:#efe9dc}
-.answer strong{display:block;font:800 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blaze);margin-bottom:10px}
+.answer p{margin:0}.answer .quick{font-weight:700;font-size:18px;color:#fff}.answer .detail{margin-top:10px;font-size:16px;color:#d9d2c3}.answer strong{display:block;font:800 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blaze);margin-bottom:10px}
 .faq{margin:56px 0 0;max-width:760px}.faq h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:18px}
 .faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px}.faq details p{margin:10px 0 0;color:#d4cec1}
@@ -304,8 +304,12 @@ def faq_html(faq, path="/"):
     return ('<section class="faq"><h2>Questions people ask</h2>' + "".join(
         f'<details><summary>{esc(x["q"])}</summary><p>{rich(x["a"], path)}</p></details>' for x in faq) + "</section>")
 
-def answer_html(text):
-    return f'<div class="answer"><strong>The short answer</strong>{esc(text)}</div>' if text else ""
+def answer_html(text, quick=None):
+    if not text: return ""
+    if quick:
+        return (f'<div class="answer"><strong>Quick answer</strong><p class="quick">{esc(quick)}</p>'
+                f'<p class="detail">{esc(text)}</p></div>')
+    return f'<div class="answer"><strong>The short answer</strong>{esc(text)}</div>'
 
 def page(title, description, body, path, ld=(), og_type="website", published=None):
     canonical = BASE + path
@@ -526,7 +530,7 @@ def build_post(po):
     body = (ghero("True EDC blog", po["title"], po["description"], pills, "", crumbs_html(path, trail), PHOTOS.get("posts", {}).get(po["slug"]))
             + '<div class="wrap" style="padding-top:36px;padding-bottom:72px">'
             + (f'<p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>' if items else "")
-            + answer_html(po["answer"])
+            + answer_html(po["answer"], po.get("quick"))
             + f'<div class="post prose" style="max-width:none">{"".join(secs)}</div>'
             + (f'<p class="muted" style="margin:28px 0 0;font-size:14px">Listings checked {checked}. Prices and stock change, so the buttons always show today\'s price on Amazon.</p>' if items else "")
             + faq_html(po.get("faq", []), path) + related_html(path, po.get("related", [])) + "</div>")
@@ -736,7 +740,7 @@ def llms_txt():
         L.append(f"- [{g['title']}]({BASE}/{g['slug']}/): {g['description'].replace('{checked}', nice_date(latest_checked(g['products'])))}")
     L += ["", "## Blog"]
     for po in posts:
-        L.append(f"- [{po['title']}]({BASE}/blog/{po['slug']}/): {po['answer']}")
+        L.append(f"- [{po['title']}]({BASE}/blog/{po['slug']}/): " + (f"Quick answer: {po['quick']} " if po.get("quick") else "") + po['answer'])
     L += ["", "## Shop by budget"] + [f"- [{l}]({BASE}/budget/{s}/): {META_DESC.get(f'/budget/{s}/', b)}" for s, l, b in TIERS]
     L += ["", "## Shop by gear", f"- [All gear]({BASE}/gear/): {META_DESC.get('/gear/', ALL_BLURB)}"] + [
         f"- [{lab}]({BASE}/gear/{sl}/): {META_DESC.get(f'/gear/{sl}/', b)}" for sl, lab, _, b in CATS]
@@ -823,6 +827,7 @@ def main():
     write("/CNAME", "trueedc.com\n")
     write("/.nojekyll", "")
     write("/google805dedd9e17d59fd.html", "google-site-verification: google805dedd9e17d59fd.html")  # Search Console
+    write("/dadfa7ad4fe76b5cbe73da7f355f5a7b.txt", "dadfa7ad4fe76b5cbe73da7f355f5a7b")  # IndexNow key (Bing, Yandex and others)
     if PREVIEW:
         print(f"Preview: built {len(urls)} pages into {OUT}"); return
     sys.path.insert(0, str(ROOT / "tools"))

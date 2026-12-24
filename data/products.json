@@ -137,7 +137,7 @@
   "category": "Multitool",
   "asin": "B000JCN0FG",
   "price": 49.95,
-  "checked": "2026-11-22",
+  "checked": "2026-12-24",
   "facts": [
    "Keychain tool built around spring-action scissors",
    "Knife, tweezers, file and screwdrivers",
@@ -498,6 +498,48 @@
   "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
  },
  {
+  "id": "nitecore-edc29",
+  "name": "Nitecore EDC29",
+  "brand": "Nitecore",
+  "category": "Flashlight",
+  "asin": "B0DHQXJDM2",
+  "price": 109.95,
+  "checked": "2026-12-24",
+  "facts": [
+   "Up to 6,500 lumens, 437 yd peak beam",
+   "Flat body, 5.26 in and 5.64 oz",
+   "USB-C rechargeable, IP54, lockout modes"
+  ],
+  "pitch": "A flat, pocket-clip light with far more output and reach than most EDC lights, charged over USB-C.",
+  "image": "https://nitecorestore.com/cdn/shop/files/FL-NITE-EDC29-BK.png",
+  "image_page": "https://nitecorestore.com/products/nitecore-edc29-usb-c-rechargeable-flat-edc-flashlight",
+  "image_author": "Nitecore",
+  "image_license": "brand photo",
+  "image_fit": "contain",
+  "store": {
+   "name": "Nitecore Store",
+   "awin_mid": 81173,
+   "url": "https://nitecorestore.com/products/nitecore-edc29-usb-c-rechargeable-flat-edc-flashlight",
+   "price": 109.95,
+   "checked": "2026-12-24"
+  }
+ },
+ {
+  "id": "olight-arkpro-ultra",
+  "name": "Olight ArkPro Ultra",
+  "brand": "Olight",
+  "category": "Flashlight",
+  "asin": "B0GHR5DXFC",
+  "price": 129.99,
+  "checked": "2026-12-24",
+  "facts": [
+   "1,700 lumen flood, 800 lumen spot to 205 m",
+   "UV light and green laser",
+   "USB-C and magnetic charging, IPX7"
+  ],
+  "pitch": "A flat four-in-one light: flood, spot, UV and a green laser, with a 2,000 mAh battery and full waterproofing."
+ },
+ {
   "id": "leatherman-rev",
   "name": "Leatherman Rev",
   "brand": "Leatherman",
@@ -510,13 +552,43 @@
    "Stainless steel"
   ],
   "pitch": "Leatherman's entry-level pocket tool. It has real pliers and drivers at a price that makes it an easy first Leatherman.",
-  "checked": "2026-12-22",
+  "checked": "2026-12-24",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leatherman_Rev_%2849114781097%29.jpg/960px-Leatherman_Rev_%2849114781097%29.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Rev_(49114781097).jpg",
   "image_author": "Olgierd",
   "image_license": "CC BY 2.0",
   "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
   "image_pos": "50% 50%"
+ },
+ {
+  "id": "leatherman-bond",
+  "name": "Leatherman Bond",
+  "brand": "Leatherman",
+  "category": "Multitool",
+  "asin": "B092XZ7TJZ",
+  "price": 49.95,
+  "facts": [
+   "14 tools at 5.8 oz, 4 in closed",
+   "Awl, file and an 8 in ruler",
+   "Nothing locks, in the style of the old PST"
+  ],
+  "pitch": "A simple, made-in-Portland Leatherman modeled on the original PST: pliers, cutters, a 420HC blade, an awl and a ruler, with no locks to fuss with.",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "leatherman-rebar",
+  "name": "Leatherman Rebar",
+  "brand": "Leatherman",
+  "category": "Multitool",
+  "asin": "B005KSWIBQ",
+  "price": 99.95,
+  "facts": [
+   "17 tools at 6.65 oz, 4 in closed",
+   "Saw, serrated blade, replaceable cutters",
+   "Every tool locks into place"
+  ],
+  "pitch": "The working Leatherman in a compact size: a saw, plain and serrated blades, replaceable wire cutters and an electrical crimper, and every tool locks open.",
+  "checked": "2026-12-24"
  },
  {
   "id": "leatherman-wingman",
@@ -531,7 +603,7 @@
    "Stainless steel"
   ],
   "pitch": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
   "image_author": "GerifalteDelSabana",
@@ -611,7 +683,7 @@
    "Coyote Tan"
   ],
   "pitch": "Leatherman's outdoor multitool, made for camping and hiking kits rather than the junk drawer.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-24",
   "image": "https://images.unsplash.com/photo-1789289532006-6c565765205f?auto=format&fit=crop&w=960&q=75",
   "image_page": "https://unsplash.com/photos/leatherman-signal-multitool-on-pine-needles-VeoFCTb9Eus",
   "image_author": "Egor Myznik",

@@ -1,14 +1,17 @@
 {
  "/gear/flashlights/": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-24",
   "notes": [
-   "**For the glovebox:** the [Mini Maglite LED AA](/gear/flashlights/#maglite-mini-led-aa) runs on AA batteries you can buy at any gas station. Use lithium AAs if your car gets cold; see [batteries in the cold](/blog/best-edc-flashlight/)."
+   "**For the glovebox:** the [Mini Maglite LED AA](/gear/flashlights/#maglite-mini-led-aa) runs on AA batteries you can buy at any gas station. Use lithium AAs if your car gets cold; see [batteries in the cold](/blog/best-edc-flashlight/).",
+   "**Brightest flat lights:** compare the [Nitecore EDC29 vs Olight ArkPro Ultra](/blog/nitecore-edc29-vs-olight-arkpro-ultra/)."
   ],
   "card_notes": {
    "nitecore-thumb-leo": "Battery: built-in, rechargeable by USB.",
    "nitecore-thumb": "Battery: built-in, rechargeable by USB.",
    "maglite-mini-led-aa": "Battery: 2 AA.",
-   "streamlight-protac-hl": "Battery: CR123A cells."
+   "streamlight-protac-hl": "Battery: CR123A cells.",
+   "nitecore-edc29": "Battery: built-in, rechargeable by USB-C.",
+   "olight-arkpro-ultra": "Battery: 2,000 mAh built-in, USB-C or magnetic charging."
   }
  },
  "/gear/knives/": {
@@ -61,8 +64,8 @@
  },
  "/gear/multitools/": {
   "notes": [
-   "Not sure how big to go? Compare [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/), [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/) or [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/)."
+   "Not sure how big to go? Compare [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/), [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/) or [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/)."
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  }
 }

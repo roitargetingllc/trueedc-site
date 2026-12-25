@@ -15,7 +15,7 @@
   }
  },
  "/gear/knives/": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-25",
   "card_notes": {
    "opinel-no8-inox": "Handle: beech wood.",
    "sencut-tauron": "Handle: black G10.",
@@ -27,7 +27,10 @@
    "sencut-serene": "Handle: black aluminum.",
    "sencut-sachse": "Handle: ivory G10.",
    "kershaw-leek": "Handle: stainless steel with a black coating."
-  }
+  },
+  "notes": [
+   "Bigger budget? Compare the [Spyderco Tenacious vs Kershaw Leek](/blog/spyderco-tenacious-vs-kershaw-leek/)."
+  ]
  },
  "/gear/watches/": {
   "updated": "2026-12-08",
@@ -36,10 +39,11 @@
   ]
  },
  "/gear/keychain/": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-25",
   "notes": [
    "**Skip the split ring:** split rings are hard on fingernails and slow to swap. A locking clip like the [S-Biner MicroLock](/gear/keychain/#nite-ize-s-biner-microlock) lets keys come off in a second, and its gates lock so they don't fall off.",
-   "A key organizer that stacks keys flat in a holder is the other option, if you carry a handful of keys and want them quiet in a pocket. The [Keyport Pivot 2.0](/gear/keychain/#keyport-pivot-2) holds up to eight keys and has a D-ring for a car fob. The [Double Oak key organizer](/gear/keychain/#double-oak-key-organizer) holds up to five in leather over an aluminum frame, for someone who wants it to look dressier."
+   "A key organizer that stacks keys flat in a holder is the other option, if you carry a handful of keys and want them quiet in a pocket. The [Keyport Pivot 2.0](/gear/keychain/#keyport-pivot-2) holds up to eight keys and has a D-ring for a car fob. The [Double Oak key organizer](/gear/keychain/#double-oak-key-organizer) holds up to five in leather over an aluminum frame, for someone who wants it to look dressier.",
+   "Keychain multitools compared: [Classic SD vs Dime vs Micra](/blog/best-keychain-multitools/)."
   ]
  },
  "/gear/pens-notebooks/": {
@@ -64,8 +68,9 @@
  },
  "/gear/multitools/": {
   "notes": [
-   "Not sure how big to go? Compare [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/), [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/) or [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/)."
+   "Not sure how big to go? Compare [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/), [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/) or [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/).",
+   "Keyring size? See [the best keychain multitools](/blog/best-keychain-multitools/)."
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  }
 }

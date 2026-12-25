@@ -6,11 +6,11 @@
   "category": "Multitool",
   "asin": "B092DZCM42",
   "price": 24.0,
-  "checked": "2026-11-15",
+  "checked": "2026-12-25",
   "facts": [
-   "7 functions, including a small blade, screwdriver and key ring",
-   "Swiss made",
-   "Small enough to live on a keychain"
+   "7 functions: blade, scissors, nail file with screwdriver, tweezers, toothpick, key ring",
+   "2.3 in long, 0.7 oz",
+   "Swiss made"
   ],
   "pitch": "The gift nobody returns. It is small enough to forget about until the moment someone needs to open a package, trim a thread or tighten a screw, and then they never forget who gave it to them.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Victorinox_Swiss_Army_Classic_%288383355167%29.jpg/960px-Victorinox_Swiss_Army_Classic_%288383355167%29.jpg",
@@ -137,7 +137,7 @@
   "category": "Multitool",
   "asin": "B000JCN0FG",
   "price": 49.95,
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "facts": [
    "Keychain tool built around spring-action scissors",
    "Knife, tweezers, file and screwdrivers",
@@ -152,12 +152,27 @@
   "image_note": "Cropped."
  },
  {
+  "id": "gerber-dime",
+  "name": "Gerber Dime",
+  "brand": "Gerber",
+  "category": "Multitool",
+  "asin": "B006M9NIDO",
+  "price": 34.99,
+  "checked": "2026-12-25",
+  "facts": [
+   "Spring needlenose pliers and wire cutters",
+   "Scissors, blade, package opener, bottle opener",
+   "2.75 in closed, 2.2 oz"
+  ],
+  "pitch": "A keychain tool with real pliers: spring-loaded needlenose pliers, wire cutters, scissors, a small blade and a bottle opener you can reach with it closed."
+ },
+ {
   "id": "sencut-sachse",
   "name": "SENCUT Sachse",
   "brand": "SENCUT",
   "category": "Knife",
-  "price": 40.13,
-  "checked": "2026-12-13",
+  "price": 53.5,
+  "checked": "2026-12-25",
   "facts": [
    "3.47 inch 9Cr18MoV stainless blade",
    "Ivory G10 handle, about 3.9 ounces",
@@ -173,8 +188,8 @@
    "name": "SENCUT",
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-sachse-s21007-7",
-   "price": 40.13,
-   "checked": "2026-12-13"
+   "price": 53.5,
+   "checked": "2026-12-25"
   }
  },
  {
@@ -224,8 +239,8 @@
   "brand": "Opinel",
   "category": "Knife",
   "asin": "B000UGYWTO",
-  "price": 19.1,
-  "checked": "2026-12-03",
+  "price": 23.0,
+  "checked": "2026-12-25",
   "facts": [
    "3.3 inch Sandvik 12C27 stainless blade",
    "Beech wood handle",
@@ -248,8 +263,8 @@
   "name": "SENCUT Tauron",
   "brand": "SENCUT",
   "category": "Knife",
-  "price": 34.88,
-  "checked": "2026-12-03",
+  "price": 46.5,
+  "checked": "2026-12-25",
   "facts": [
    "3.48 inch D2 steel blade, stonewashed",
    "Black G10 handle",
@@ -265,9 +280,8 @@
    "name": "SENCUT",
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-tauron-s25060-1",
-   "price": 34.88,
-   "checked": "2026-12-08",
-   "was": 46.5
+   "price": 46.5,
+   "checked": "2026-12-25"
   }
  },
  {
@@ -276,8 +290,8 @@
   "brand": "Gerber",
   "category": "Knife",
   "asin": "B000U7LU20",
-  "price": 28.28,
-  "checked": "2026-11-22",
+  "price": 31.99,
+  "checked": "2026-12-25",
   "facts": [
    "3 inch partly serrated stainless blade",
    "Open stainless frame lock",
@@ -296,8 +310,8 @@
   "name": "SENCUT ArcBlast",
   "brand": "SENCUT",
   "category": "Knife",
-  "price": 41.25,
-  "checked": "2026-12-13",
+  "price": 55.0,
+  "checked": "2026-12-25",
   "facts": [
    "2.98 inch 9Cr18MoV stainless blade",
    "Silver aluminum handle, under 3 ounces",
@@ -313,8 +327,8 @@
    "name": "SENCUT",
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-arcblast-s22043b-2",
-   "price": 41.25,
-   "checked": "2026-12-13"
+   "price": 55.0,
+   "checked": "2026-12-25"
   }
  },
  {
@@ -323,12 +337,12 @@
   "brand": "Spyderco",
   "category": "Knife",
   "asin": "B001EI7578",
-  "price": 54.02,
-  "checked": "2026-11-22",
+  "price": 91.0,
+  "checked": "2026-12-25",
   "facts": [
-   "3.39 inch 8Cr13MoV stainless blade",
-   "G-10 handle",
-   "Liner lock, round thumb hole"
+   "3.39 in 8Cr13MoV blade, 4.38 in closed",
+   "G-10 handle, liner lock, 4.2 oz",
+   "Round thumb hole opens with either hand"
   ],
   "pitch": "Spyderco's long-running budget folder. The thumb hole opens it easily with either hand, and it is a common first step up from a cheap knife.",
   "image": "/pimg/spyderco-tenacious.jpg",
@@ -363,8 +377,8 @@
   "name": "SENCUT Squiggy",
   "brand": "SENCUT",
   "category": "Knife",
-  "price": 42.38,
-  "checked": "2026-11-19",
+  "price": 56.5,
+  "checked": "2026-12-25",
   "facts": [
    "3.89 inch 9Cr18MoV stainless blade",
    "G10 handle with room for big hands",
@@ -380,8 +394,8 @@
    "name": "SENCUT",
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-squiggy-s24082a-1",
-   "price": 42.38,
-   "checked": "2026-11-19"
+   "price": 56.5,
+   "checked": "2026-12-25"
   }
  },
  {
@@ -389,8 +403,8 @@
   "name": "SENCUT Serene",
   "brand": "SENCUT",
   "category": "Knife",
-  "price": 41.25,
-  "checked": "2026-11-22",
+  "price": 55.0,
+  "checked": "2026-12-25",
   "facts": [
    "3.48 inch D2 steel blade",
    "Black aluminum handle",
@@ -406,8 +420,8 @@
    "name": "SENCUT",
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-serene-s21022b-1",
-   "price": 41.25,
-   "checked": "2026-11-22"
+   "price": 55.0,
+   "checked": "2026-12-25"
   }
  },
  {
@@ -416,12 +430,12 @@
   "brand": "Kershaw",
   "category": "Knife",
   "asin": "B0009VC9YK",
-  "price": 83.61,
-  "checked": "2026-11-22",
+  "price": 99.99,
+  "checked": "2026-12-25",
   "facts": [
-   "3 inch blade",
-   "SpeedSafe assisted opening",
-   "Frame lock, slim profile"
+   "3 in 14C28N blade, 4 in closed, 3 oz",
+   "Assisted flipper, frame lock, Tip-Lock",
+   "Made in the USA"
   ],
   "pitch": "A slim, dressy folder that disappears in a pocket and flicks open with assisted opening. A gift that looks more expensive than it is.",
   "image": "/pimg/kershaw-leek.jpg",

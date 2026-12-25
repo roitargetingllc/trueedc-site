@@ -1,7 +1,7 @@
 {
  "site": "True EDC",
  "url": "https://trueedc.com/",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Real products picked by True EDC. Budget tiers are approximate; check the retailer for today's price. Retailer links are affiliate links (paid links).",
  "products": [
   {
@@ -11,13 +11,13 @@
    "category": "Multitool",
    "budget": "Under $25",
    "facts": [
-    "7 functions, including a small blade, screwdriver and key ring",
-    "Swiss made",
-    "Small enough to live on a keychain"
+    "7 functions: blade, scissors, nail file with screwdriver, tweezers, toothpick, key ring",
+    "2.3 in long, 0.7 oz",
+    "Swiss made"
    ],
    "summary": "The gift nobody returns. It is small enough to forget about until the moment someone needs to open a package, trim a thread or tighten a screw, and then they never forget who gave it to them.",
-   "listing_checked": "2026-11-15",
-   "price_checked": "2026-11-15",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Victorinox_Swiss_Army_Classic_%288383355167%29.jpg/960px-Victorinox_Swiss_Army_Classic_%288383355167%29.jpg",
    "image_credit": "James Case",
    "image_license": "CC BY 2.0",
@@ -146,8 +146,8 @@
     "About 1.8 ounces"
    ],
    "summary": "Leatherman's keychain tool. Instead of pliers it has proper spring-loaded scissors, which get used far more often for tags, tape and loose threads.",
-   "listing_checked": "2026-12-24",
-   "price_checked": "2026-12-24",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://trueedc.com/pimg/leatherman-micra.jpg",
    "image_credit": "Picanox",
    "image_license": "CC0",
@@ -157,19 +157,37 @@
    "retailer_link_is_paid": true
   },
   {
+   "id": "gerber-dime",
+   "name": "Gerber Dime",
+   "brand": "Gerber",
+   "category": "Multitool",
+   "budget": "Under $50",
+   "facts": [
+    "Spring needlenose pliers and wire cutters",
+    "Scissors, blade, package opener, bottle opener",
+    "2.75 in closed, 2.2 oz"
+   ],
+   "summary": "A keychain tool with real pliers: spring-loaded needlenose pliers, wire cutters, scissors, a small blade and a bottle opener you can reach with it closed.",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
+   "page": "https://trueedc.com/blog/best-keychain-multitools/#gerber-dime",
+   "retailer_link": "https://www.amazon.com/dp/B006M9NIDO?tag=trueedc-20",
+   "retailer_link_is_paid": true
+  },
+  {
    "id": "sencut-sachse",
    "name": "SENCUT Sachse",
    "brand": "SENCUT",
    "category": "Knife",
-   "budget": "Under $50",
+   "budget": "Worth the splurge",
    "facts": [
     "3.47 inch 9Cr18MoV stainless blade",
     "Ivory G10 handle, about 3.9 ounces",
     "Button lock on ceramic ball bearings"
    ],
    "summary": "A full-size folder for camping, yard work and lots of cardboard. It runs smooth on bearings and stays under $50.",
-   "listing_checked": "2026-12-13",
-   "price_checked": "2026-12-13",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://cdn.shopify.com/s/files/1/0477/0968/3874/files/sencut-sachse-flipper-button-lock-thumb-stud-knife-ivory-g10-handle-347-satin-finished-9cr18mov-blade-s21007-7-sencut-5655623.jpg",
    "image_credit": "SENCUT",
    "image_license": "brand photo",
@@ -177,8 +195,8 @@
    "page": "https://trueedc.com/best-edc-gifts-2026/#sencut-sachse",
    "brand_store": "SENCUT",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=51423&awinaffid=3157040&ued=https%3A%2F%2Fwww.sencut.com%2Fproducts%2Fsencut-sachse-s21007-7",
-   "brand_store_price_usd": 40.13,
-   "brand_store_price_checked": "2026-12-13"
+   "brand_store_price_usd": 53.5,
+   "brand_store_price_checked": "2026-12-25"
   },
   {
    "id": "leatherman-skeletool-cx",
@@ -235,8 +253,8 @@
     "Virobloc locking ring"
    ],
    "summary": "The French classic: a light wooden-handled folder that has been in pockets for over a century. The stainless blade shrugs off food and damp weather, and a twist of the ring locks it open.",
-   "listing_checked": "2026-12-03",
-   "price_checked": "2026-12-03",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://trueedc.com/pimg/opinel-no8-inox.jpg",
    "image_credit": "fitm",
    "image_license": "CC BY-SA 3.0",
@@ -257,8 +275,8 @@
     "Flipper or thumb stud, ball-bearing pivot, liner lock"
    ],
    "summary": "A full-size folder with a grippy G10 handle and a hard-wearing D2 blade, for camping, yard work and a lot of cardboard.",
-   "listing_checked": "2026-12-03",
-   "price_checked": "2026-12-03",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://www.sencut.com/cdn/shop/files/sencut-tauron-flipper-thumb-stud-knife-black-g10-handle-348-stonewashed-d2-blade-s25060-1-sencut-5926045_1024x.jpg?v=1767690010",
    "image_credit": "SENCUT",
    "image_license": "brand photo",
@@ -266,8 +284,8 @@
    "page": "https://trueedc.com/blog/best-edc-knife-under-50/#sencut-tauron",
    "brand_store": "SENCUT",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=51423&awinaffid=3157040&ued=https%3A%2F%2Fwww.sencut.com%2Fproducts%2Fsencut-tauron-s25060-1",
-   "brand_store_price_usd": 34.88,
-   "brand_store_price_checked": "2026-12-08"
+   "brand_store_price_usd": 46.5,
+   "brand_store_price_checked": "2026-12-25"
   },
   {
    "id": "gerber-paraframe-1",
@@ -281,8 +299,8 @@
     "Pocket clip"
    ],
    "summary": "A skeletonized steel frame keeps it light and simple. The serrated part of the blade chews through rope, cord and packing straps.",
-   "listing_checked": "2026-11-22",
-   "price_checked": "2026-11-22",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://trueedc.com/pimg/gerber-paraframe-1.jpg",
    "image_credit": "Picanox",
    "image_license": "CC0",
@@ -296,15 +314,15 @@
    "name": "SENCUT ArcBlast",
    "brand": "SENCUT",
    "category": "Knife",
-   "budget": "Under $50",
+   "budget": "Worth the splurge",
    "facts": [
     "2.98 inch 9Cr18MoV stainless blade",
     "Silver aluminum handle, under 3 ounces",
     "Button lock, opens by flipper or thumb stud"
    ],
    "summary": "A just-under-3 inch folder with a metal handle that feels solid without weighing down a pocket. The button lock makes it easy to close one handed.",
-   "listing_checked": "2026-12-13",
-   "price_checked": "2026-12-13",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://cdn.shopify.com/s/files/1/0477/0968/3874/files/sencut-arcblast-flipper-button-lock-thumb-stud-knife-aluminum-handle-298-9cr18mov-blade-s22043b-2-595128.jpg",
    "image_credit": "SENCUT",
    "image_license": "brand photo",
@@ -312,8 +330,8 @@
    "page": "https://trueedc.com/blog/how-to-build-an-edc-kit/#sencut-arcblast",
    "brand_store": "SENCUT",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=51423&awinaffid=3157040&ued=https%3A%2F%2Fwww.sencut.com%2Fproducts%2Fsencut-arcblast-s22043b-2",
-   "brand_store_price_usd": 41.25,
-   "brand_store_price_checked": "2026-12-13"
+   "brand_store_price_usd": 55.0,
+   "brand_store_price_checked": "2026-12-25"
   },
   {
    "id": "spyderco-tenacious",
@@ -322,18 +340,18 @@
    "category": "Knife",
    "budget": "Worth the splurge",
    "facts": [
-    "3.39 inch 8Cr13MoV stainless blade",
-    "G-10 handle",
-    "Liner lock, round thumb hole"
+    "3.39 in 8Cr13MoV blade, 4.38 in closed",
+    "G-10 handle, liner lock, 4.2 oz",
+    "Round thumb hole opens with either hand"
    ],
    "summary": "Spyderco's long-running budget folder. The thumb hole opens it easily with either hand, and it is a common first step up from a cheap knife.",
-   "listing_checked": "2026-11-22",
-   "price_checked": "2026-11-22",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://trueedc.com/pimg/spyderco-tenacious.jpg",
    "image_credit": "James Case",
    "image_license": "CC BY 2.0",
    "image_page": "https://commons.wikimedia.org/wiki/File:Spyderco_Tenacious_%2834110141840%29.jpg",
-   "page": "https://trueedc.com/blog/best-edc-knife-under-50/#spyderco-tenacious",
+   "page": "https://trueedc.com/blog/spyderco-tenacious-vs-kershaw-leek/#spyderco-tenacious",
    "retailer_link": "https://www.amazon.com/dp/B001EI7578?tag=trueedc-20",
    "retailer_link_is_paid": true
   },
@@ -364,15 +382,15 @@
    "name": "SENCUT Squiggy",
    "brand": "SENCUT",
    "category": "Knife",
-   "budget": "Under $50",
+   "budget": "Worth the splurge",
    "facts": [
     "3.89 inch 9Cr18MoV stainless blade",
     "G10 handle with room for big hands",
     "Button lock, flipper and thumb hole"
    ],
    "summary": "The big one of the bunch. Pick it if you have large hands or want the most blade you can get for the money.",
-   "listing_checked": "2026-11-19",
-   "price_checked": "2026-11-19",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://cdn.shopify.com/s/files/1/0477/0968/3874/files/sencut-squiggy-flipper-thumb-hole-button-lock-knife-white-black-g10-handle-389-satin-finished-9cr18mov-blade-s24082a-1-sencut-684108.jpg?v=1744019280",
    "image_credit": "SENCUT",
    "image_license": "brand photo",
@@ -380,23 +398,23 @@
    "page": "https://trueedc.com/blog/best-edc-knife-under-50/#sencut-squiggy",
    "brand_store": "SENCUT",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=51423&awinaffid=3157040&ued=https%3A%2F%2Fwww.sencut.com%2Fproducts%2Fsencut-squiggy-s24082a-1",
-   "brand_store_price_usd": 42.38,
-   "brand_store_price_checked": "2026-11-19"
+   "brand_store_price_usd": 56.5,
+   "brand_store_price_checked": "2026-12-25"
   },
   {
    "id": "sencut-serene",
    "name": "SENCUT Serene",
    "brand": "SENCUT",
    "category": "Knife",
-   "budget": "Under $50",
+   "budget": "Worth the splurge",
    "facts": [
     "3.48 inch D2 steel blade",
     "Black aluminum handle",
     "Button lock, flipper or thumb stud"
    ],
    "summary": "A bigger sibling to the ArcBlast, with the same easy one-handed button lock and a longer D2 blade for outdoor work.",
-   "listing_checked": "2026-11-22",
-   "price_checked": "2026-11-22",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://cdn.shopify.com/s/files/1/0477/0968/3874/products/sencut-serene-flipper-button-lock-thumb-stud-knife-black-aluminum-handle-348-black-stonewashed-d2-blade-s21022b-1-789967.jpg?v=1695128483",
    "image_credit": "SENCUT",
    "image_license": "brand photo",
@@ -404,8 +422,8 @@
    "page": "https://trueedc.com/blog/best-edc-knife-under-50/#sencut-serene",
    "brand_store": "SENCUT",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=51423&awinaffid=3157040&ued=https%3A%2F%2Fwww.sencut.com%2Fproducts%2Fsencut-serene-s21022b-1",
-   "brand_store_price_usd": 41.25,
-   "brand_store_price_checked": "2026-11-22"
+   "brand_store_price_usd": 55.0,
+   "brand_store_price_checked": "2026-12-25"
   },
   {
    "id": "kershaw-leek",
@@ -414,18 +432,18 @@
    "category": "Knife",
    "budget": "Worth the splurge",
    "facts": [
-    "3 inch blade",
-    "SpeedSafe assisted opening",
-    "Frame lock, slim profile"
+    "3 in 14C28N blade, 4 in closed, 3 oz",
+    "Assisted flipper, frame lock, Tip-Lock",
+    "Made in the USA"
    ],
    "summary": "A slim, dressy folder that disappears in a pocket and flicks open with assisted opening. A gift that looks more expensive than it is.",
-   "listing_checked": "2026-11-22",
-   "price_checked": "2026-11-22",
+   "listing_checked": "2026-12-25",
+   "price_checked": "2026-12-25",
    "image": "https://trueedc.com/pimg/kershaw-leek.jpg",
    "image_credit": "James Case",
    "image_license": "CC BY 2.0",
    "image_page": "https://commons.wikimedia.org/wiki/File:Kershaw_Leek_%2837009688975%29.jpg",
-   "page": "https://trueedc.com/blog/best-edc-gifts-for-dads/#kershaw-leek",
+   "page": "https://trueedc.com/blog/spyderco-tenacious-vs-kershaw-leek/#kershaw-leek",
    "retailer_link": "https://www.amazon.com/dp/B0009VC9YK?tag=trueedc-20",
    "retailer_link_is_paid": true
   },

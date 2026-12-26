@@ -7,7 +7,7 @@
   "date": "2026-12-25",
   "tag": "Comparison",
   "quick": "Pick the Victorinox Classic SD for the lightest tool with scissors, the Gerber Dime if you want pliers on your keys, and the Leatherman Micra for the best scissors and a 25-year warranty.",
-  "answer": "The Victorinox Classic SD is $24 at Victorinox, 7 functions at 0.7 oz. The Gerber Dime is $34.99 at Gerber, with spring pliers, wire cutters and scissors at 2.2 oz. The Leatherman Micra is $49.95 at Leatherman, 10 tools built around spring-action scissors at 1.8 oz, with a 25-year warranty.",
+  "answer": "The Victorinox Classic SD is $24 at Victorinox, 7 functions at 0.8 oz. The Gerber Dime is $34.99 at Gerber, with spring pliers, wire cutters and scissors at 2.2 oz. The Leatherman Micra is $49.95 at Leatherman, 10 tools built around spring-action scissors at 1.8 oz, with a 25-year warranty.",
   "sections": [
    {
     "h2": "The short answer",
@@ -32,7 +32,7 @@
    {
     "h2": "Weight on your keys",
     "paras": [
-     "Victorinox lists the Classic SD at 2.3 in and 0.7 oz, about what a car key weighs. Leatherman lists the Micra at 2.5 in and 1.8 oz. Gerber lists the Dime at 2.75 in closed and 2.2 oz.",
+     "Victorinox lists the Classic SD at 2.3 in and 0.8 oz, about what a car key weighs. Leatherman lists the Micra at 2.5 in and 1.8 oz. Gerber lists the Dime at 2.75 in closed and 2.2 oz.",
      "If you carry a big bunch of keys already, the Classic SD adds the least."
     ]
    },
@@ -57,6 +57,7 @@
      "**Pick the Classic SD** for most keyrings and the smallest budget.",
      "**Pick the Dime** for small repairs that need pliers.",
      "**Pick the Micra** for scissors you'll use every day and a 25-year warranty.",
+     "Just these two? See [Leatherman Micra vs Victorinox Classic SD](/blog/leatherman-micra-vs-victorinox-classic-sd/).",
      "Want something bigger? See the [best multitools by budget](/blog/best-pocket-multitool/), our [keychain picks](/gear/keychain/), all of our [multitool picks](/gear/multitools/) or [what EDC means](/blog/what-is-edc/)."
     ]
    }
@@ -64,7 +65,7 @@
   "faq": [
    {
     "q": "What is the lightest keychain multitool here?",
-    "a": "The Victorinox Classic SD, at 0.7 oz according to Victorinox."
+    "a": "The Victorinox Classic SD, at 0.8 oz according to Victorinox."
    },
    {
     "q": "Which keychain multitool has pliers?",
@@ -76,10 +77,10 @@
    }
   ],
   "related": [
+   "leatherman-micra-vs-victorinox-classic-sd",
    "best-pocket-multitool",
    "best-keychain-flashlight",
-   "what-is-edc",
-   "which-leatherman-to-buy"
+   "what-is-edc"
   ]
  },
  {
@@ -656,18 +657,59 @@
  },
  {
   "slug": "which-leatherman-to-buy",
-  "title": "Which Leatherman Should You Buy? Rev vs Wingman vs Sidekick vs Skeletool vs Signal",
-  "description": "Leatherman makes a dozen look-alike multitools. Here is what actually separates the popular models, and which one fits the way you'll use it.",
+  "title": "Which Leatherman to Buy (2026): Rev vs Wingman vs Sidekick, by Budget",
+  "description": "Which Leatherman to buy: Rev ($44.95), Wingman ($49.95) or Sidekick ($69.95), with Leatherman's own prices and weights, plus the Skeletool and Signal.",
   "date": "2026-11-19",
   "tag": "Multitools",
-  "answer": "For most people the Leatherman Sidekick is the one to buy: 14 tools including a saw, spring-action pliers, and blades that open from the outside. Pick the Wingman or Rev to spend less, the Skeletool CX to carry light, and the Signal for camping.",
+  "answer": "At Leatherman's store on Dec 26, 2026 the Rev is $44.95, the Wingman $49.95 and the Sidekick $69.95. All three have 14 tools, a locking 2.6 in blade and a 3.8 in closed length. The Sidekick adds a saw, the Wingman adds spring scissors, and the Rev is the lightest at 5.9 oz.",
   "sections": [
    {
     "h2": "The short version",
     "paras": [
      "Every full-size Leatherman has pliers, wire cutters, a knife and screwdrivers. What changes from model to model is how many extras you get, how heavy the tool is, and whether you can reach the blades without opening the handles.",
-     "Leatherman lists a 25-year warranty on all of the tools below, so the choice is about fit, not about which one will last."
-    ]
+     "Leatherman lists a 25-year warranty on all of the tools below, so the choice is about fit, not about which one will last.",
+     "Prices and specs below are from Leatherman's own product pages, checked Dec 26, 2026."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Rev",
+      "Wingman",
+      "Sidekick"
+     ],
+     "rows": [
+      [
+       "Price",
+       "$44.95",
+       "$49.95",
+       "$69.95"
+      ],
+      [
+       "Tools",
+       "14",
+       "14",
+       "14"
+      ],
+      [
+       "Weight",
+       "5.9 oz",
+       "7 oz",
+       "7 oz"
+      ],
+      [
+       "Standout",
+       "Lightest, no springs",
+       "Spring scissors",
+       "Saw"
+      ],
+      [
+       "Blade",
+       "2.6 in, locks",
+       "2.6 in, locks",
+       "2.6 in, locks"
+      ]
+     ]
+    }
    },
    {
     "h2": "Best for most people: Sidekick",
@@ -689,18 +731,33 @@
     ]
    },
    {
-    "h2": "Carrying light: Skeletool CX",
+    "h2": "Rev vs Sidekick",
     "paras": [
-     "The Skeletool CX trims the list to 7 tools, the ones you actually reach for: pliers, wire cutters, a 154CM steel blade, a bit driver and a carabiner that doubles as a bottle opener. At about 5 ounces it's Leatherman's lightest pliers-based tool, and the easiest full-size one to forget you're carrying."
+     "The Rev and the Sidekick share a 3.8 in frame, 14 tools and a 2.6 in locking blade that opens from the outside. The Sidekick adds a saw and spring-action pliers, and weighs 7 oz against the Rev's 5.9 oz.",
+     "At Leatherman's store the Sidekick costs $25 more. Pay it if you'd use the saw on branches, PVC or plastic. If not, the Rev covers the same daily jobs for less."
+    ]
+   },
+   {
+    "h2": "Rev vs Wingman",
+    "paras": [
+     "The Wingman is $5 more than the Rev at Leatherman's store and 1.1 oz heavier. For that you get spring-action pliers and spring scissors, which the Rev doesn't have.",
+     "Pick the Wingman if you want scissors on a full-size tool. Pick the Rev to save the money and the weight."
+    ]
+   },
+   {
+    "h2": "Carrying light: Skeletool",
+    "paras": [
+     "The Skeletool trims the list to 7 tools, the ones you actually reach for: pliers, wire cutters, a combo blade, a bit driver with 4 bits and a carabiner that doubles as a bottle opener. At about 5 oz it's Leatherman's lightest full-size pliers tool. The stainless version is $89.95 at Leatherman, and the Skeletool CX with a 154CM blade is $99.95."
     ],
     "products": [
+     "leatherman-skeletool",
      "leatherman-skeletool-cx"
     ]
    },
    {
     "h2": "Camping and hiking: Signal",
     "paras": [
-     "The Signal is built for the outdoors. Among its 19 tools are a ferro rod for starting fires, a safety whistle, a hammer surface for tent stakes and a diamond-coated sharpener for touching up the blade. It's 4.5 inches long and about 7.5 ounces. Leatherman sells the sheath separately."
+     "The Signal is built for the outdoors, at $149.95 at Leatherman. Among its 19 tools are a ferro rod for starting fires, a safety whistle, a hammer surface for tent stakes and a diamond-coated sharpener for touching up the blade. It's 4.5 inches long and about 7.5 ounces. Leatherman sells the sheath separately."
     ],
     "products": [
      "leatherman-signal"
@@ -712,7 +769,8 @@
      "Leatherman's bigger tools add more tools and more weight. They make sense on a belt or in a truck for people who use pliers all day, but for a pocket the models above cover the same everyday jobs with less bulk.",
      "If you're torn between a small tool and the Wave+, we compare them in [Leatherman Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/) and [Leatherman Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/).",
      "Weighing the Surge against a lighter tool? See [Leatherman Wingman vs Surge](/blog/leatherman-wingman-vs-surge/), or [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/) for the mid-size picks.",
-     "Between the Rev and the Wave+ sits the Rebar: see [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/)."
+     "Between the Rev and the Wave+ sits the Rebar: see [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/).",
+     "Want something for your keys instead? See [Leatherman Micra vs Victorinox Classic SD](/blog/leatherman-micra-vs-victorinox-classic-sd/)."
     ]
    }
   ],
@@ -723,7 +781,15 @@
    },
    {
     "q": "Which Leatherman is best for everyday carry?",
-    "a": "The Skeletool CX if you want light and simple, or the Sidekick if you want more tools and a saw."
+    "a": "The Skeletool if you want light and simple, or the Sidekick if you want more tools and a saw."
+   },
+   {
+    "q": "Is the Sidekick worth $25 more than the Rev?",
+    "a": "Yes if you'd use the saw. It also has spring-action pliers. Otherwise the Rev does the same daily jobs and weighs 1.1 oz less."
+   },
+   {
+    "q": "Should I get the Rev or the Wingman?",
+    "a": "The Wingman if you want scissors and spring-action pliers. The Rev saves $5 and 1.1 oz."
    },
    {
     "q": "What is the cheapest Leatherman worth buying?",
@@ -740,8 +806,9 @@
    "leatherman-skeletool-vs-wingman-vs-sidekick",
    "leatherman-rev-vs-wave-plus"
   ],
-  "seo_title": "Which Leatherman to Buy? Rev vs Wingman vs Sidekick and More | True EDC",
-  "quick": "Pick the Sidekick for most people, the Rev or Wingman to spend less, the Skeletool to carry light, and the Signal for camping."
+  "seo_title": "Which Leatherman to Buy (2026): Rev vs Wingman vs Sidekick | True EDC",
+  "quick": "Pick the Sidekick for most people, the Rev ($44.95) or Wingman ($49.95) to spend less, the Skeletool to carry light, and the Signal for camping.",
+  "updated": "2026-12-26"
  },
  {
   "slug": "secret-santa-gifts-under-25",
@@ -1360,6 +1427,7 @@
    }
   ],
   "related": [
+   "nitecore-thumb-vs-thumb-leo",
    "edc-flashlight-vs-headlamp",
    "edc-stocking-stuffers-under-25"
   ],
@@ -1791,5 +1859,236 @@
    "gear/multitools"
   ],
   "updated": "2026-12-08"
+ },
+ {
+  "slug": "leatherman-micra-vs-victorinox-classic-sd",
+  "title": "Leatherman Micra vs Victorinox Classic SD: Which Keyring Tool?",
+  "seo_title": "Leatherman Micra vs Victorinox Classic SD (2026) | True EDC",
+  "description": "Leatherman Micra vs Victorinox Classic SD: spring scissors and 10 tools for $49.95, or the lightest keyring tool at $24 with a lifetime warranty. Brand specs side by side.",
+  "date": "2026-12-26",
+  "tag": "Comparison",
+  "quick": "Pick the Victorinox Classic SD for the lightest keyring tool at $24 with a lifetime warranty, and the Leatherman Micra at $49.95 if you want bigger spring scissors, a Phillips driver, a bottle opener and a ruler.",
+  "answer": "Victorinox lists the Classic SD at $24: 7 functions, 2.3 in long and 0.8 oz, with a lifetime warranty. Leatherman lists the Micra at $49.95: 10 tools built around spring-action scissors, 2.5 in closed and 1.8 oz, with a 25-year warranty.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are scissors-first tools for your keys. The Classic SD is smaller, lighter and half the price. The Micra has bigger spring scissors and more drivers.",
+     "Prices and specs are from Victorinox's and Leatherman's own product pages, checked Dec 26, 2026."
+    ],
+    "products": [
+     "victorinox-classic-sd",
+     "leatherman-micra"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Classic SD",
+      "Micra"
+     ],
+     "rows": [
+      [
+       "Price (brand store)",
+       "$24",
+       "$49.95"
+      ],
+      [
+       "Tools",
+       "7 functions",
+       "10 tools"
+      ],
+      [
+       "Closed length",
+       "2.3 in",
+       "2.5 in"
+      ],
+      [
+       "Weight",
+       "0.8 oz",
+       "1.8 oz"
+      ],
+      [
+       "Scissors",
+       "Small scissors",
+       "Spring-action scissors"
+      ],
+      [
+       "Warranty",
+       "Lifetime",
+       "25 years"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Size and weight on your keys",
+    "paras": [
+     "Victorinox lists the Classic SD at 2.3 in long and 0.8 oz. Leatherman lists the Micra at 2.5 in closed and 1.8 oz, so it adds about an ounce to your keys.",
+     "The Classic SD has smooth plastic scales. The Micra is stainless steel, which is why it weighs more."
+    ]
+   },
+   {
+    "h2": "Scissors: the biggest difference",
+    "paras": [
+     "The Micra is built around its scissors. They're spring-action, so they open on their own after each cut, and they're bigger than the Classic SD's.",
+     "The Classic SD's scissors are small but handle tags, threads and nails. If you cut tape and packaging every day, the Micra's are easier on the hand."
+    ]
+   },
+   {
+    "h2": "What the Micra adds",
+    "paras": [
+     "Leatherman lists 10 tools on the Micra: a 420HC knife, spring-action scissors, a flat/Phillips screwdriver, a 4.7 in ruler, a nail cleaner, tweezers, a bottle opener, a nail file and medium and extra-small screwdrivers.",
+     "The Classic SD has a small blade, scissors, a nail file with a 2.5 mm flat screwdriver, tweezers, a toothpick and a key ring. There's no Phillips driver, bottle opener or ruler."
+    ]
+   },
+   {
+    "h2": "Warranty and price",
+    "paras": [
+     "Victorinox covers the Classic SD with a lifetime warranty. Leatherman gives the Micra 25 years.",
+     "At Dec 26 brand prices the Micra costs about twice as much: $49.95 against $24. Neither can go in a US carry-on bag, since both have blades."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Classic SD** for most keyrings, the smallest budget and the least weight.",
+     "**Pick the Micra** if you use scissors every day or want a Phillips driver and a bottle opener on your keys.",
+     "Want pliers instead? See [the best keychain multitools](/blog/best-keychain-multitools/), which adds the Gerber Dime. Or browse our [keychain picks](/gear/keychain/), [multitools by budget](/blog/best-pocket-multitool/) and [stocking stuffers under $25](/edc-stocking-stuffers-under-25/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Leatherman Micra worth it over a Swiss Army knife?",
+    "a": "If you use scissors a lot, yes: the Micra's spring scissors are bigger, and it adds a Phillips driver, a ruler and a bottle opener. For light use, the $24 Classic SD covers the same small jobs."
+   },
+   {
+    "q": "Which is lighter, the Micra or the Classic SD?",
+    "a": "The Classic SD: 0.8 oz according to Victorinox, against 1.8 oz for the Micra according to Leatherman."
+   },
+   {
+    "q": "Can I fly with a Micra or a Classic SD?",
+    "a": "Not in a US carry-on, because both have blades. Pack them in checked bags."
+   }
+  ],
+  "related": [
+   "best-keychain-multitools",
+   "best-pocket-multitool",
+   "which-leatherman-to-buy",
+   "what-is-edc"
+  ]
+ },
+ {
+  "slug": "nitecore-thumb-vs-thumb-leo",
+  "title": "Nitecore THUMB vs THUMB LEO: Red Light or UV?",
+  "seo_title": "Nitecore THUMB vs THUMB LEO (2026) | True EDC",
+  "description": "Nitecore THUMB vs THUMB LEO: a $19.95 clip light with a red side light, or a $24.99 version with a UV light and a red and blue signal. Store specs side by side.",
+  "date": "2026-12-26",
+  "tag": "Comparison",
+  "quick": "Pick the THUMB ($19.95) for a plain clip light with a red light for night use, and the THUMB LEO ($24.99) if you'd use a UV light for checking stains, cash or pet accidents.",
+  "answer": "Nitecore Store lists the THUMB at $19.95: up to 85 lumens of white light plus a red side light. The THUMB LEO is $24.99: 45 lumens of white light, a 500mW UV light and a red and blue signal light. Both weigh 0.88 oz, are rated IP65 and have a tilting head.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "These are the same small clip-on light with different side lights. The THUMB has a red light for night use. The THUMB LEO swaps it for a UV light and a red and blue signal.",
+     "Prices and specs are from Nitecore Store's product pages, checked Dec 26, 2026."
+    ],
+    "products": [
+     "nitecore-thumb",
+     "nitecore-thumb-leo"
+    ],
+    "table": {
+     "head": [
+      "",
+      "THUMB",
+      "THUMB LEO"
+     ],
+     "rows": [
+      [
+       "Price (Nitecore Store)",
+       "$19.95",
+       "$24.99"
+      ],
+      [
+       "White light",
+       "Up to 85 lumens",
+       "45 lumens"
+      ],
+      [
+       "Side light",
+       "Red",
+       "UV, plus red and blue signal"
+      ],
+      [
+       "Weight",
+       "0.88 oz",
+       "0.88 oz"
+      ],
+      [
+       "Water rating",
+       "IP65",
+       "IP65"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "White light and runtime",
+    "paras": [
+     "Nitecore Store lists the THUMB at up to 85 lumens with three brightness levels. Its runtime table shows 45 minutes on high and 22 hours on low.",
+     "The THUMB LEO lists 45 lumens of white light with a 2 hour runtime. For a keyhole or a dark bag, either is plenty."
+    ]
+   },
+   {
+    "h2": "UV: what it's actually for",
+    "paras": [
+     "The THUMB LEO's 500mW UV light makes some things glow: pet urine on carpet, security marks on banknotes, scorpions on a camping trip and leaks with UV dye added.",
+     "Some buyers on Nitecore Store say the UV isn't very bright, so think of it as a spotting light for close up. Never shine UV into anyone's eyes."
+    ]
+   },
+   {
+    "h2": "Red light vs red and blue signal",
+    "paras": [
+     "The THUMB's red side light is easier on your night vision for reading a map or checking on a sleeping kid.",
+     "The THUMB LEO's red and blue light alternates as a signal, and Nitecore lists it at 48 hours. It's meant to be seen, not to read by."
+    ]
+   },
+   {
+    "h2": "Same body, same charging",
+    "paras": [
+     "Both are 2.91 in long, 0.88 oz with the clip and rated IP65 for rain. Both have a built-in battery and a head that tilts to aim the beam while it hangs off a strap or a cap brim.",
+     "Nitecore Store says THUMB LEO units made after Oct 20, 2025 charge by USB-C."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the THUMB** for the lower price, more white light and a red night light.",
+     "**Pick the THUMB LEO** if you'd use UV for stains, cash checks or camping, and don't mind dimmer white light.",
+     "More options: see our [keychain flashlights](/blog/best-keychain-flashlight/), all of our [flashlight picks](/gear/flashlights/) and [stocking stuffers under $25](/edc-stocking-stuffers-under-25/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between the Nitecore THUMB and THUMB LEO?",
+    "a": "The side light. The THUMB has a red light, and the THUMB LEO has a UV light and a red and blue signal. The LEO's white light is 45 lumens, against up to 85 lumens on the THUMB."
+   },
+   {
+    "q": "What is a UV keychain light good for?",
+    "a": "Spotting things that glow under UV, like pet stains, banknote security marks and scorpions. Never shine it into anyone's eyes."
+   },
+   {
+    "q": "Is the Nitecore THUMB waterproof?",
+    "a": "Both are rated IP65, which covers rain and splashes, not dunking."
+   }
+  ],
+  "related": [
+   "best-keychain-flashlight",
+   "edc-flashlight-vs-headlamp",
+   "best-edc-flashlight",
+   "best-keychain-multitools"
+  ]
  }
 ]

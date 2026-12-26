@@ -1,7 +1,7 @@
 {
  "site": "True EDC",
  "url": "https://trueedc.com/",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Real products picked by True EDC. Budget tiers are approximate; check the retailer for today's price. Retailer links are affiliate links (paid links).",
  "products": [
   {
@@ -12,12 +12,12 @@
    "budget": "Under $25",
    "facts": [
     "7 functions: blade, scissors, nail file with screwdriver, tweezers, toothpick, key ring",
-    "2.3 in long, 0.7 oz",
-    "Swiss made"
+    "2.3 in long, 0.8 oz",
+    "Swiss made, lifetime warranty"
    ],
    "summary": "The gift nobody returns. It is small enough to forget about until the moment someone needs to open a package, trim a thread or tighten a screw, and then they never forget who gave it to them.",
-   "listing_checked": "2026-12-25",
-   "price_checked": "2026-12-25",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Victorinox_Swiss_Army_Classic_%288383355167%29.jpg/960px-Victorinox_Swiss_Army_Classic_%288383355167%29.jpg",
    "image_credit": "James Case",
    "image_license": "CC BY 2.0",
@@ -33,13 +33,13 @@
    "category": "Flashlight",
    "budget": "Under $25",
    "facts": [
-    "45 lumens white plus UV",
-    "Red and blue side light",
-    "Head tilts, USB rechargeable"
+    "45 lumens white plus a 500mW UV light",
+    "Red and blue signal light",
+    "Tilting head, USB-C rechargeable, 0.88 oz"
    ],
    "summary": "A tiny clip-on light with a tilting head and a UV mode for spotting stains, checking bills or finding a pet accident. It hangs off keys, a zipper or a cap brim.",
-   "listing_checked": "2026-12-23",
-   "price_checked": "2026-12-23",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://s3.amazonaws.com/nitecorestore.com/Images/T+Series/FL-NITE-THUMB-LEO.jpg",
    "image_credit": "Nitecore",
    "image_license": "brand photo",
@@ -48,7 +48,7 @@
    "brand_store": "Nitecore Store",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=81173&awinaffid=3157040&ued=https%3A%2F%2Fnitecorestore.com%2Fproducts%2Fnitecore-thumb-leo-uv-usb-rechargeable-led-keychain-light",
    "brand_store_price_usd": 24.99,
-   "brand_store_price_checked": "2026-12-23"
+   "brand_store_price_checked": "2026-12-26"
   },
   {
    "id": "nite-ize-s-biner-microlock",
@@ -141,13 +141,13 @@
    "category": "Multitool",
    "budget": "Under $50",
    "facts": [
-    "Keychain tool built around spring-action scissors",
-    "Knife, tweezers, file and screwdrivers",
-    "About 1.8 ounces"
+    "10 tools built around spring-action scissors",
+    "420HC knife, flat/Phillips driver, ruler, bottle opener",
+    "2.5 in closed, 1.8 oz, 25-year warranty"
    ],
    "summary": "Leatherman's keychain tool. Instead of pliers it has proper spring-loaded scissors, which get used far more often for tags, tape and loose threads.",
-   "listing_checked": "2026-12-25",
-   "price_checked": "2026-12-25",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://trueedc.com/pimg/leatherman-micra.jpg",
    "image_credit": "Picanox",
    "image_license": "CC0",
@@ -209,8 +209,8 @@
     "Lightweight, built for everyday carry"
    ],
    "summary": "A full-size Leatherman that disappears in a pocket. If the person on your list already has a cheap multitool, this is the one that replaces it for good.",
-   "listing_checked": "2026-11-20",
-   "price_checked": "2026-11-20",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg",
    "image_credit": "Olgierd",
    "image_license": "CC BY 2.0",
@@ -227,12 +227,12 @@
    "budget": "Worth the splurge",
    "facts": [
     "14 tools, including a saw",
-    "Spring-action pliers",
-    "Blades open from outside"
+    "Spring-action pliers, 7 oz",
+    "3.8 in closed, locking blade"
    ],
    "summary": "Leatherman's pick for a first full-size tool. The plain and serrated blades open from the outside with one hand, the pliers spring open on their own, and there's a real saw for branches and plastic. A lot of tool for the money.",
-   "listing_checked": "2026-12-23",
-   "price_checked": "2026-12-23",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://trueedc.com/pimg/leatherman-sidekick.jpg",
    "image_credit": "Olgierd",
    "image_license": "CC BY 2.0",
@@ -477,12 +477,12 @@
    "budget": "Under $25",
    "facts": [
     "Up to 85 lumens white, plus a red side light",
-    "Head tilts up to 90 degrees",
-    "USB rechargeable, clips to keys or a cap"
+    "Head tilts over 120 degrees",
+    "USB rechargeable, 0.88 oz, IP65"
    ],
    "summary": "A tiny clip-on light whose head tilts, so it points where you need it while hanging off your keys, a bag strap or a cap brim.",
-   "listing_checked": "2026-12-23",
-   "price_checked": "2026-12-23",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://s3.amazonaws.com/nitecorestore.com/Images/T+Series/FL-NITE-THUMB.jpg",
    "image_credit": "Nitecore",
    "image_license": "brand photo",
@@ -491,7 +491,7 @@
    "brand_store": "Nitecore Store",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=81173&awinaffid=3157040&ued=https%3A%2F%2Fnitecorestore.com%2Fproducts%2Fnitecore-thumb-usb-rechargeable-white-red-tiltable-led-keychain-light",
    "brand_store_price_usd": 19.95,
-   "brand_store_price_checked": "2026-12-23"
+   "brand_store_price_checked": "2026-12-26"
   },
   {
    "id": "streamlight-protac-hl",
@@ -566,13 +566,13 @@
    "category": "Multitool",
    "budget": "Under $50",
    "facts": [
-    "Pocket size",
-    "Package opener and screwdrivers",
-    "Stainless steel"
+    "14 tools, 5.9 oz",
+    "Locking blade opens from outside",
+    "3.8 in closed, no scissors or springs"
    ],
    "summary": "Leatherman's entry-level pocket tool. It has real pliers and drivers at a price that makes it an easy first Leatherman.",
-   "listing_checked": "2026-12-24",
-   "price_checked": "2026-12-24",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leatherman_Rev_%2849114781097%29.jpg/960px-Leatherman_Rev_%2849114781097%29.jpg",
    "image_credit": "Olgierd",
    "image_license": "CC BY 2.0",
@@ -624,13 +624,13 @@
    "category": "Multitool",
    "budget": "Under $50",
    "facts": [
-    "Spring-action pliers",
-    "Spring-action scissors",
-    "Stainless steel"
+    "14 tools, 7 oz",
+    "Spring-action pliers and scissors",
+    "3.8 in closed, locking blade"
    ],
    "summary": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-   "listing_checked": "2026-12-24",
-   "price_checked": "2026-12-24",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
    "image_credit": "GerifalteDelSabana",
    "image_license": "CC BY-SA 4.0",
@@ -691,8 +691,8 @@
     "Carabiner bottle opener"
    ],
    "summary": "The lightest full-size Leatherman: pliers, a combo blade and a bit driver in a 5 oz frame that clips to a belt loop.",
-   "listing_checked": "2026-12-23",
-   "price_checked": "2026-12-23",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg",
    "image_credit": "Olgierd",
    "image_license": "CC BY 2.0",
@@ -713,8 +713,8 @@
     "Coyote Tan"
    ],
    "summary": "Leatherman's outdoor multitool, made for camping and hiking kits rather than the junk drawer.",
-   "listing_checked": "2026-12-24",
-   "price_checked": "2026-12-24",
+   "listing_checked": "2026-12-26",
+   "price_checked": "2026-12-26",
    "image": "https://images.unsplash.com/photo-1789289532006-6c565765205f?auto=format&fit=crop&w=960&q=75",
    "image_credit": "Egor Myznik",
    "image_license": "Unsplash License",

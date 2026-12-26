@@ -6,11 +6,11 @@
   "category": "Multitool",
   "asin": "B092DZCM42",
   "price": 24.0,
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "facts": [
    "7 functions: blade, scissors, nail file with screwdriver, tweezers, toothpick, key ring",
-   "2.3 in long, 0.7 oz",
-   "Swiss made"
+   "2.3 in long, 0.8 oz",
+   "Swiss made, lifetime warranty"
   ],
   "pitch": "The gift nobody returns. It is small enough to forget about until the moment someone needs to open a package, trim a thread or tighten a screw, and then they never forget who gave it to them.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Victorinox_Swiss_Army_Classic_%288383355167%29.jpg/960px-Victorinox_Swiss_Army_Classic_%288383355167%29.jpg",
@@ -27,11 +27,11 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 24.99,
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "facts": [
-   "45 lumens white plus UV",
-   "Red and blue side light",
-   "Head tilts, USB rechargeable"
+   "45 lumens white plus a 500mW UV light",
+   "Red and blue signal light",
+   "Tilting head, USB-C rechargeable, 0.88 oz"
   ],
   "pitch": "A tiny clip-on light with a tilting head and a UV mode for spotting stains, checking bills or finding a pet accident. It hangs off keys, a zipper or a cap brim.",
   "image": "https://s3.amazonaws.com/nitecorestore.com/Images/T+Series/FL-NITE-THUMB-LEO.jpg",
@@ -44,7 +44,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-leo-uv-usb-rechargeable-led-keychain-light",
    "price": 24.99,
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   }
  },
  {
@@ -137,11 +137,11 @@
   "category": "Multitool",
   "asin": "B000JCN0FG",
   "price": 49.95,
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "facts": [
-   "Keychain tool built around spring-action scissors",
-   "Knife, tweezers, file and screwdrivers",
-   "About 1.8 ounces"
+   "10 tools built around spring-action scissors",
+   "420HC knife, flat/Phillips driver, ruler, bottle opener",
+   "2.5 in closed, 1.8 oz, 25-year warranty"
   ],
   "pitch": "Leatherman's keychain tool. Instead of pliers it has proper spring-loaded scissors, which get used far more often for tags, tape and loose threads.",
   "image": "/pimg/leatherman-micra.jpg",
@@ -198,8 +198,8 @@
   "brand": "Leatherman",
   "category": "Multitool",
   "asin": "B000059GTH",
-  "price": 79.95,
-  "checked": "2026-11-20",
+  "price": 99.95,
+  "checked": "2026-12-26",
   "facts": [
    "7 tools",
    "Lightweight, built for everyday carry"
@@ -219,11 +219,11 @@
   "category": "Multitool",
   "asin": "B005DI2QTC",
   "price": 69.95,
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "facts": [
    "14 tools, including a saw",
-   "Spring-action pliers",
-   "Blades open from outside"
+   "Spring-action pliers, 7 oz",
+   "3.8 in closed, locking blade"
   ],
   "pitch": "Leatherman's pick for a first full-size tool. The plain and serrated blades open from the outside with one hand, the pliers spring open on their own, and there's a real saw for branches and plastic. A lot of tool for the money.",
   "image": "/pimg/leatherman-sidekick.jpg",
@@ -471,11 +471,11 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 19.95,
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "facts": [
    "Up to 85 lumens white, plus a red side light",
-   "Head tilts up to 90 degrees",
-   "USB rechargeable, clips to keys or a cap"
+   "Head tilts over 120 degrees",
+   "USB rechargeable, 0.88 oz, IP65"
   ],
   "pitch": "A tiny clip-on light whose head tilts, so it points where you need it while hanging off your keys, a bag strap or a cap brim.",
   "image": "https://s3.amazonaws.com/nitecorestore.com/Images/T+Series/FL-NITE-THUMB.jpg",
@@ -488,7 +488,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-usb-rechargeable-white-red-tiltable-led-keychain-light",
    "price": 19.95,
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   }
  },
  {
@@ -561,12 +561,12 @@
   "asin": "B00TQ3S3GK",
   "price": 44.95,
   "facts": [
-   "Pocket size",
-   "Package opener and screwdrivers",
-   "Stainless steel"
+   "14 tools, 5.9 oz",
+   "Locking blade opens from outside",
+   "3.8 in closed, no scissors or springs"
   ],
   "pitch": "Leatherman's entry-level pocket tool. It has real pliers and drivers at a price that makes it an easy first Leatherman.",
-  "checked": "2026-12-24",
+  "checked": "2026-12-26",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leatherman_Rev_%2849114781097%29.jpg/960px-Leatherman_Rev_%2849114781097%29.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Rev_(49114781097).jpg",
   "image_author": "Olgierd",
@@ -612,12 +612,12 @@
   "asin": "B005DI0XM4",
   "price": 49.95,
   "facts": [
-   "Spring-action pliers",
-   "Spring-action scissors",
-   "Stainless steel"
+   "14 tools, 7 oz",
+   "Spring-action pliers and scissors",
+   "3.8 in closed, locking blade"
   ],
   "pitch": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-  "checked": "2026-12-24",
+  "checked": "2026-12-26",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
   "image_author": "GerifalteDelSabana",
@@ -675,7 +675,7 @@
    "Carabiner bottle opener"
   ],
   "pitch": "The lightest full-size Leatherman: pliers, a combo blade and a bit driver in a 5 oz frame that clips to a belt loop.",
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Leatherman_Skeletool_CX_%2848710366323%29.jpg/960px-Leatherman_Skeletool_CX_%2848710366323%29.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Skeletool_CX_(48710366323).jpg",
   "image_author": "Olgierd",
@@ -697,7 +697,7 @@
    "Coyote Tan"
   ],
   "pitch": "Leatherman's outdoor multitool, made for camping and hiking kits rather than the junk drawer.",
-  "checked": "2026-12-24",
+  "checked": "2026-12-26",
   "image": "https://images.unsplash.com/photo-1789289532006-6c565765205f?auto=format&fit=crop&w=960&q=75",
   "image_page": "https://unsplash.com/photos/leatherman-signal-multitool-on-pine-needles-VeoFCTb9Eus",
   "image_author": "Egor Myznik",

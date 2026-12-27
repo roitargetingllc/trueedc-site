@@ -57,6 +57,7 @@
      "**Pick the Classic SD** for most keyrings and the smallest budget.",
      "**Pick the Dime** for small repairs that need pliers.",
      "**Pick the Micra** for scissors you'll use every day and a 25-year warranty.",
+     "Pliers or scissors? See [Gerber Dime vs Leatherman Micra](/blog/gerber-dime-vs-leatherman-micra/).",
      "Just these two? See [Leatherman Micra vs Victorinox Classic SD](/blog/leatherman-micra-vs-victorinox-classic-sd/).",
      "Want something bigger? See the [best multitools by budget](/blog/best-pocket-multitool/), our [keychain picks](/gear/keychain/), all of our [multitool picks](/gear/multitools/) or [what EDC means](/blog/what-is-edc/)."
     ]
@@ -569,10 +570,10 @@
    }
   ],
   "related": [
+   "leatherman-signal-vs-wave-plus",
    "leatherman-rev-vs-rebar-vs-bond",
    "leatherman-wingman-vs-wave-plus",
-   "which-leatherman-to-buy",
-   "best-pocket-multitool"
+   "which-leatherman-to-buy"
   ]
  },
  {
@@ -649,10 +650,10 @@
    }
   ],
   "related": [
+   "leatherman-signal-vs-wave-plus",
    "leatherman-wingman-vs-surge",
    "leatherman-rev-vs-wave-plus",
-   "which-leatherman-to-buy",
-   "best-pocket-multitool"
+   "which-leatherman-to-buy"
   ]
  },
  {
@@ -757,7 +758,8 @@
    {
     "h2": "Camping and hiking: Signal",
     "paras": [
-     "The Signal is built for the outdoors, at $149.95 at Leatherman. Among its 19 tools are a ferro rod for starting fires, a safety whistle, a hammer surface for tent stakes and a diamond-coated sharpener for touching up the blade. It's 4.5 inches long and about 7.5 ounces. Leatherman sells the sheath separately."
+     "The Signal is built for the outdoors, at $149.95 at Leatherman. Among its 19 tools are a ferro rod for starting fires, a safety whistle, a hammer surface for tent stakes and a diamond-coated sharpener for touching up the blade. It's 4.5 inches long and about 7.5 ounces. Leatherman sells the sheath separately.",
+     "Weighing it against the Wave+? See [Leatherman Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/)."
     ],
     "products": [
      "leatherman-signal"
@@ -1040,8 +1042,8 @@
  },
  {
   "slug": "what-is-edc",
-  "title": "What Does EDC Mean? Everyday Carry Explained",
-  "description": "EDC means everyday carry: the small items you keep on you every day. The five core categories, what a basic kit costs and how to start.",
+  "title": "EDC Meaning: What Everyday Carry Is, in Plain Words",
+  "description": "EDC means everyday carry: the few useful things you keep on you daily. The five categories with an example and today's price for each, and what EDC means online.",
   "date": "2026-11-16",
   "tag": "Beginner",
   "answer": "EDC means everyday carry, the small items you keep on you every day. Beyond keys, wallet and phone, most kits add a knife or multitool, a small light, a pen and notebook, and a watch. A good kit is light, legal where you live and made of things you actually use.",
@@ -1054,31 +1056,37 @@
     ]
    },
    {
+    "h2": "EDC in texts and online",
+    "paras": [
+     "Online, EDC usually means everyday carry, as in an \"EDC pocket dump\" photo of what someone carries. In music, EDC is Electric Daisy Carnival, a dance festival. This page is about everyday carry."
+    ]
+   },
+   {
     "h2": "The five core EDC categories",
     "paras": [
-     "Most everyday carry kits are built from five kinds of item. You don't need all five on day one."
+     "Most everyday carry kits are built from five kinds of item. You don't need all five on day one. Example prices are from each brand's own store, checked Dec 27, 2026."
     ],
     "table": {
      "head": [
       "Category",
       "What it's for",
-      "Our picks"
+      "Example (brand price)"
      ],
      "rows": [
       [
        "Knife",
        "Opening boxes, cutting cord, food prep",
-       "[Pocket knives](/gear/knives/)"
+       "Victorinox Classic SD, $24 ([knives](/gear/knives/))"
       ],
       [
        "Light",
        "Power cuts, dark parking lots, dropped keys",
-       "[Keychain flashlights](/gear/flashlights/)"
+       "Nitecore THUMB, $19.95 ([flashlights](/gear/flashlights/))"
       ],
       [
        "Multitool",
        "Pliers, screwdrivers and scissors in one",
-       "[Multitools](/gear/multitools/)"
+       "Gerber Dime, $34.99, or Leatherman Micra, $49.95 ([multitools](/gear/multitools/))"
       ],
       [
        "Pen and notebook",
@@ -1088,7 +1096,7 @@
       [
        "Watch",
        "The time without pulling out your phone",
-       "[EDC watches](/gear/watches/)"
+       "Casio F-91W, $29.95 ([watches](/gear/watches/))"
       ]
      ]
     }
@@ -1110,7 +1118,8 @@
     "h2": "How to start without overspending",
     "paras": [
      "Start with one item that fixes a real annoyance. If you keep reaching for scissors, get a small multitool. If you keep using your phone as a flashlight, get a keychain light.",
-     "Add the next piece only when you notice you need it. A kit built that way stays light, because everything in it earns its spot. Our complete first kit under $100 is a shortcut if you'd rather start with a full set."
+     "Add the next piece only when you notice you need it. A kit built that way stays light, because everything in it earns its spot. Our complete first kit under $100 is a shortcut if you'd rather start with a full set.",
+     "Torn between keyring tools? Compare the [Gerber Dime vs Leatherman Micra](/blog/gerber-dime-vs-leatherman-micra/), or follow [how to build an EDC kit](/blog/how-to-build-an-edc-kit/) step by step."
     ]
    }
   ],
@@ -1126,15 +1135,25 @@
    {
     "q": "Does a multitool count as EDC?",
     "a": "Yes. A pocket multitool is one of the most common EDC items, and in places with strict knife rules it can be easier to carry than a dedicated knife. Check your local rules either way."
+   },
+   {
+    "q": "Is EDC the same as a bug out bag?",
+    "a": "No. EDC is what fits in your pockets or on your keys every day. A bug out bag is a packed bag kept for emergencies."
+   },
+   {
+    "q": "Do I need a knife for EDC?",
+    "a": "No. A keychain tool with scissors covers most small cutting jobs, and some places restrict knives. Check your local rules."
    }
   ],
   "related": [
+   "gerber-dime-vs-leatherman-micra",
    "best-keychain-multitools",
    "first-edc-kit-under-100",
    "how-to-build-an-edc-kit"
   ],
-  "seo_title": "What Does EDC Mean? Everyday Carry Explained | True EDC",
-  "updated": "2026-12-22"
+  "seo_title": "EDC Meaning: What Everyday Carry Is, in Plain Words | True EDC",
+  "updated": "2026-12-27",
+  "quick": "EDC means everyday carry: the few useful things you keep on you daily, usually a light, a small knife or multitool, a pen and a watch. In music, EDC also means Electric Daisy Carnival, a festival."
  },
  {
   "slug": "how-to-build-an-edc-kit",
@@ -1953,7 +1972,7 @@
     "paras": [
      "**Pick the Classic SD** for most keyrings, the smallest budget and the least weight.",
      "**Pick the Micra** if you use scissors every day or want a Phillips driver and a bottle opener on your keys.",
-     "Want pliers instead? See [the best keychain multitools](/blog/best-keychain-multitools/), which adds the Gerber Dime. Or browse our [keychain picks](/gear/keychain/), [multitools by budget](/blog/best-pocket-multitool/) and [stocking stuffers under $25](/edc-stocking-stuffers-under-25/)."
+     "Want pliers instead? See [Gerber Dime vs Leatherman Micra](/blog/gerber-dime-vs-leatherman-micra/). Or browse our [keychain picks](/gear/keychain/), [multitools by budget](/blog/best-pocket-multitool/) and [stocking stuffers under $25](/edc-stocking-stuffers-under-25/)."
     ]
    }
   ],
@@ -2089,6 +2108,234 @@
    "edc-flashlight-vs-headlamp",
    "best-edc-flashlight",
    "best-keychain-multitools"
+  ]
+ },
+ {
+  "slug": "gerber-dime-vs-leatherman-micra",
+  "title": "Gerber Dime vs Leatherman Micra: Pliers or Scissors on Your Keys?",
+  "seo_title": "Gerber Dime vs Leatherman Micra (2026) | True EDC",
+  "description": "Gerber Dime vs Leatherman Micra: spring pliers and a wire cutter for $34.99, or bigger spring scissors and a 25-year warranty for $49.95. Brand specs side by side.",
+  "date": "2026-12-27",
+  "tag": "Comparison",
+  "quick": "Pick the Gerber Dime ($34.99) if you want pliers and a wire cutter on your keys, and the Leatherman Micra ($49.95) if scissors matter more and you want a 25-year warranty.",
+  "answer": "Gerber lists the Dime at $34.99: spring needlenose pliers, wire cutters, scissors and a 1.5 in blade, 2.75 in closed and 2.2 oz, with a limited lifetime warranty. Leatherman lists the Micra at $49.95: 10 tools built around spring-action scissors, 2.5 in closed and 1.8 oz, with a 25-year warranty.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are keyring tools around the size of a car key. The Dime is the one with pliers. The Micra is the one with bigger scissors, and it's lighter.",
+     "Prices and specs are from Gerber's and Leatherman's own product pages, checked Dec 27, 2026. Gerber showed the red Dime in stock that day."
+    ],
+    "products": [
+     "gerber-dime",
+     "leatherman-micra"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Gerber Dime",
+      "Leatherman Micra"
+     ],
+     "rows": [
+      [
+       "Price (brand store)",
+       "$34.99",
+       "$49.95"
+      ],
+      [
+       "Pliers",
+       "Spring needlenose, wire cutter",
+       "None"
+      ],
+      [
+       "Scissors",
+       "Small spring scissors",
+       "Bigger spring-action scissors"
+      ],
+      [
+       "Closed length",
+       "2.75 in",
+       "2.5 in"
+      ],
+      [
+       "Weight",
+       "2.2 oz",
+       "1.8 oz"
+      ],
+      [
+       "Warranty",
+       "Limited lifetime",
+       "25 years"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Pliers or scissors: the real choice",
+    "paras": [
+     "**Pliers** help with jewelry clasps, fishing line, zipper pulls, bent pins and small nuts. Only the Dime has them, along with a wire cutter.",
+     "**Scissors** cover more everyday keyring jobs: tags, tape, packaging and loose threads. The Micra is built around a bigger pair of spring-action scissors. The Dime has scissors too, but smaller."
+    ]
+   },
+   {
+    "h2": "Weight and size on a keyring",
+    "paras": [
+     "Gerber lists the Dime at 2.75 in closed and 2.2 oz. Leatherman lists the Micra at 2.5 in closed and 1.8 oz, so it's a little shorter and lighter on your keys."
+    ]
+   },
+   {
+    "h2": "Blades, drivers and the extras",
+    "paras": [
+     "The Dime has a 1.5 in fine-edge blade and a separate blade for cutting plastic packaging. Gerber's tool list shows medium and small flat drivers (its description also mentions a crosshead driver), a file, tweezers and a bottle opener you can reach with the tool closed.",
+     "The Micra has a 1.6 in 420HC knife, a flat/Phillips driver, medium and extra-small drivers, a 4.7 in ruler, a nail cleaner, a nail file, tweezers and a bottle opener."
+    ]
+   },
+   {
+    "h2": "Warranty and price",
+    "paras": [
+     "Gerber offers a limited lifetime warranty. Leatherman gives the Micra 25 years.",
+     "At Dec 27 brand prices the Micra costs $14.96 more: $49.95 against $34.99. Neither can go in a US carry-on bag, since both have blades."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Dime** for small repairs that need pliers or a wire cutter.",
+     "**Pick the Micra** for scissors you'll use every day, a Phillips driver and a lighter keyring.",
+     "Want the lightest option? See [Leatherman Micra vs Victorinox Classic SD](/blog/leatherman-micra-vs-victorinox-classic-sd/), [the best keychain multitools](/blog/best-keychain-multitools/), our [keychain picks](/gear/keychain/) or [multitools by budget](/blog/best-pocket-multitool/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Leatherman Micra have pliers?",
+    "a": "No. The Micra is built around spring-action scissors. If you want pliers on a keyring, the Gerber Dime has spring needlenose pliers and a wire cutter."
+   },
+   {
+    "q": "Which is lighter, the Dime or the Micra?",
+    "a": "The Micra: 1.8 oz according to Leatherman, against 2.2 oz for the Dime according to Gerber."
+   },
+   {
+    "q": "Can I fly with a Gerber Dime or Leatherman Micra?",
+    "a": "Not in a US carry-on, because both have blades. Pack them in checked bags."
+   }
+  ],
+  "related": [
+   "leatherman-micra-vs-victorinox-classic-sd",
+   "best-keychain-multitools",
+   "best-pocket-multitool",
+   "what-is-edc"
+  ]
+ },
+ {
+  "slug": "leatherman-signal-vs-wave-plus",
+  "title": "Leatherman Signal vs Wave+: Camp Kit or Home Toolbox?",
+  "seo_title": "Leatherman Signal vs Wave+ (2026) | True EDC",
+  "description": "Leatherman Signal vs Wave+: a $149.95 outdoor tool with a fire starter, hammer and whistle, or the $129.95 Wave+ with scissors, two knives and a ruler. Brand specs side by side.",
+  "date": "2026-12-27",
+  "tag": "Comparison",
+  "quick": "Pick the Wave+ ($129.95) for everyday and home repairs, with scissors, two knives and a ruler, and the Signal ($149.95) for camping, with a fire starter, hammer, whistle and sharpener.",
+  "answer": "Leatherman lists the Wave+ at $129.95: 18 tools including spring-action scissors, plain and serrated knives, a saw and an 8 in ruler, 4 in closed and 8.5 oz. The Signal is $149.95: 19 tools including a ferrocerium rod, a hammer, a safety whistle and a diamond-coated sharpener, 4.5 in closed and 7.5 oz. The Signal has no scissors.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are full-size Leatherman tools with pliers, replaceable wire cutters, a saw and locking tools. The Wave+ leans toward fixing things at home and work. The Signal is built for the campsite.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 27, 2026."
+    ],
+    "products": [
+     "leatherman-wave-plus",
+     "leatherman-signal"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Wave+",
+      "Signal"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$129.95",
+       "$149.95"
+      ],
+      [
+       "Tools",
+       "18",
+       "19"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "4.5 in"
+      ],
+      [
+       "Weight",
+       "8.5 oz",
+       "7.5 oz"
+      ],
+      [
+       "Scissors",
+       "Spring-action",
+       "None"
+      ],
+      [
+       "Outdoor extras",
+       "None",
+       "Ferro rod, hammer, whistle, sharpener"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Home toolbox vs camp kit",
+    "paras": [
+     "The Wave+ adds an electrical crimper, a wire stripper, wood/metal and diamond-coated files, large and small bit drivers and a medium screwdriver. That's a home and work kit.",
+     "The Signal swaps those for camp tools: a hammer surface, an awl with a thread loop, two box wrenches, a 1/4 in hex bit driver, a carabiner bottle opener and a ferro rod for starting fires."
+    ]
+   },
+   {
+    "h2": "Knives and scissors",
+    "paras": [
+     "The Wave+ has two blades, a 420HC plain knife and a 420HC serrated knife, plus spring-action scissors and an 8 in ruler.",
+     "The Signal has one 420HC combo knife with a plain and serrated edge, and no scissors. If you cut tape, tags or thread often, the Wave+ is the better fit."
+    ]
+   },
+   {
+    "h2": "Size, weight and price",
+    "paras": [
+     "Leatherman lists the Wave+ at 4 in closed and 8.5 oz, and the Signal at 4.5 in closed and 7.5 oz. The Signal is longer but an ounce lighter.",
+     "At Dec 27 prices the Signal costs $20 more. Leatherman says the Wave+ sheath is sold separately, so check the listing before you buy either."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Wave+** for home repairs, work and everyday jobs, especially if you use scissors.",
+     "**Pick the Signal** for camping and hiking, where a fire starter, a whistle and a hammer matter more than scissors.",
+     "Want something smaller? See [Leatherman Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/), [which Leatherman to buy](/blog/which-leatherman-to-buy/) or [gifts for hikers and campers](/blog/gifts-for-hikers-and-campers/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Leatherman Signal have scissors?",
+    "a": "No. The Signal has a combo knife, a saw and camp tools, but no scissors. The Wave+ has spring-action scissors."
+   },
+   {
+    "q": "Is the Signal or the Wave+ better for camping?",
+    "a": "The Signal. It adds a ferrocerium rod for starting fires, a safety whistle, a hammer surface and a diamond-coated sharpener."
+   },
+   {
+    "q": "Which is heavier, the Signal or the Wave+?",
+    "a": "The Wave+: 8.5 oz against 7.5 oz for the Signal, according to Leatherman."
+   }
+  ],
+  "related": [
+   "leatherman-rev-vs-wave-plus",
+   "leatherman-wingman-vs-wave-plus",
+   "which-leatherman-to-buy",
+   "gifts-for-hikers-and-campers"
   ]
  }
 ]

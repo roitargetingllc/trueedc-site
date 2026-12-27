@@ -6,7 +6,7 @@
   "category": "Multitool",
   "asin": "B092DZCM42",
   "price": 24.0,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "facts": [
    "7 functions: blade, scissors, nail file with screwdriver, tweezers, toothpick, key ring",
    "2.3 in long, 0.8 oz",
@@ -95,7 +95,7 @@
   "category": "Watch",
   "asin": "B000GAWSDG",
   "price": 29.95,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "facts": [
    "Digital watch with a resin strap, alarm and stopwatch",
    "About 7 years on one CR2016 battery, per Casio",
@@ -139,7 +139,7 @@
   "category": "Multitool",
   "asin": "B000JCN0FG",
   "price": 49.95,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "facts": [
    "10 tools built around spring-action scissors",
    "420HC knife, flat/Phillips driver, ruler, bottle opener",
@@ -160,11 +160,11 @@
   "category": "Multitool",
   "asin": "B006M9NIDO",
   "price": 34.99,
-  "checked": "2026-12-25",
+  "checked": "2026-12-27",
   "facts": [
    "Spring needlenose pliers and wire cutters",
    "Scissors, blade, package opener, bottle opener",
-   "2.75 in closed, 2.2 oz"
+   "2.75 in closed, 2.2 oz, limited lifetime warranty"
   ],
   "pitch": "A keychain tool with real pliers: spring-loaded needlenose pliers, wire cutters, scissors, a small blade and a bottle opener you can reach with it closed."
  },
@@ -266,7 +266,7 @@
   "brand": "SENCUT",
   "category": "Knife",
   "price": 46.5,
-  "checked": "2026-12-25",
+  "checked": "2026-12-27",
   "facts": [
    "3.48 inch D2 steel blade, stonewashed",
    "Black G10 handle",
@@ -283,7 +283,7 @@
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-tauron-s25060-1",
    "price": 46.5,
-   "checked": "2026-12-25"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -473,7 +473,7 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 19.95,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "facts": [
    "Up to 85 lumens white, plus a red side light",
    "Head tilts over 120 degrees",
@@ -490,7 +490,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-usb-rechargeable-white-red-tiltable-led-keychain-light",
    "price": 19.95,
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -640,7 +640,7 @@
    "8.5 oz, 4 in closed"
   ],
   "pitch": "Leatherman's best-known full-size tool. It adds a saw, spring scissors, a serrated blade and bit drivers to the pliers, and almost everything locks open.",
-  "checked": "2026-12-22",
+  "checked": "2026-12-27",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leatherman_Wave.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wave.jpg",
   "image_author": "Andy / Andrew Fogg",
@@ -694,12 +694,12 @@
   "asin": "B07RQ53JPR",
   "price": 149.95,
   "facts": [
-   "19 tools",
-   "Outdoor-focused design",
-   "Coyote Tan"
+   "19 tools, including a ferro rod, hammer and whistle",
+   "Saw, diamond sharpener, locking tools",
+   "4.5 in closed, 7.5 oz, no scissors"
   ],
   "pitch": "Leatherman's outdoor multitool, made for camping and hiking kits rather than the junk drawer.",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "image": "https://images.unsplash.com/photo-1789289532006-6c565765205f?auto=format&fit=crop&w=960&q=75",
   "image_page": "https://unsplash.com/photos/leatherman-signal-multitool-on-pine-needles-VeoFCTb9Eus",
   "image_author": "Egor Myznik",
@@ -824,7 +824,7 @@
   "brand": "Piscifun",
   "category": "Multitool",
   "price": 21.99,
-  "checked": "2026-12-02",
+  "checked": "2026-12-27",
   "facts": [
    "Aluminum handles, coated stainless jaws",
    "Replaceable tungsten carbide braid cutters",
@@ -841,7 +841,7 @@
    "awin_mid": 89509,
    "url": "https://www.piscifun.com/products/piscifun-aluminum-fishing-pliers-braid-cutters-1",
    "price": 21.99,
-   "checked": "2026-12-08"
+   "checked": "2026-12-27"
   }
  },
  {

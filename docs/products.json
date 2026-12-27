@@ -1,7 +1,7 @@
 {
  "site": "True EDC",
  "url": "https://trueedc.com/",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Real products picked by True EDC. Budget tiers are approximate; check the retailer for today's price. Retailer links are affiliate links (paid links).",
  "products": [
   {
@@ -16,8 +16,8 @@
     "Swiss made, lifetime warranty"
    ],
    "summary": "The gift nobody returns. It is small enough to forget about until the moment someone needs to open a package, trim a thread or tighten a screw, and then they never forget who gave it to them.",
-   "listing_checked": "2026-12-26",
-   "price_checked": "2026-12-26",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Victorinox_Swiss_Army_Classic_%288383355167%29.jpg/960px-Victorinox_Swiss_Army_Classic_%288383355167%29.jpg",
    "image_credit": "James Case",
    "image_license": "CC BY 2.0",
@@ -105,8 +105,8 @@
     "LED backlight"
    ],
    "summary": "The most famous cheap watch in the world. It is light enough to wear to bed and cheap enough to wear to the gym, which is exactly why people end up wearing it every day.",
-   "listing_checked": "2026-12-26",
-   "price_checked": "2026-12-26",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Casio_F-91W_82T38575.jpg/960px-Casio_F-91W_82T38575.jpg",
    "image_credit": "Ashley Pomeroy",
    "image_license": "CC BY-SA 3.0",
@@ -148,8 +148,8 @@
     "2.5 in closed, 1.8 oz, 25-year warranty"
    ],
    "summary": "Leatherman's keychain tool. Instead of pliers it has proper spring-loaded scissors, which get used far more often for tags, tape and loose threads.",
-   "listing_checked": "2026-12-26",
-   "price_checked": "2026-12-26",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://trueedc.com/pimg/leatherman-micra.jpg",
    "image_credit": "Picanox",
    "image_license": "CC0",
@@ -167,11 +167,11 @@
    "facts": [
     "Spring needlenose pliers and wire cutters",
     "Scissors, blade, package opener, bottle opener",
-    "2.75 in closed, 2.2 oz"
+    "2.75 in closed, 2.2 oz, limited lifetime warranty"
    ],
    "summary": "A keychain tool with real pliers: spring-loaded needlenose pliers, wire cutters, scissors, a small blade and a bottle opener you can reach with it closed.",
-   "listing_checked": "2026-12-25",
-   "price_checked": "2026-12-25",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "page": "https://trueedc.com/blog/best-keychain-multitools/#gerber-dime",
    "retailer_link": "https://www.amazon.com/dp/B006M9NIDO?tag=trueedc-20",
    "retailer_link_is_paid": true
@@ -277,8 +277,8 @@
     "Flipper or thumb stud, ball-bearing pivot, liner lock"
    ],
    "summary": "A full-size folder with a grippy G10 handle and a hard-wearing D2 blade, for camping, yard work and a lot of cardboard.",
-   "listing_checked": "2026-12-25",
-   "price_checked": "2026-12-25",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://www.sencut.com/cdn/shop/files/sencut-tauron-flipper-thumb-stud-knife-black-g10-handle-348-stonewashed-d2-blade-s25060-1-sencut-5926045_1024x.jpg?v=1767690010",
    "image_credit": "SENCUT",
    "image_license": "brand photo",
@@ -287,7 +287,7 @@
    "brand_store": "SENCUT",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=51423&awinaffid=3157040&ued=https%3A%2F%2Fwww.sencut.com%2Fproducts%2Fsencut-tauron-s25060-1",
    "brand_store_price_usd": 46.5,
-   "brand_store_price_checked": "2026-12-25"
+   "brand_store_price_checked": "2026-12-27"
   },
   {
    "id": "gerber-paraframe-1",
@@ -483,8 +483,8 @@
     "USB rechargeable, 0.88 oz, IP65"
    ],
    "summary": "A tiny clip-on light whose head tilts, so it points where you need it while hanging off your keys, a bag strap or a cap brim.",
-   "listing_checked": "2026-12-26",
-   "price_checked": "2026-12-26",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://s3.amazonaws.com/nitecorestore.com/Images/T+Series/FL-NITE-THUMB.jpg",
    "image_credit": "Nitecore",
    "image_license": "brand photo",
@@ -493,7 +493,7 @@
    "brand_store": "Nitecore Store",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=81173&awinaffid=3157040&ued=https%3A%2F%2Fnitecorestore.com%2Fproducts%2Fnitecore-thumb-usb-rechargeable-white-red-tiltable-led-keychain-light",
    "brand_store_price_usd": 19.95,
-   "brand_store_price_checked": "2026-12-26"
+   "brand_store_price_checked": "2026-12-27"
   },
   {
    "id": "streamlight-protac-hl",
@@ -653,8 +653,8 @@
     "8.5 oz, 4 in closed"
    ],
    "summary": "Leatherman's best-known full-size tool. It adds a saw, spring scissors, a serrated blade and bit drivers to the pliers, and almost everything locks open.",
-   "listing_checked": "2026-12-22",
-   "price_checked": "2026-12-22",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leatherman_Wave.jpg",
    "image_credit": "Andy / Andrew Fogg",
    "image_license": "CC BY 2.0",
@@ -710,13 +710,13 @@
    "category": "Multitool",
    "budget": "Worth the splurge",
    "facts": [
-    "19 tools",
-    "Outdoor-focused design",
-    "Coyote Tan"
+    "19 tools, including a ferro rod, hammer and whistle",
+    "Saw, diamond sharpener, locking tools",
+    "4.5 in closed, 7.5 oz, no scissors"
    ],
    "summary": "Leatherman's outdoor multitool, made for camping and hiking kits rather than the junk drawer.",
-   "listing_checked": "2026-12-26",
-   "price_checked": "2026-12-26",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://images.unsplash.com/photo-1789289532006-6c565765205f?auto=format&fit=crop&w=960&q=75",
    "image_credit": "Egor Myznik",
    "image_license": "Unsplash License",
@@ -847,8 +847,8 @@
     "Nylon belt sheath and coiled lanyard included"
    ],
    "summary": "Light, spring-loaded pliers for anyone who fishes. The jaws pull hooks and open split rings, the cutters go through braid, and the sheath rides on a belt so they're on you, not lost in the tackle box.",
-   "listing_checked": "2026-12-02",
-   "price_checked": "2026-12-02",
+   "listing_checked": "2026-12-27",
+   "price_checked": "2026-12-27",
    "image": "https://www.piscifun.com/cdn/shop/files/fishing-pliers-_5.jpg?v=1688105816",
    "image_credit": "Piscifun",
    "image_license": "brand photo",
@@ -857,7 +857,7 @@
    "brand_store": "Piscifun",
    "brand_store_link": "https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3157040&ued=https%3A%2F%2Fwww.piscifun.com%2Fproducts%2Fpiscifun-aluminum-fishing-pliers-braid-cutters-1",
    "brand_store_price_usd": 21.99,
-   "brand_store_price_checked": "2026-12-08"
+   "brand_store_price_checked": "2026-12-27"
   },
   {
    "id": "keyport-pivot-2",

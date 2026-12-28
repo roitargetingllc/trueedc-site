@@ -54,7 +54,7 @@ def photo_url(ph, w=1600):
 def photo_bg(ph, strength="side"):
     if not ph: return ""
     grad = ("linear-gradient(90deg,rgba(14,14,13,.96) 0%,rgba(14,14,13,.82) 42%,rgba(14,14,13,.35) 100%)" if strength == "side"
-            else "linear-gradient(180deg,rgba(14,14,13,.62) 0%,rgba(14,14,13,.8) 45%,rgba(14,14,13,.96) 100%)")
+            else "linear-gradient(180deg,rgba(14,14,13,.05) 0%,rgba(14,14,13,.35) 40%,rgba(14,14,13,.94) 100%)")
     return f' style="background:{grad},url({esc(photo_url(ph))}) {ph.get("pos", "50% 50%")}/cover no-repeat,var(--bg)"'
 BUILD_DATE = max([p["checked"] for p in products.values()] + [p["date"] for p in posts]
                  + [x["updated"] for x in posts + guides if x.get("updated")])
@@ -203,8 +203,8 @@ section.band.paper2{background:var(--paper2);color:var(--dark)}
 .cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
 .cat{position:relative;display:flex;flex-direction:column;text-decoration:none;color:var(--dark);background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(60,40,20,.08);transition:transform .2s,box-shadow .2s}
 .cat:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(60,40,20,.16)}
-.cat .pic{aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #efe7da;color:var(--blaze)}
-.cat .pic img{width:100%;height:100%;object-fit:contain;padding:14px;transition:transform .35s}.cat:hover .pic img{transform:scale(1.06)}
+.cat .pic{position:relative;aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid #efe7da;color:var(--blaze)}
+.cat .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px;transition:transform .35s}.cat:hover .pic img{transform:scale(1.06)}
 .cat .pic .ico{width:40%;height:auto}
 .cat div.t{padding:14px 14px 16px}.cat strong{font:800 17px/1.15 "Inter Tight",sans-serif}.cat span{font-size:12px;color:var(--dmuted);font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -271,6 +271,7 @@ section.band.paper2{background:var(--paper2);color:var(--dark)}
 .sheet .muted{color:var(--dmuted)}
 .disclosure{font-size:13px;color:var(--dmuted);border-left:3px solid var(--blaze);padding:4px 0 4px 14px;margin:0;max-width:820px}
 .prose{max-width:740px;font-size:18px;line-height:1.7;color:#2b2621}.prose p{margin:0 0 18px}
+.post>p,.post>.tbl{max-width:760px}.post>.tbl{max-width:920px}
 .post h2{font-size:clamp(28px,3.8vw,40px);margin:56px 0 16px;color:var(--dark);max-width:820px}
 .post .grid{margin:24px 0 8px}
 .tbl{overflow-x:auto;margin:8px 0 28px;background:var(--card);border-radius:16px;box-shadow:0 10px 30px rgba(40,25,10,.08);max-width:920px}
@@ -286,7 +287,7 @@ section.band.paper2{background:var(--paper2);color:var(--dark)}
 .kitbar strong{font:900 30px/1 "Inter Tight",sans-serif;letter-spacing:-.02em}.kitbar strong em{font-style:normal;color:var(--blaze)}.kitbar .muted{color:var(--muted)}
 .outro{margin:48px 0 0;padding:24px 26px;border-radius:var(--r);background:var(--card);color:#2b2621;font-size:17px;max-width:820px;box-shadow:0 8px 24px rgba(40,25,10,.06)}
 .answer{max-width:820px;margin:28px 0 0;padding:24px 26px;border-radius:20px;background:var(--dark);font-size:17px;color:var(--ink);box-shadow:0 16px 40px rgba(20,12,4,.22);position:relative;overflow:hidden}
-.answer:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,26,.35),transparent 70%)}
+.answer>*{position:relative;z-index:1}.answer:after{content:"";z-index:0;pointer-events:none;position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,26,.35),transparent 70%)}
 .answer p{margin:0;position:relative}.answer .quick{font:800 clamp(20px,2.4vw,24px)/1.3 "Inter Tight",Inter,sans-serif;color:#fff;letter-spacing:-.01em}.answer .detail{margin-top:12px;font-size:16px;color:#d9d2c3}
 .answer strong{display:flex;align-items:center;gap:9px;font:800 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blaze);margin-bottom:12px;position:relative}.answer strong:before{content:"";width:22px;height:2px;background:currentColor}
 .faq{margin:64px 0 0;max-width:820px}.faq h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
@@ -309,6 +310,10 @@ div.thumb img{flex:1;width:0;height:100%;object-fit:contain;padding:14px}
 div.thumb img+img{border-left:1px solid #f0e8dc}
 div.thumb .vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--blaze);color:#160a02;display:grid;place-items:center;font:900 12px/1 "Inter Tight",sans-serif;box-shadow:0 0 0 4px #fff}
 div.thumb.three .vs{display:none}
+div.thumb.type{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;padding:20px 24px;background:var(--dark);color:#fff;background-image:radial-gradient(circle at 85% 15%,rgba(255,107,26,.35),transparent 55%)}
+div.thumb.type .k{font:800 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blaze);margin-bottom:10px}
+div.thumb.type b{font:900 clamp(24px,2.6vw,32px)/1.02 "Inter Tight",sans-serif;letter-spacing:-.03em}
+div.thumb.type i{font:italic 800 14px/1.3 Inter,sans-serif;color:var(--blaze)}
 .page{padding:64px 0 72px;max-width:760px}.page h1{font-size:clamp(40px,7vw,68px);margin-bottom:22px}.page p{color:#2b2621;font-size:18px}.page h2{font-size:28px}
 footer{padding:56px 0 64px;color:var(--muted);font-size:14px;background:#0c0b0a}
 footer .cols{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
@@ -319,6 +324,12 @@ footer .fine{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);f
 @media (prefers-reduced-motion:no-preference){.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
  .hero h1,.hero .lead,.hero .ctas,.fresh{animation:up .8s both}.hero .lead{animation-delay:.08s}.hero .ctas{animation-delay:.16s}.fresh{animation-delay:.24s}
  @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
+@media (min-width:1000px){.ghero .wrap:has(>.faceoff){display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);column-gap:56px}
+ .ghero .wrap:has(>.faceoff)>*{grid-column:1}.ghero .wrap>.faceoff{grid-column:2;grid-row:1/span 5;align-self:end;margin:0}.ghero .wrap>.faceoff+.pcred{grid-column:2;grid-row:6}
+ .ghero .wrap:has(>.faceoff) h1{font-size:clamp(38px,4.6vw,64px)}}
+/* screenshot mode */
+.still *{animation:none!important}html.still{scroll-behavior:auto}
+.pcred{display:block;font-size:10.5px;line-height:1.35;color:#8a8275;margin:6px 22px 0}.ghero .pcred{margin:8px 0 0;color:#bdb5a7}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:1060px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .wrap{grid-template-columns:1fr;align-items:start}.fresh{max-width:560px}}
 @media (max-width:960px){.posts,.grid,.guides{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -413,7 +424,7 @@ def page(title, description, body, path, ld=(), og_type="website", published=Non
 <link rel="alternate" type="application/rss+xml" title="True EDC" href="{L('/feed.xml')}">
 {FONTS}
 <style>{CSS}</style>
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add(/still/.test(location.search)?"still":"js")</script>
 </head><body>
 <header class="top"><div class="wrap">{brand}<nav>{nav}</nav></div></header>
 <main>
@@ -425,7 +436,7 @@ def page(title, description, body, path, ld=(), og_type="website", published=Non
 </div>
 <p class="fine">{esc(AMAZON_LINE)} Links marked "paid link" may earn us a commission. Header and blog photos are from Unsplash and show the setting. Product photos are credited on their product cards, and a note says when the finish or edition shown differs from the one linked. © {site['year']} True EDC</p>
 </div></footer>
-<script>(function(){{var els=document.querySelectorAll(".card,.postcard,.tier,.cat,.guide,.tbl,.faq details,.how div");if(!("IntersectionObserver" in window)){{return}}var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target)}}}})}},{{rootMargin:"0px 0px -6% 0px"}});els.forEach(function(el){{var r=el.getBoundingClientRect();if(r.top<innerHeight){{return}}el.classList.add("rv");io.observe(el)}})}})();</script>
+<script>(function(){{var els=document.querySelectorAll(".card,.postcard,.tier,.cat,.guide,.tbl,.faq details,.how div");if(!("IntersectionObserver" in window)||/still/.test(location.search)){{return}}var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target)}}}})}},{{rootMargin:"0px 0px -6% 0px"}});els.forEach(function(el){{var r=el.getBoundingClientRect();if(r.top<innerHeight){{return}}el.classList.add("rv");io.observe(el)}})}})();</script>
 </body></html>"""
 
 def store_url(st):
@@ -490,12 +501,27 @@ def plate_art(p):
 def latest_checked(ids):
     return max(products[i]["checked"] for i in ids if i in products)
 
+def short_credit(items):
+    """One small credit line for licensed photos that need one (CC BY, CC BY-SA), e.g. under a face-off."""
+    bits = list(dict.fromkeys(f'{esc(p["image_author"])} ({esc(p.get("image_license", ""))})' for p in items
+                              if p.get("image") and not free_photo(p) and p.get("image_author")))
+    return f'<span class="pcred">Photos: {", ".join(bits)}, via Wikimedia Commons</span>' if bits else ""
+
+def short_name(p):
+    """Product name without its brand, for type cards (Leatherman Rev -> Rev)."""
+    n = p["name"]
+    return n[len(p["brand"]):].strip() if n.lower().startswith(p["brand"].lower() + " ") else n
+
+def fit_style(p):
+    return "object-fit:cover;padding:0" if p.get("image_fit", "cover") == "cover" else "object-fit:contain"
+
 def faceoff_html(items):
     """Side-by-side product photos for comparison heroes (only photos that need no credit line beside them)."""
-    items = [p for p in items if free_photo(p)][:3]
-    if len(items) < 2: return ""
-    figs = [f'<figure><img src="{esc(asset(p["image"]))}" alt="{esc(p.get("image_alt") or p["name"])}"><figcaption>{esc(p["name"])}</figcaption></figure>' for p in items]
-    return '<div class="faceoff">' + '<span class="vs">VS</span>'.join(figs) + '</div>' if len(items) == 2 else '<div class="faceoff">' + "".join(figs) + '</div>'
+    items = items[:3]
+    if len(items) < 2 or not all(p.get("image") for p in items): return ""
+    figs = [f'<figure><img src="{esc(asset(p["image"]))}" alt="{esc(p.get("image_alt") or p["name"])}" style="{fit_style(p)}"><figcaption>{esc(p["name"])}</figcaption></figure>' for p in items]
+    joined = '<span class="vs">VS</span>'.join(figs) if len(items) == 2 else "".join(figs)
+    return f'<div class="faceoff">{joined}</div>{short_credit(items)}'
 
 def ghero(eyebrow, title, dek, pills, extra="", crumbs="", photo=None):
     pills_html = "".join(f'<span class="pill">{esc(p)}</span>' for p in pills)
@@ -579,7 +605,12 @@ def related_html(path, slugs):
         r = page_title(sl)
         if not r: print("WARN unknown related", sl, file=sys.stderr); continue
         t, d, p = r
-        cards.append(f'<a class="postcard" href="{L(p)}"><span class="tag">Read next</span><h3>{esc(t)}</h3><p>{esc(d)}</p></a>')
+        po = next((x for x in posts if x["slug"] == sl), None)
+        thumb = post_thumb(po) if po else ""
+        if not thumb:
+            ph = PHOTOS.get("guides", {}).get(sl) or PHOTOS.get("pages", {}).get(p)
+            thumb = f'<img class="thumb" src="{esc(photo_url(ph, 800))}" alt="{esc(ph["alt"])}" loading="lazy" style="object-position:{ph.get("pos", "50% 50%")}">' if ph else ""
+        cards.append(f'<a class="postcard" href="{L(p)}">{thumb}<span class="tag">Read next</span><h3>{esc(t)}</h3><p>{esc(d)}</p></a>')
     return f'<section class="related"><h2>Keep reading</h2><div class="posts">{"".join(cards)}</div></section>' if cards else ""
 
 def post_products(po):
@@ -629,9 +660,14 @@ def build_post(po):
 def post_thumb(p):
     if p.get("tag") == "Comparison":
         items = [products[i] for i in p["sections"][0].get("products", []) if i in products]
-        if len(items) in (2, 3) and all(free_photo(x) for x in items):
-            imgs = "".join(f'<img src="{esc(asset(x["image"]))}" alt="{esc(x.get("image_alt") or x["name"])}" loading="lazy">' for x in items)
-            return f'<div class="thumb{" three" if len(items) == 3 else ""}">{imgs}<span class="vs">VS</span></div>'
+        if len(items) in (2, 3) and all(x.get("image") for x in items):
+            imgs = "".join(f'<img src="{esc(asset(x["image"]))}" alt="{esc(x.get("image_alt") or x["name"])}" loading="lazy" style="{fit_style(x)}">' for x in items)
+            return f'<div class="thumb{" three" if len(items) == 3 else ""}">{imgs}<span class="vs">VS</span></div>{short_credit(items)}'
+        if len(items) in (2, 3):  # no photo for every product: a type card, like the social spec cards
+            names = '<i>vs</i>'.join(f'<b>{esc(short_name(x))}</b>' for x in items)
+            ph = PHOTOS.get("posts", {}).get(p["slug"])
+            bg = (f' style="background:linear-gradient(100deg,rgba(18,17,15,.92) 0%,rgba(18,17,15,.7) 60%,rgba(18,17,15,.45) 100%),url({esc(photo_url(ph, 800))}) {ph.get("pos", "50% 50%")}/cover"' if ph else "")
+            return f'<div class="thumb type"{bg}><span class="k">{esc(items[0]["brand"]) if len({x["brand"] for x in items}) == 1 else "Side by side"}</span>{names}</div>'
     ph = PHOTOS.get("posts", {}).get(p["slug"])
     if not ph: return ""
     return f'<img class="thumb" src="{esc(photo_url(ph, 800))}" alt="{esc(ph["alt"])}" loading="lazy" style="object-position:{ph.get("pos", "50% 50%")}">'
@@ -688,8 +724,8 @@ HOME_DESC = ("Everyday carry gear picked by budget: pocket knives, keychain flas
              "Real products, dated listings and labeled affiliate links.")
 
 CAT_PHOTO = {"knives": "sencut-tauron", "flashlights": "nitecore-thumb-leo", "multitools": "leatherman-micra",
-             "pens-notebooks": "parker-jotter", "watches": "gshock-dw5600ue", "keychain": "keyport-pivot-2"}  # tiles use photos that need no credit line
-DROP_PHOTO = {"id": "1788270083262-55c5df22ed45", "alt": "A camp cup over a campfire", "pos": "50% 60%"}  # Unsplash, Vadim Sadovski
+             "pens-notebooks": "field-notes-kraft-3", "watches": "gshock-dw5600ue", "keychain": "keyport-pivot-2"}  # tiles use photos that need no credit line
+HERO_PHOTO = {"id": "1788270083262-55c5df22ed45", "alt": "A camp cup over a campfire", "pos": "70% 55%"}  # Unsplash License, Vadim Sadovski, no brand showing
 
 def mini_thumb(path, po):
     """Small square for the hero's latest list: product photos for comparisons, else the scene photo."""
@@ -708,7 +744,7 @@ def home():
     for s_, l, b in TIERS:
         inn = sorted([p for p in allp if tier_slug(p["price"]) == s_], key=lambda p: -p["price"] if s_ == "splurge" else p["price"])
         big = '<span>$</span>' + l.split("$")[1] if "$" in l else "Splurge"
-        thumbs = "".join(f'<i><img src="{esc(asset(p["image"]))}" alt="" loading="lazy"></i>' for p in [p for p in inn if free_photo(p)][:4])
+        thumbs = "".join(f'<i><img src="{esc(asset(p["image"]))}" alt="" loading="lazy" style="{fit_style(p)}{";padding:0" if fit_style(p).endswith("cover") else ""}"></i>' for p in [p for p in inn if free_photo(p)][:4])
         tiers += (f'<a class="tier" href="{L("/budget/" + s_ + "/")}"><span class="n">{len(inn)} picks</span>'
                   f'<div class="lbl">{"Under" if "$" in l else "Worth the"}</div><div class="amt">{big}</div><p>{esc(b)}</p>'
                   f'<div class="stack">{thumbs}</div><div class="go">See the picks →</div></a>')
@@ -717,7 +753,7 @@ def home():
         n = sum(1 for p in allp if p["category"] in pcats)
         if not n: continue
         cp = products.get(CAT_PHOTO.get(slug, ""))
-        pic = (f'<img src="{esc(asset(cp["image"]))}" alt="{esc(cp.get("image_alt") or cp["name"])}" loading="lazy">'
+        pic = (f'<img src="{esc(asset(cp["image"]))}" alt="{esc(cp.get("image_alt") or cp["name"])}" loading="lazy" style="{fit_style(cp)}{";padding:0" if fit_style(cp).endswith("cover") else ""}">'
                if free_photo(cp) else icon(CAT_ICON[pcats[0]]))
         cats += (f'<a class="cat" href="{L("/gear/" + slug + "/")}"><div class="pic">{pic}</div>'
                  f'<div class="t"><strong>{esc(label)}</strong><br><span>{n} pick{"s" if n > 1 else ""}</span></div></a>')
@@ -737,12 +773,12 @@ def home():
                     '<p style="margin-top:12px;font-size:13px">The weekly email launches soon. Follow along until then.</p>')
     fresh = "".join(f'<a href="{L("/blog/" + po["slug"] + "/")}">{mini_thumb(path, po)}<span><b>{esc(po["title"])}</b>'
                     f'<small>{esc(po["tag"])} · {esc(short_date(po.get("updated") or po["date"]))}</small></span></a>' for po in posts[:3])
-    hp = PHOTOS.get("home")
-    hero_open = (f'<section class="hero photo" style="background:linear-gradient(90deg,rgba(18,17,15,.94) 0%,rgba(18,17,15,.7) 45%,rgba(18,17,15,.25) 100%),'
-                 f'linear-gradient(0deg,rgba(18,17,15,.9) 0%,rgba(18,17,15,0) 40%),url({esc(photo_url(hp, 2000))}) {hp.get("pos", "50% 50%")}/cover no-repeat,var(--bg)">'
-                 if hp else '<section class="hero">')
-    drop_bg = (f' style="background:linear-gradient(90deg,rgba(18,17,15,.92) 0%,rgba(18,17,15,.7) 55%,rgba(18,17,15,.35) 100%),'
-               f'url({esc(photo_url(DROP_PHOTO, 1600))}) {DROP_PHOTO["pos"]}/cover no-repeat,var(--panel)"')
+    hp = HERO_PHOTO
+    hero_open = (f'<section class="hero photo" style="background:linear-gradient(90deg,rgba(18,17,15,.9) 0%,rgba(18,17,15,.68) 42%,rgba(18,17,15,.1) 100%),'
+                 f'linear-gradient(0deg,rgba(18,17,15,.85) 0%,rgba(18,17,15,0) 35%),url({esc(photo_url(hp, 2000))}) {hp["pos"]}/cover no-repeat,var(--bg)">')
+    dp = PHOTOS.get("home") or HERO_PHOTO
+    drop_bg = (f' style="background:linear-gradient(90deg,rgba(18,17,15,.9) 0%,rgba(18,17,15,.6) 55%,rgba(18,17,15,.2) 100%),'
+               f'url({esc(photo_url(dp, 1600))}) {dp.get("pos", "50% 50%")}/cover no-repeat,var(--panel)"')
     body = f"""{hero_open}<div class="wrap">
 <div>
 <span class="eyebrow">New comparisons every day</span>

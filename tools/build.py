@@ -26,6 +26,17 @@ OUT = ROOT / "docs"
 PREVIEW = "--preview" in sys.argv  # python3 tools/build.py --preview DIR : links end in index.html, no pins/feed
 if PREVIEW:
     OUT = Path(sys.argv[sys.argv.index("--preview") + 1]).resolve()
+ASSET_BASE = sys.argv[sys.argv.index("--asset-base") + 1].rstrip("/") if "--asset-base" in sys.argv else ""
+
+def asset(u):
+    """Site file such as /pimg/x.jpg; in a preview served from a sub folder it needs the preview's base."""
+    return ASSET_BASE + u if u.startswith("/") else u
+
+FREE_LICENSES = {"brand photo", "CC0", "Public domain", "Unsplash License"}
+def free_photo(p):
+    """Product photo that may be shown without a credit line next to it (brand, CC0, public domain, Unsplash).
+    CC BY and CC BY-SA photos only appear on product cards, where their credit sits under the photo."""
+    return bool(p and p.get("image")) and (p.get("image_license") in FREE_LICENSES or (not p.get("image_license") and p.get("image_source")))
 
 site = json.loads((ROOT / "site.json").read_text())
 products = {p["id"]: p for p in json.loads((ROOT / "data/products.json").read_text())}
@@ -127,138 +138,199 @@ TOPO = ('<svg class="topo" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid s
                   for i in range(12)) + "</svg>")
 
 CSS = """
-:root{--bg:#0e0e0d;--panel:#171715;--panel2:#1f1e1b;--line:#2c2b27;--ink:#efe9dc;--muted:#a49f93;--blaze:#ff6b1a;--blaze2:#ff8a47;--olive:#8b9160;--r:14px;color-scheme:dark}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+:root{--bg:#12110f;--panel:#1c1a17;--panel2:#25221e;--line:#2f2c27;--ink:#f3ede3;--muted:#aaa397;--paper:#f2ece2;--paper2:#e8dfd1;--card:#fffdf9;--dark:#1b1814;--dmuted:#655e54;--pline:#ddd3c3;--blaze:#ff6b1a;--blaze2:#ff8a47;--rust:#c2470a;--olive:#8b9160;--r:16px;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 a{color:var(--blaze)}img,svg{display:block}
-.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:78%;letter-spacing:-.01em;line-height:1.02;margin:0}
-h1{font-weight:900;text-transform:uppercase;font-size:clamp(44px,9vw,92px)}
-h2{font-weight:850;text-transform:uppercase;font-size:clamp(30px,5vw,46px)}
-h3{font-weight:800;font-size:22px;font-stretch:85%}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blaze)}
-.eyebrow:before{content:"";width:22px;height:2px;background:var(--blaze)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-weight:900;font-size:clamp(42px,7.4vw,86px)}
+h2{font-weight:850;font-size:clamp(30px,4.6vw,50px)}
+h3{font-weight:800;font-size:21px;letter-spacing:-.015em;line-height:1.15}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font:800 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blaze)}
+.eyebrow:before{content:"";width:22px;height:2px;background:currentColor}
 .muted{color:var(--muted)}
-.top{position:sticky;top:0;z-index:20;background:rgba(14,14,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:20;background:rgba(18,17,15,.82);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(255,255,255,.07)}
 .top .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:900 20px/1 Archivo,Inter,sans-serif;font-stretch:80%;letter-spacing:.06em}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:900 19px/1 "Inter Tight",Inter,sans-serif;letter-spacing:.08em}
 .brand .mark{width:28px;height:28px;color:var(--ink)}.brand b{color:var(--blaze)}
-.top nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-.top nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;padding:8px 10px;border-radius:8px;white-space:nowrap}
-.top nav a:hover{color:var(--ink);background:var(--panel)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--blaze);color:#140a03;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:10px;border:0;transition:transform .15s,background .15s}
-.btn:hover{background:var(--blaze2);transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
-.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--muted);background:transparent}
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(1200px 500px at 85% 10%,rgba(255,107,26,.16),transparent 60%),var(--bg)}
-.topo{position:absolute;inset:0;width:100%;height:100%;stroke:#ffffff;stroke-opacity:.045;fill:none;stroke-width:1.2}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
-.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:520px;margin:20px 0 28px}
+.top nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.top nav a{color:#cfc8bb;text-decoration:none;font-weight:650;font-size:14px;padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .15s,color .15s}
+.top nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.top nav a.hot{background:var(--blaze);color:#160a02}.top nav a.hot:hover{background:var(--blaze2);color:#160a02}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--blaze);color:#160a02;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:999px;border:0;transition:transform .15s,background .15s,box-shadow .15s;box-shadow:0 6px 20px rgba(255,107,26,.25)}
+.btn:hover{background:var(--blaze2);transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,107,26,.35)}
+.btn.ghost{background:rgba(255,255,255,.06);color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.28)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+/* home hero */
+.hero{position:relative;overflow:hidden;background:var(--bg)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end;padding-top:120px;padding-bottom:72px;min-height:min(760px,92vh)}
+.hero h1{font-size:clamp(48px,8.4vw,104px)}.hero h1 em{font-style:normal;color:var(--blaze)}
+.hero p.lead{font-size:clamp(17px,2.1vw,21px);color:#ddd6c9;max-width:540px;margin:22px 0 30px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.hero h1 em{font-style:normal;color:var(--blaze)}
-.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:13px;color:var(--muted);font-weight:600}
-.trust span{display:flex;align-items:center;gap:7px}.trust span:before{content:"";width:6px;height:6px;border-radius:2px;background:var(--olive)}
-.layout{display:grid;grid-template-columns:1fr 1fr;gap:12px;transform:rotate(-3deg)}
-.layout .slot{aspect-ratio:1;border-radius:var(--r);background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;padding:16px;color:var(--blaze);box-shadow:0 20px 40px rgba(0,0,0,.35)}
-.layout .slot:nth-child(2),.layout .slot:nth-child(4){transform:translateY(22px)}
-.layout .slot .ico{width:58%;height:auto;margin:auto}
-.layout .slot small{color:var(--muted);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-section.band{padding:72px 0;border-bottom:1px solid var(--line)}
-.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
-.sec-head p{margin:10px 0 0;color:var(--muted);max-width:520px}
-.sec-head a{font-weight:700;text-decoration:none;white-space:nowrap}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.tier{position:relative;display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px 22px;overflow:hidden;transition:border-color .15s,transform .15s}
-.tier:hover{border-color:var(--blaze);transform:translateY(-2px)}
-.tier .amt{font:900 clamp(44px,6vw,64px)/1 Archivo,sans-serif;font-stretch:75%;color:var(--blaze);letter-spacing:-.02em;text-transform:uppercase}
-.tier .lbl{font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);margin-bottom:10px}
-.tier p{margin:12px 0 0;color:var(--muted)}.tier .n{position:absolute;top:18px;right:18px;font-size:12px;font-weight:700;color:var(--muted)}
-.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
-.cat{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px 16px;transition:border-color .15s,background .15s}
-.cat:hover{border-color:var(--olive);background:var(--panel2)}
-.cat .ico{width:40px;height:40px;color:var(--blaze)}
-.cat strong{font:800 18px/1.1 Archivo,sans-serif;font-stretch:85%}.cat span{font-size:12px;color:var(--muted);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;scroll-margin-top:84px}
-.plate{position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 50% 60%,rgba(255,107,26,.14),transparent 62%),linear-gradient(160deg,var(--panel2),#121210);display:flex;align-items:center;justify-content:center;color:var(--blaze);border-bottom:1px solid var(--line)}
-.plate .ico{width:34%;height:auto}
-.chip{position:absolute;top:12px;font:800 11px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:7px 9px;border-radius:7px}
-.chip.c{left:12px;background:rgba(14,14,13,.7);color:var(--ink);border:1px solid var(--line)}
-.chip.t{right:12px;background:var(--blaze);color:#140a03}
-.chip.top{left:12px;top:auto;bottom:12px;background:var(--olive);color:#0e0e0d}
-.card .body{display:flex;flex-direction:column;gap:10px;padding:18px 18px 20px;flex:1}
-.card .brand-line{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.card p{margin:0;color:#d4cec1}
-.card ul{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px;color:var(--muted)}
-.card li{display:flex;gap:8px}.card li:before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:2px;background:var(--olive)}
-.buy{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.paid{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.04em}
-.store-note{margin:0}.card-note{margin:10px 0 0;font-size:14px;color:#d4cec1}.card-note b{color:var(--ink)}
-.notes{max-width:760px;margin:24px 0 0}.notes p{margin:0 0 12px;color:#d4cec1}.notes h2{font-size:22px;margin:22px 0 10px}
-.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.guide{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;text-decoration:none;color:var(--ink);border-radius:var(--r);padding:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,107,26,.08),transparent 55%),var(--panel);overflow:hidden;transition:border-color .15s,transform .15s}
-.guide:hover{border-color:var(--blaze);transform:translateY(-2px)}
-.guide .num{font:900 72px/1 Archivo,sans-serif;font-stretch:70%;color:transparent;-webkit-text-stroke:1.5px #4a4740}
-.guide h3{font-size:26px;margin:14px 0 8px}.guide p{margin:0;color:var(--muted);font-size:15px}
-.guide .go{margin-top:18px;font-weight:800;color:var(--blaze)}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.how div{border-top:2px solid var(--blaze);padding-top:16px}.how h3{font-size:20px;margin-bottom:6px}.how p{margin:0;color:var(--muted)}
-.drop{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;background:linear-gradient(120deg,#1c1206,#171715 60%);border:1px solid #3a2a1c;border-radius:20px;padding:36px}
-.drop p{color:var(--muted);margin:12px 0 0}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:13px;color:#cfc8bb;font-weight:650}
+.trust span{display:flex;align-items:center;gap:7px}.trust span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blaze)}
+.fresh{background:rgba(18,17,15,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px}
+.fresh .eyebrow{margin-bottom:12px}
+.fresh a{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:center;text-decoration:none;color:var(--ink);padding:9px;border-radius:12px;transition:background .15s}
+.fresh a:hover{background:rgba(255,255,255,.07)}
+.fresh .mini{aspect-ratio:1;border-radius:10px;overflow:hidden;background:#f6f1e8 center/cover no-repeat;display:flex}
+.fresh .mini img{width:50%;height:100%;object-fit:contain;padding:4px;background:#fff}
+.fresh .mini img+img{border-left:1px solid #eee5d6}
+.fresh b{display:block;font:800 15px/1.2 "Inter Tight",Inter,sans-serif}.fresh small{color:var(--muted);font-size:12px;font-weight:600}
+.hero.photo{background-size:cover!important}
+.topo{display:none}
+/* bands */
+section.band{padding:88px 0}
+section.band.paper{background:var(--paper);color:var(--dark)}
+section.band.paper2{background:var(--paper2);color:var(--dark)}
+.paper .eyebrow,.paper2 .eyebrow,.sheet .eyebrow{color:var(--rust)}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head p{margin:12px 0 0;color:var(--muted);max-width:560px;font-size:17px}
+.paper .sec-head p,.paper2 .sec-head p{color:var(--dmuted)}
+.sec-head a{font-weight:800;text-decoration:none;white-space:nowrap}
+.paper .sec-head a,.paper2 .sec-head a{color:var(--rust)}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tier{position:relative;display:flex;flex-direction:column;text-decoration:none;color:var(--dark);background:var(--card);border-radius:20px;padding:26px 24px 24px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 30px rgba(60,40,20,.08);transition:transform .2s,box-shadow .2s}
+.tier:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(60,40,20,.16)}
+.tier .amt{font:900 clamp(46px,5.6vw,66px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;color:var(--dark)}
+.tier .amt span{color:var(--blaze)}
+.tier .lbl{font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--rust);margin-bottom:10px}
+.tier p{margin:10px 0 18px;color:var(--dmuted)}.tier .n{position:absolute;top:22px;right:22px;font-size:12px;font-weight:800;color:var(--dmuted);background:var(--paper);padding:5px 10px;border-radius:999px}
+.stack{display:flex;margin-top:auto}.stack i{width:64px;height:64px;border-radius:50%;background:#fff;border:3px solid var(--card);box-shadow:0 2px 8px rgba(0,0,0,.12);overflow:hidden;margin-right:-14px;display:block}
+.stack img{width:100%;height:100%;object-fit:contain;padding:6px}
+.tier .go,.cat .go{font-weight:800;color:var(--rust);margin-top:16px}
+.cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.cat{position:relative;display:flex;flex-direction:column;text-decoration:none;color:var(--dark);background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(60,40,20,.08);transition:transform .2s,box-shadow .2s}
+.cat:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(60,40,20,.16)}
+.cat .pic{aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #efe7da;color:var(--blaze)}
+.cat .pic img{width:100%;height:100%;object-fit:contain;padding:14px;transition:transform .35s}.cat:hover .pic img{transform:scale(1.06)}
+.cat .pic .ico{width:40%;height:auto}
+.cat div.t{padding:14px 14px 16px}.cat strong{font:800 17px/1.15 "Inter Tight",sans-serif}.cat span{font-size:12px;color:var(--dmuted);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+/* product cards: light, like the social spec cards */
+.card{display:flex;flex-direction:column;background:var(--card);color:var(--dark);border-radius:var(--r);overflow:hidden;scroll-margin-top:84px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 30px rgba(40,25,10,.10);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(40,25,10,.18)}
+.plate{position:relative;aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--blaze);overflow:hidden}
+.plate .ico{width:30%;height:auto;color:#d9cdbb}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .plate img{transform:scale(1.04)}
+.chip{position:absolute;top:12px;z-index:1;font:800 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px}
+.chip.c{left:12px;background:rgba(255,255,255,.92);color:var(--dark);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.chip.t{right:12px;background:var(--dark);color:#fff}
+.chip.top{left:12px;top:auto;bottom:12px;background:var(--blaze);color:#160a02}
+.card .body{display:flex;flex-direction:column;gap:9px;padding:18px 20px 20px;flex:1}
+.card .brand-line{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--rust)}
+.card h3{font-size:22px}
+.card p{margin:0;color:#3c362f}
+.card ul{margin:2px 0 0;padding:12px 0 0;list-style:none;display:grid;gap:7px;font-size:14px;color:#4b443b;border-top:1px solid #eee6d9}
+.card li{display:flex;gap:9px}.card li:before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--blaze)}
+.buy{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.card .btn.ghost{background:transparent;color:var(--dark);box-shadow:inset 0 0 0 1.5px #cdbfa9}
+.card .btn.ghost:hover{background:var(--paper)}
+.paid{font-size:11px;color:var(--dmuted);font-weight:700;letter-spacing:.04em}
+.store-note{margin:0}.card-note{margin:6px 0 0;font-size:14px;color:#3c362f;background:var(--paper);border-radius:10px;padding:10px 12px}.card-note b{color:var(--dark)}
+.card a:not(.btn){color:var(--rust)}
+.credit{font-size:11px;line-height:1.4;color:#8a8275;margin:0;order:9}.credit a{color:inherit!important;text-decoration:underline}
+.notes{max-width:760px;margin:24px 0 0}.notes p{margin:0 0 14px}.notes h2{font-size:24px;margin:24px 0 10px}
+/* guides */
+.guides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.guide{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;text-decoration:none;color:#fff;border-radius:22px;padding:26px;overflow:hidden;background:var(--panel);transition:transform .25s}
+.guide:hover{transform:translateY(-4px)}
+.guide.photo{background-size:cover!important;background-position:center!important}
+.guide .num{display:none}
+.guide .kick{display:inline-block;font:800 11px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:var(--blaze);color:#160a02;padding:7px 10px;border-radius:999px;margin-bottom:14px}
+.guide h3{font-size:clamp(26px,2.6vw,32px);margin:0 0 10px;color:#fff}.guide p{margin:0;color:#e2dbcf;font-size:15px}
+.guide .go{margin-top:18px;font-weight:800;color:var(--blaze2)}
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how div{padding-top:18px;border-top:2px solid var(--blaze)}.how h3{font-size:22px;margin-bottom:8px}.how p{margin:0;color:var(--muted)}
+.drop{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;border-radius:24px;padding:48px;overflow:hidden;background:var(--panel) center/cover no-repeat}
+.drop>*{position:relative}.drop p{color:#e2dbcf;margin:12px 0 0}
 .drop .soon{display:flex;flex-wrap:wrap;gap:10px}
-.ghero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(900px 400px at 90% 0%,rgba(255,107,26,.14),transparent 60%),var(--bg)}
-.ghero .wrap{position:relative;padding-top:56px;padding-bottom:48px}
-.ghero h1{font-size:clamp(40px,7vw,76px);margin-top:14px;max-width:900px}
-.ghero .dek{font-size:clamp(17px,2.2vw,20px);color:var(--muted);margin:18px 0 0;max-width:680px}
-.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.pill{font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--muted)}
+/* page heroes */
+.ghero{position:relative;overflow:hidden;background:radial-gradient(900px 400px at 90% 0%,rgba(255,107,26,.16),transparent 60%),var(--bg)}
+.ghero .wrap{position:relative;padding-top:64px;padding-bottom:52px}
+.ghero.photo{background-size:cover!important}.ghero.photo .wrap{padding-top:120px;padding-bottom:60px}
+.ghero h1{font-size:clamp(38px,6.4vw,74px);margin-top:14px;max-width:960px}
+.ghero .dek{font-size:clamp(17px,2.1vw,21px);color:#e0d9cc;margin:18px 0 0;max-width:700px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pill{font-size:13px;font-weight:700;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:#e8e1d5;backdrop-filter:blur(6px)}
 .jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.jump a{font-weight:700;font-size:14px;text-decoration:none;color:var(--ink);padding:9px 14px;border-radius:9px;background:var(--panel2);border:1px solid var(--line)}
-.jump a:hover{border-color:var(--blaze)}
-.disclosure{font-size:13px;color:var(--muted);border-left:3px solid var(--olive);padding:4px 0 4px 14px;margin:0}
-.prose{max-width:720px;font-size:17px;color:#d4cec1}.prose p{margin:0 0 16px}.tbl{overflow-x:auto;margin:0 0 20px}.tbl table{border-collapse:collapse;width:100%;font-size:16px}.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}.tbl th{color:#f3ede1;font-weight:600}
-.tier-head{display:flex;align-items:baseline;gap:14px;margin:56px 0 20px;scroll-margin-top:84px}
-.tier-head h2{font-size:clamp(28px,4.5vw,40px)}.tier-head span{color:var(--muted);font-weight:600}
-.kitbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:28px 0}
-.kitbar strong{font:900 30px/1 Archivo,sans-serif;font-stretch:78%;text-transform:uppercase}.kitbar strong em{font-style:normal;color:var(--blaze)}
-.outro{margin:48px 0 0;padding:22px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);color:#d4cec1}
-.page{padding:56px 0 24px;max-width:760px}.page h1{font-size:clamp(40px,7vw,64px);margin-bottom:22px}.page p{color:#d4cec1;font-size:17px}
-footer{padding:48px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.jump a{font-weight:800;font-size:14px;text-decoration:none;color:#160a02;padding:9px 15px;border-radius:999px;background:var(--blaze)}
+.jump a+a{background:rgba(255,255,255,.12);color:#fff}.jump a:hover{filter:brightness(1.1)}
+.faceoff{display:flex;align-items:center;gap:10px;margin-top:28px;max-width:620px}
+.faceoff figure{margin:0;flex:1;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.faceoff img{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px}
+.faceoff figcaption{background:var(--card);color:var(--dark);font:800 14px/1.2 "Inter Tight",sans-serif;padding:10px 12px;border-top:1px solid #eee6d9}
+.faceoff .vs{flex:none;width:44px;height:44px;border-radius:50%;background:var(--blaze);color:#160a02;display:grid;place-items:center;font:900 15px/1 "Inter Tight",sans-serif}
+.crumbs{font-size:13px;color:#cfc8bb;margin:0 0 6px}.crumbs a{color:#cfc8bb;text-decoration:none}.crumbs a:hover{color:#fff}
+/* light reading sheet for guides, posts and listings */
+.sheet{background:var(--paper);color:var(--dark)}
+.sheet a{color:var(--rust)}.sheet .btn{color:#160a02}
+.sheet .muted{color:var(--dmuted)}
+.disclosure{font-size:13px;color:var(--dmuted);border-left:3px solid var(--blaze);padding:4px 0 4px 14px;margin:0;max-width:820px}
+.prose{max-width:740px;font-size:18px;line-height:1.7;color:#2b2621}.prose p{margin:0 0 18px}
+.post h2{font-size:clamp(28px,3.8vw,40px);margin:56px 0 16px;color:var(--dark);max-width:820px}
+.post .grid{margin:24px 0 8px}
+.tbl{overflow-x:auto;margin:8px 0 28px;background:var(--card);border-radius:16px;box-shadow:0 10px 30px rgba(40,25,10,.08);max-width:920px}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+.tbl th,.tbl td{text-align:left;padding:13px 16px;vertical-align:top;border-bottom:1px solid #eee6d9}
+.tbl thead th{background:var(--dark);color:#fff;font:800 14px/1.3 "Inter Tight",Inter,sans-serif;letter-spacing:.01em;white-space:nowrap}
+.tbl thead th:first-child{color:var(--blaze)}
+.tbl tbody td:first-child{font-weight:800;color:var(--dark);font-size:13px;text-transform:uppercase;letter-spacing:.06em;width:24%}
+.tbl tbody tr:nth-child(even){background:#faf6ef}.tbl tbody tr:last-child td{border-bottom:0}
+.tier-head{display:flex;align-items:baseline;gap:14px;margin:64px 0 22px;scroll-margin-top:84px}
+.tier-head h2{font-size:clamp(30px,4.4vw,44px)}.tier-head span{color:var(--dmuted);font-weight:800;background:var(--card);padding:5px 12px;border-radius:999px;font-size:13px}
+.kitbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--dark);color:var(--ink);border-radius:var(--r);padding:22px 24px;margin:28px 0}
+.kitbar strong{font:900 30px/1 "Inter Tight",sans-serif;letter-spacing:-.02em}.kitbar strong em{font-style:normal;color:var(--blaze)}.kitbar .muted{color:var(--muted)}
+.outro{margin:48px 0 0;padding:24px 26px;border-radius:var(--r);background:var(--card);color:#2b2621;font-size:17px;max-width:820px;box-shadow:0 8px 24px rgba(40,25,10,.06)}
+.answer{max-width:820px;margin:28px 0 0;padding:24px 26px;border-radius:20px;background:var(--dark);font-size:17px;color:var(--ink);box-shadow:0 16px 40px rgba(20,12,4,.22);position:relative;overflow:hidden}
+.answer:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,26,.35),transparent 70%)}
+.answer p{margin:0;position:relative}.answer .quick{font:800 clamp(20px,2.4vw,24px)/1.3 "Inter Tight",Inter,sans-serif;color:#fff;letter-spacing:-.01em}.answer .detail{margin-top:12px;font-size:16px;color:#d9d2c3}
+.answer strong{display:flex;align-items:center;gap:9px;font:800 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blaze);margin-bottom:12px;position:relative}.answer strong:before{content:"";width:22px;height:2px;background:currentColor}
+.faq{margin:64px 0 0;max-width:820px}.faq h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+.faq details{background:var(--card);border-radius:14px;padding:18px 20px;margin-bottom:10px;box-shadow:0 4px 14px rgba(40,25,10,.05)}
+.faq summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--blaze);font-size:22px;line-height:1;transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg)}.faq details p{margin:10px 0 0;color:#3c362f}
+.related{margin:72px 0 0}.related h2{font-size:clamp(28px,4vw,40px);margin-bottom:20px}
+/* post cards */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.postcard{display:flex;flex-direction:column;gap:9px;text-decoration:none;color:var(--dark);background:var(--card);border-radius:var(--r);padding:0 0 22px;overflow:hidden;box-shadow:0 10px 30px rgba(40,25,10,.09);transition:transform .2s,box-shadow .2s}
+.postcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(40,25,10,.18)}
+.postcard>*:not(.thumb){margin-left:22px;margin-right:22px}
+.postcard h3{font-size:21px}.postcard p{margin:0;color:var(--dmuted);font-size:15px}
+.postcard .tag{font:800 11px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-top:8px}
+.thumb{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--paper2);overflow:hidden}
+img.thumb{transition:transform .4s}.postcard:hover img.thumb{transform:scale(1.04)}
+div.thumb{display:flex;align-items:center;gap:0;background:#fff;position:relative}
+div.thumb img{flex:1;width:0;height:100%;object-fit:contain;padding:14px}
+div.thumb img+img{border-left:1px solid #f0e8dc}
+div.thumb .vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--blaze);color:#160a02;display:grid;place-items:center;font:900 12px/1 "Inter Tight",sans-serif;box-shadow:0 0 0 4px #fff}
+div.thumb.three .vs{display:none}
+.page{padding:64px 0 72px;max-width:760px}.page h1{font-size:clamp(40px,7vw,68px);margin-bottom:22px}.page p{color:#2b2621;font-size:18px}.page h2{font-size:28px}
+footer{padding:56px 0 64px;color:var(--muted);font-size:14px;background:#0c0b0a}
 footer .cols{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)}
 footer .links{display:flex;gap:18px;flex-wrap:wrap}
 footer .fine{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
-.answer{max-width:760px;margin:28px 0 0;padding:20px 22px;border-radius:var(--r);background:linear-gradient(120deg,#1c1206,#171715 70%);border:1px solid #3a2a1c;font-size:17px;color:#efe9dc}
-.answer p{margin:0}.answer .quick{font-weight:700;font-size:18px;color:#fff}.answer .detail{margin-top:10px;font-size:16px;color:#d9d2c3}.answer strong{display:block;font:800 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blaze);margin-bottom:10px}
-.faq{margin:56px 0 0;max-width:760px}.faq h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:18px}
-.faq details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}.faq details p{margin:10px 0 0;color:#d4cec1}
-.post h2{font-size:clamp(26px,4vw,36px);margin:48px 0 14px}.post .grid{margin-top:20px}
-.crumbs{font-size:13px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--ink)}
-.related{margin:56px 0 0}.related h2{font-size:clamp(26px,4vw,36px);margin-bottom:18px}
-.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.postcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:border-color .15s,transform .15s}
-.postcard:hover{border-color:var(--blaze);transform:translateY(-2px)}.postcard h3{font-size:22px}.postcard p{margin:0;color:var(--muted);font-size:15px}
-.postcard .tag{font:800 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--olive)}
-.hero.photo .wrap{grid-template-columns:1fr;min-height:560px}.hero.photo .wrap>div{max-width:640px}
-.hero.photo:before,.ghero.photo:before{content:"";position:absolute;inset:0;background:rgba(14,14,13,0)}.hero.photo .topo,.ghero.photo .topo{display:none}
-.ghero.photo .wrap{padding-top:88px;padding-bottom:64px}
-.postcard{overflow:hidden}.guide.photo p{color:#d4cec1}
-.thumb{display:block;width:calc(100% + 44px);margin:-22px -22px 6px;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line);background:var(--panel2)}
-.guide.photo{background-size:cover!important}.guide.photo .num{-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
-.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.credit{font-size:11px;line-height:1.4;color:#8d877a;margin:-4px 0 10px}.credit a{color:inherit;text-decoration:underline}
-@media (max-width:760px){.hero.photo:before,.ghero.photo:before{background:rgba(14,14,13,.55)}.hero.photo .wrap{min-height:0}.hero.photo{background-position:75% 50%!important}}
-@media (max-width:960px){.posts{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:760px){.posts{grid-template-columns:1fr}}
-@media (max-width:960px){.cats{grid-template-columns:repeat(3,1fr)}.grid,.guides{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}.layout{max-width:340px;margin:8px auto 0}
- .tiers,.how,.drop{grid-template-columns:1fr}.grid,.guides{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,1fr)}
- section.band{padding:52px 0}.drop{padding:24px}.top .wrap{gap:10px}.top nav a{padding:8px 6px;font-size:13px}}
+/* motion, only when the reader allows it */
+@media (prefers-reduced-motion:no-preference){.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
+ .hero h1,.hero .lead,.hero .ctas,.fresh{animation:up .8s both}.hero .lead{animation-delay:.08s}.hero .ctas{animation-delay:.16s}.fresh{animation-delay:.24s}
+ @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:1060px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .wrap{grid-template-columns:1fr;align-items:start}.fresh{max-width:560px}}
+@media (max-width:960px){.posts,.grid,.guides{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.hero .wrap{padding-top:72px;padding-bottom:48px;min-height:0;gap:30px}.hero.photo{background-position:70% 50%!important}
+ .tiers,.how,.drop,.posts,.grid,.guides{grid-template-columns:minmax(0,1fr)}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ section.band{padding:60px 0}.drop{padding:28px}.top .wrap{gap:8px}.top nav a{padding:7px 8px;font-size:13px}.brand span{display:none}
+ .guide{min-height:340px}.ghero.photo .wrap{padding-top:84px}.prose{font-size:17px}.faceoff .vs{width:36px;height:36px}
+ .tbl tbody td:first-child{width:auto}}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,700..900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">')
 
 def rel(cur, target):
     """Relative link from page path `cur` (like /a/b/) to site path `target` (like /x/ or /#id)."""
@@ -312,9 +384,10 @@ def answer_html(text, quick=None):
     return f'<div class="answer"><strong>The short answer</strong>{esc(text)}</div>'
 
 def page(title, description, body, path, ld=(), og_type="website", published=None):
+    ROBOTS = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow,max-image-preview:large">'
     canonical = BASE + path
     L = lambda t: esc(rel(path, t))
-    nav = (f'<a href="{L("/best-edc-gifts-2026/")}">Gift guide</a><a href="{L("/#budget")}">Budget</a>'
+    nav = (f'<a class="hot" href="{L("/best-edc-gifts-2026/")}">Gift guide</a><a href="{L("/#budget")}">Budget</a>'
            f'<a href="{L("/#gear")}">Gear</a><a href="{L("/blog/")}">Blog</a><a href="{L("/about/")}">About</a>')
     ld_html = "".join(jsonld(x) for x in ld)
     art = f'<meta property="article:published_time" content="{published}">' if published else ""
@@ -333,13 +406,14 @@ def page(title, description, body, path, ld=(), og_type="website", published=Non
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="True EDC">
 <meta property="og:image" content="{BASE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{art}
-<meta name="twitter:card" content="summary_large_image"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">{ROBOTS}
 <!-- Awin publisher site: True EDC -->
 <link rel="alternate" type="text/plain" title="llms.txt" href="{L('/llms.txt')}">
 {ld_html}
 <link rel="alternate" type="application/rss+xml" title="True EDC" href="{L('/feed.xml')}">
 {FONTS}
 <style>{CSS}</style>
+<script>document.documentElement.classList.add("js")</script>
 </head><body>
 <header class="top"><div class="wrap">{brand}<nav>{nav}</nav></div></header>
 <main>
@@ -349,8 +423,9 @@ def page(title, description, body, path, ld=(), og_type="website", published=Non
 <div class="cols">{brand}
 <div class="links"><a href="{L('/best-edc-gifts-2026/')}">Gift guide</a><a href="{L('/blog/')}">Blog</a><a href="{L('/about/')}">About</a><a href="{L('/disclosure/')}">Affiliate disclosure</a><a href="{L('/privacy/')}">Privacy</a><a href="{esc(site['pinterest'])}" rel="noopener">Pinterest</a><a href="{esc(site['instagram'])}" rel="noopener">Instagram</a></div>
 </div>
-<p class="fine">{esc(AMAZON_LINE)} Links marked "paid link" may earn us a commission. Header and blog photos are from Unsplash and show the setting. Product photos are credited on each photo, and a note says when the finish or edition shown differs from the one linked. © {site['year']} True EDC</p>
+<p class="fine">{esc(AMAZON_LINE)} Links marked "paid link" may earn us a commission. Header and blog photos are from Unsplash and show the setting. Product photos are credited on their product cards, and a note says when the finish or edition shown differs from the one linked. © {site['year']} True EDC</p>
 </div></footer>
+<script>(function(){{var els=document.querySelectorAll(".card,.postcard,.tier,.cat,.guide,.tbl,.faq details,.how div");if(!("IntersectionObserver" in window)){{return}}var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target)}}}})}},{{rootMargin:"0px 0px -6% 0px"}});els.forEach(function(el){{var r=el.getBoundingClientRect();if(r.top<innerHeight){{return}}el.classList.add("rv");io.observe(el)}})}})();</script>
 </body></html>"""
 
 def store_url(st):
@@ -408,12 +483,19 @@ def plate_art(p):
     if p.get("image"):  # licensed source only, see module docstring
         fit = p.get("image_fit", "cover")
         style = f'object-fit:{fit};object-position:{esc(p.get("image_pos", "50% 50%"))}'
-        if fit == "contain": style += ";background:#fff"
-        return f'<img src="{esc(p["image"])}" alt="{esc(p.get("image_alt") or p["name"])}" loading="lazy" style="{style}">'
+        if fit == "contain": style += ";background:#fff;padding:12px"
+        return f'<img src="{esc(asset(p["image"]))}" alt="{esc(p.get("image_alt") or p["name"])}" loading="lazy" style="{style}">'
     return icon(CAT_ICON.get(p['category'], 'spark'))
 
 def latest_checked(ids):
     return max(products[i]["checked"] for i in ids if i in products)
+
+def faceoff_html(items):
+    """Side-by-side product photos for comparison heroes (only photos that need no credit line beside them)."""
+    items = [p for p in items if free_photo(p)][:3]
+    if len(items) < 2: return ""
+    figs = [f'<figure><img src="{esc(asset(p["image"]))}" alt="{esc(p.get("image_alt") or p["name"])}"><figcaption>{esc(p["name"])}</figcaption></figure>' for p in items]
+    return '<div class="faceoff">' + '<span class="vs">VS</span>'.join(figs) + '</div>' if len(items) == 2 else '<div class="faceoff">' + "".join(figs) + '</div>'
 
 def ghero(eyebrow, title, dek, pills, extra="", crumbs="", photo=None):
     pills_html = "".join(f'<span class="pill">{esc(p)}</span>' for p in pills)
@@ -462,9 +544,9 @@ def build_guide(g):
     trail = [("Home", "/"), ("Guides", "/#guides"), (g["short"], path)]
     html_ = (ghero(eyebrow, g["title"], dek, [f"Checked {checked}", f"{len(ids)} real products", "Affiliate links labeled"], jump,
                    crumbs_html(path, trail), PHOTOS.get("guides", {}).get(g["slug"]))
-             + f'<div class="wrap" style="padding-top:36px;padding-bottom:72px"><p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>'
+             + f'<div class="sheet"><div class="wrap" style="padding-top:40px;padding-bottom:88px"><p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>'
              + answer_html(g.get("answer", "").replace("{checked}", checked))
-             + f'<div class="prose" style="margin-top:28px">{intro}</div>{"".join(body)}</div>')
+             + f'<div class="prose" style="margin-top:28px">{intro}</div>{"".join(body)}</div></div>')
     ld = [crumbs_ld(trail[:1] + trail[2:]), itemlist_ld(g["title"], path, [products[i] for i in ids]),
           {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": dek,
            "datePublished": "2026-11-15", "dateModified": guide_modified(g), "author": ORG, "publisher": ORG,
@@ -527,13 +609,14 @@ def build_post(po):
         if ps: secs.append('<div class="grid">' + "".join(product_card(p, note=notes.get(p["id"]), path=path) for p in ps) + "</div>")
     trail = [("Home", "/"), ("Blog", "/blog/"), (po["title"], path)]
     pills = [f"{po['tag']}", f"Updated {checked}"] + ([f"{len(items)} real products", "Affiliate links labeled"] if items else [])
-    body = (ghero("True EDC blog", po["title"], po["description"], pills, "", crumbs_html(path, trail), PHOTOS.get("posts", {}).get(po["slug"]))
-            + '<div class="wrap" style="padding-top:36px;padding-bottom:72px">'
+    face = faceoff_html([products[i] for i in po["sections"][0].get("products", []) if i in products]) if po.get("tag") == "Comparison" else ""
+    body = (ghero("True EDC blog", po["title"], po["description"], pills, face, crumbs_html(path, trail), PHOTOS.get("posts", {}).get(po["slug"]))
+            + '<div class="sheet"><div class="wrap" style="padding-top:40px;padding-bottom:88px">'
             + (f'<p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>' if items else "")
             + answer_html(po["answer"], po.get("quick"))
             + f'<div class="post prose" style="max-width:none">{"".join(secs)}</div>'
             + (f'<p class="muted" style="margin:28px 0 0;font-size:14px">Listings checked {checked}. Prices and stock change, so the buttons always show today\'s price on Amazon.</p>' if items else "")
-            + faq_html(po.get("faq", []), path) + related_html(path, po.get("related", [])) + "</div>")
+            + faq_html(po.get("faq", []), path) + related_html(path, po.get("related", [])) + "</div></div>")
     modified = post_modified(po)
     ld = [crumbs_ld(trail),
           {"@context": "https://schema.org", "@type": "BlogPosting", "headline": po["title"], "description": po["description"],
@@ -544,6 +627,11 @@ def build_post(po):
     return path, page(po.get("seo_title") or f"{po['title']} | True EDC", po["description"], body, path, ld, "article", po["date"])
 
 def post_thumb(p):
+    if p.get("tag") == "Comparison":
+        items = [products[i] for i in p["sections"][0].get("products", []) if i in products]
+        if len(items) in (2, 3) and all(free_photo(x) for x in items):
+            imgs = "".join(f'<img src="{esc(asset(x["image"]))}" alt="{esc(x.get("image_alt") or x["name"])}" loading="lazy">' for x in items)
+            return f'<div class="thumb{" three" if len(items) == 3 else ""}">{imgs}<span class="vs">VS</span></div>'
     ph = PHOTOS.get("posts", {}).get(p["slug"])
     if not ph: return ""
     return f'<img class="thumb" src="{esc(photo_url(ph, 800))}" alt="{esc(ph["alt"])}" loading="lazy" style="object-position:{ph.get("pos", "50% 50%")}">'
@@ -560,7 +648,7 @@ def blog_index():
     dek = "Plain-English buying guides and comparisons for everyday carry gear: knives, lights, multitools and gifts."
     body = (ghero("True EDC blog", "The EDC blog", dek, [f"{len(posts)} posts", "Real products only"], "", crumbs_html(path, trail),
                   PHOTOS.get("pages", {}).get(path))
-            + f'<div class="wrap" style="padding-top:36px;padding-bottom:72px">{postcards(path, posts)}</div>')
+            + f'<div class="sheet"><div class="wrap" style="padding-top:48px;padding-bottom:88px">{postcards(path, posts)}</div></div>')
     ld = [crumbs_ld(trail), {"@context": "https://schema.org", "@type": "Blog", "name": "The True EDC blog", "url": BASE + path,
           "publisher": ORG, "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{BASE}/blog/{p['slug']}/",
           "datePublished": p["date"]} for p in posts]}]
@@ -574,9 +662,9 @@ def listing_page(path, eyebrow, title, dek, items, trail_mid=None):
     trail = [("Home", "/"), trail_mid, (title, path)]
     body = (ghero(eyebrow, title, dek, [f"{len(items)} pick{'s' if len(items) > 1 else ''}", f"Checked {checked}"], "",
                   crumbs_html(path, trail), PHOTOS.get("pages", {}).get(path))
-            + f'<div class="wrap" style="padding-top:36px;padding-bottom:72px"><p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>'
+            + f'<div class="sheet"><div class="wrap" style="padding-top:40px;padding-bottom:88px"><p class="disclosure">{esc(FTC_LINE)} {esc(AMAZON_LINE)}</p>'
             + (f'<div class="notes prose">{notes}</div>' if notes else "")
-            + f'<div class="grid" style="margin-top:28px">{cards}</div>' + faq_html(ex.get("faq", []), path) + '</div>')
+            + f'<div class="grid" style="margin-top:28px">{cards}</div>' + faq_html(ex.get("faq", []), path) + '</div></div>')
     ld = [crumbs_ld([trail[0], trail[2]]), itemlist_ld(title, path, items)]
     if ex.get("faq"): ld.append(faq_ld(ex["faq"]))
     return page(f"{title} | True EDC", META_DESC.get(path, dek), body, path, ld)
@@ -599,56 +687,75 @@ META_DESC = {  # search descriptions for listing pages (SEO fixes, Nov 20 2026)
 HOME_DESC = ("Everyday carry gear picked by budget: pocket knives, keychain flashlights, multitools, pens and watches. "
              "Real products, dated listings and labeled affiliate links.")
 
+CAT_PHOTO = {"knives": "sencut-tauron", "flashlights": "nitecore-thumb-leo", "multitools": "leatherman-micra",
+             "pens-notebooks": "parker-jotter", "watches": "gshock-dw5600ue", "keychain": "keyport-pivot-2"}  # tiles use photos that need no credit line
+DROP_PHOTO = {"id": "1788270083262-55c5df22ed45", "alt": "A camp cup over a campfire", "pos": "50% 60%"}  # Unsplash, Vadim Sadovski
+
+def mini_thumb(path, po):
+    """Small square for the hero's latest list: product photos for comparisons, else the scene photo."""
+    if po.get("tag") == "Comparison":
+        items = [products[i] for i in po["sections"][0].get("products", []) if i in products][:2]
+        if len(items) == 2 and all(free_photo(x) for x in items):
+            return '<span class="mini">' + "".join(f'<img src="{esc(asset(x["image"]))}" alt="" loading="lazy">' for x in items) + "</span>"
+    ph = PHOTOS.get("posts", {}).get(po["slug"])
+    return f'<span class="mini" style="background-image:url({esc(photo_url(ph, 300))})"></span>' if ph else '<span class="mini"></span>'
+
 def home():
     path = "/"
     L = lambda t: esc(rel(path, t))
     allp = list(products.values())
     tiers = ""
-    for s, l, b in TIERS:
-        n = sum(1 for p in allp if tier_slug(p["price"]) == s)
-        big = "Splurge" if s == "splurge" else l
-        tiers += (f'<a class="tier" href="{L("/budget/" + s + "/")}"><span class="n">{n} picks</span>'
-                  f'<div class="lbl">Budget</div><div class="amt">{esc(big)}</div><p>{esc(b)}</p></a>')
+    for s_, l, b in TIERS:
+        inn = sorted([p for p in allp if tier_slug(p["price"]) == s_], key=lambda p: -p["price"] if s_ == "splurge" else p["price"])
+        big = '<span>$</span>' + l.split("$")[1] if "$" in l else "Splurge"
+        thumbs = "".join(f'<i><img src="{esc(asset(p["image"]))}" alt="" loading="lazy"></i>' for p in [p for p in inn if free_photo(p)][:4])
+        tiers += (f'<a class="tier" href="{L("/budget/" + s_ + "/")}"><span class="n">{len(inn)} picks</span>'
+                  f'<div class="lbl">{"Under" if "$" in l else "Worth the"}</div><div class="amt">{big}</div><p>{esc(b)}</p>'
+                  f'<div class="stack">{thumbs}</div><div class="go">See the picks →</div></a>')
     cats = ""
     for slug, label, pcats, _ in CATS:
         n = sum(1 for p in allp if p["category"] in pcats)
         if not n: continue
-        cats += (f'<a class="cat" href="{L("/gear/" + slug + "/")}">{icon(CAT_ICON[pcats[0]])}'
-                 f'<div><strong>{esc(label)}</strong><br><span>{n} pick{"s" if n > 1 else ""}</span></div></a>')
+        cp = products.get(CAT_PHOTO.get(slug, ""))
+        pic = (f'<img src="{esc(asset(cp["image"]))}" alt="{esc(cp.get("image_alt") or cp["name"])}" loading="lazy">'
+               if free_photo(cp) else icon(CAT_ICON[pcats[0]]))
+        cats += (f'<a class="cat" href="{L("/gear/" + slug + "/")}"><div class="pic">{pic}</div>'
+                 f'<div class="t"><strong>{esc(label)}</strong><br><span>{n} pick{"s" if n > 1 else ""}</span></div></a>')
     featured_ids = ["victorinox-classic-sd", "nitecore-thumb-leo", "leatherman-micra", "sencut-sachse", "fisher-space-pen-bullet", "leatherman-sidekick"]
     featured = "".join(product_card(products[i], top=(i == "victorinox-classic-sd")) for i in featured_ids if i in products)
+    kicks = {"holiday": "Gift guide", "evergreen": "Buying guide"}
     gl = "".join(
-        f'<a class="guide{" photo" if PHOTOS.get("guides", {}).get(g["slug"]) else ""}" href="{L("/" + g["slug"] + "/")}"{photo_bg(PHOTOS.get("guides", {}).get(g["slug"]), "bottom")}><div><div class="num">0{n}</div><h3>{esc(g["title"])}</h3>'
+        f'<a class="guide{" photo" if PHOTOS.get("guides", {}).get(g["slug"]) else ""}" href="{L("/" + g["slug"] + "/")}"{photo_bg(PHOTOS.get("guides", {}).get(g["slug"]), "bottom")}><div>'
+        f'<span class="kick">{esc(kicks.get(g.get("season"), "Guide"))} · {len(g["products"])} picks</span><h3>{esc(g["title"])}</h3>'
         f'<p>{esc(g["description"].replace("{checked}", nice_date(latest_checked(g["products"]))))}</p></div><div class="go">Read the guide →</div></a>'
-        for n, g in enumerate(guides, 1))
+        for g in guides)
     if site.get("newsletter_url"):
         drop_cta = f'<a class="btn" href="{esc(site["newsletter_url"])}">Get the Drop, free</a>'
     else:
         drop_cta = (f'<div class="soon"><a class="btn" href="{esc(site["pinterest"])}" rel="noopener">Follow on Pinterest</a>'
                     f'<a class="btn ghost" href="{esc(site["instagram"])}" rel="noopener">Instagram</a></div>'
                     '<p style="margin-top:12px;font-size:13px">The weekly email launches soon. Follow along until then.</p>')
-    layout = "".join(f'<div class="slot">{icon(i)}<small>{esc(t)}</small></div>'
-                     for i, t in [("light", "Light"), ("tool", "Tool"), ("pen", "Pen"), ("watch", "Watch")])
+    fresh = "".join(f'<a href="{L("/blog/" + po["slug"] + "/")}">{mini_thumb(path, po)}<span><b>{esc(po["title"])}</b>'
+                    f'<small>{esc(po["tag"])} · {esc(short_date(po.get("updated") or po["date"]))}</small></span></a>' for po in posts[:3])
     hp = PHOTOS.get("home")
-    hero_open = f'<section class="hero photo"{photo_bg(hp)}>' if hp else '<section class="hero">'
-    if hp: layout = ""
-    body = f"""{hero_open}{TOPO}<div class="wrap">
+    hero_open = (f'<section class="hero photo" style="background:linear-gradient(90deg,rgba(18,17,15,.94) 0%,rgba(18,17,15,.7) 45%,rgba(18,17,15,.25) 100%),'
+                 f'linear-gradient(0deg,rgba(18,17,15,.9) 0%,rgba(18,17,15,0) 40%),url({esc(photo_url(hp, 2000))}) {hp.get("pos", "50% 50%")}/cover no-repeat,var(--bg)">'
+                 if hp else '<section class="hero">')
+    drop_bg = (f' style="background:linear-gradient(90deg,rgba(18,17,15,.92) 0%,rgba(18,17,15,.7) 55%,rgba(18,17,15,.35) 100%),'
+               f'url({esc(photo_url(DROP_PHOTO, 1600))}) {DROP_PHOTO["pos"]}/cover no-repeat,var(--panel)"')
+    body = f"""{hero_open}<div class="wrap">
 <div>
-<span class="eyebrow">2026 holiday gift guide is live</span>
+<span class="eyebrow">New comparisons every day</span>
 <h1 style="margin-top:18px">Gear worth <em>carrying.</em></h1>
 <p class="lead">Knives, lights, multitools and pocket gear, picked by budget and checked by hand. Real products only. No fluff.</p>
 <div class="ctas"><a class="btn" href="{L('/best-edc-gifts-2026/')}">Shop the gift guide</a><a class="btn ghost" href="{L('/first-edc-kit-under-100/')}">Build a kit under $100</a></div>
 <div class="trust"><span>Real products only</span><span>Every page dated</span><span>Every affiliate link labeled</span></div>
 </div>
-{f'<div class="layout" aria-hidden="true">{layout}</div>' if layout else ''}
+<aside class="fresh"><span class="eyebrow">Fresh on the blog</span>{fresh}</aside>
 </div></section>
-<section class="band" id="budget"><div class="wrap">
+<section class="band paper" id="budget"><div class="wrap">
 <div class="sec-head"><div><span class="eyebrow">Shop by budget</span><h2 style="margin-top:12px">What do you want to spend?</h2></div></div>
 <div class="tiers">{tiers}</div>
-</div></section>
-<section class="band" id="gear"><div class="wrap">
-<div class="sec-head"><div><span class="eyebrow">Shop by gear</span><h2 style="margin-top:12px">Pick your category</h2></div></div>
-<div class="cats">{cats}</div>
 </div></section>
 <section class="band"><div class="wrap">
 <div class="sec-head"><div><span class="eyebrow">Top picks</span><h2 style="margin-top:12px">What we would carry</h2>
@@ -656,13 +763,17 @@ def home():
 <a href="{L('/gear/')}">See all {len(allp)} →</a></div>
 <div class="grid">{featured}</div>
 </div></section>
+<section class="band paper2" id="gear"><div class="wrap">
+<div class="sec-head"><div><span class="eyebrow">Shop by gear</span><h2 style="margin-top:12px">Pick your category</h2></div></div>
+<div class="cats">{cats}</div>
+</div></section>
 <section class="band" id="guides"><div class="wrap">
 <div class="sec-head"><div><span class="eyebrow">Guides</span><h2 style="margin-top:12px">Start here</h2></div></div>
 <div class="guides">{gl}</div>
 </div></section>
-<section class="band" id="blog"><div class="wrap">
+<section class="band paper" id="blog"><div class="wrap">
 <div class="sec-head"><div><span class="eyebrow">From the blog</span><h2 style="margin-top:12px">Buying guides and answers</h2></div>
-<a href="{L('/blog/')}">All posts →</a></div>
+<a href="{L('/blog/')}">All {len(posts)} posts →</a></div>
 {postcards(path, posts[:6])}
 </div></section>
 <section class="band"><div class="wrap"><div class="how">
@@ -670,8 +781,8 @@ def home():
 <div><h3>Dated and checked</h3><p>Every page shows when its listings were last checked, and anything that goes out of stock gets swapped out.</p></div>
 <div><h3>Honest about money</h3><p>We earn a small commission on some links. Every one is labeled, and it never decides what makes the list.</p></div>
 </div></div></section>
-<section style="padding:72px 0"><div class="wrap">
-<div class="drop"><div><span class="eyebrow">{esc(site['newsletter_name'])}</span><h2 style="margin-top:12px">Three picks. One real deal. Weekly.</h2>
+<section style="padding:0 0 88px"><div class="wrap">
+<div class="drop"{drop_bg}><div><span class="eyebrow">{esc(site['newsletter_name'])}</span><h2 style="margin-top:12px">Three picks. One real deal. Weekly.</h2>
 <p>A short email with three useful pieces of gear and one genuine price drop. No spam, unsubscribe anytime.</p></div>
 <div>{drop_cta}</div></div>
 </div></section>"""
@@ -698,7 +809,7 @@ def static_pages():
     privacy = """<span class="eyebrow">Privacy</span><h1 style="margin-top:14px">Privacy</h1>
 <p>This site has no accounts and uses Google Analytics to count visits, which sets its own cookies; Google's privacy policy covers that data. Fonts load from Google Fonts. Retailers you click through to, such as Amazon, may set their own cookies to track a referral; their privacy policies apply on their sites.</p>
 <p>If you sign up for our email, your address is stored by our newsletter provider only to send that email, and every email has an unsubscribe link.</p>"""
-    wrap = lambda b: f'<div class="wrap"><div class="page">{b}</div></div>'
+    wrap = lambda b: f'<div class="sheet"><div class="wrap"><div class="page">{b}</div></div></div>'
     return {"/about/": ("About | True EDC", "What True EDC is and how picks are made.", wrap(about)),
             "/disclosure/": ("Affiliate disclosure | True EDC", "How True EDC earns money.", wrap(disclosure)),
             "/privacy/": ("Privacy | True EDC", "True EDC privacy policy.", wrap(privacy))}

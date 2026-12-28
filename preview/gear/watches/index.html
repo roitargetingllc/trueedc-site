@@ -200,6 +200,9 @@ footer .fine{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);f
 @media (prefers-reduced-motion:no-preference){.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
  .hero h1,.hero .lead,.hero .ctas,.fresh{animation:up .8s both}.hero .lead{animation-delay:.08s}.hero .ctas{animation-delay:.16s}.fresh{animation-delay:.24s}
  @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
+/* screenshot mode */
+.still *{animation:none!important}
+.pcred{display:block;font-size:10.5px;line-height:1.35;color:#8a8275;margin:6px 22px 0}.ghero .pcred{margin:8px 0 0;color:#bdb5a7}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:1060px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .wrap{grid-template-columns:1fr;align-items:start}.fresh{max-width:560px}}
 @media (max-width:960px){.posts,.grid,.guides{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -209,7 +212,7 @@ footer .fine{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);f
  .guide{min-height:340px}.ghero.photo .wrap{padding-top:84px}.prose{font-size:17px}.faceoff .vs{width:36px;height:36px}
  .tbl tbody td:first-child{width:auto}}
 </style>
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add(/still/.test(location.search)?"still":"js")</script>
 </head><body>
 <header class="top"><div class="wrap"><a class="brand" href="../../index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 L29 9 V23 L16 30 L3 23 V9 Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 12 H22 M16 12 V23" stroke="#ff6b1a" stroke-width="3" stroke-linecap="square"/></svg><span>TRUE<b>EDC</b></span></a><nav><a class="hot" href="../../best-edc-gifts-2026/index.html">Gift guide</a><a href="../../index.html#budget">Budget</a><a href="../../index.html#gear">Gear</a><a href="../../blog/index.html">Blog</a><a href="../../about/index.html">About</a></nav></div></header>
 <main>

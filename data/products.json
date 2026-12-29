@@ -27,7 +27,7 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 24.99,
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "facts": [
    "45 lumens white plus a 500mW UV light",
    "Red and blue signal light",
@@ -44,7 +44,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-leo-uv-usb-rechargeable-led-keychain-light",
    "price": 24.99,
-   "checked": "2026-12-26"
+   "checked": "2026-12-29"
   }
  },
  {
@@ -473,7 +473,7 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 19.95,
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "facts": [
    "Up to 85 lumens white, plus a red side light",
    "Head tilts over 120 degrees",
@@ -490,7 +490,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-usb-rechargeable-white-red-tiltable-led-keychain-light",
    "price": 19.95,
-   "checked": "2026-12-27"
+   "checked": "2026-12-29"
   }
  },
  {
@@ -604,7 +604,7 @@
    "Every tool locks into place"
   ],
   "pitch": "The working Leatherman in a compact size: a saw, plain and serrated blades, replaceable wire cutters and an electrical crimper, and every tool locks open.",
-  "checked": "2026-12-24"
+  "checked": "2026-12-29"
  },
  {
   "id": "leatherman-wingman",
@@ -640,7 +640,7 @@
    "8.5 oz, 4 in closed"
   ],
   "pitch": "Leatherman's best-known full-size tool. It adds a saw, spring scissors, a serrated blade and bit drivers to the pliers, and almost everything locks open.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leatherman_Wave.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wave.jpg",
   "image_author": "Andy / Andrew Fogg",
@@ -662,7 +662,7 @@
    "12.5 oz, 4.5 in closed"
   ],
   "pitch": "Leatherman's heavy-duty full-size tool. It adds a saw, a large bit driver, replaceable wire cutters and a blade exchanger, and nearly every tool locks open.",
-  "checked": "2026-12-23"
+  "checked": "2026-12-29"
  },
  {
   "id": "leatherman-skeletool",
@@ -699,7 +699,7 @@
    "4.5 in closed, 7.5 oz, no scissors"
   ],
   "pitch": "Leatherman's outdoor multitool, made for camping and hiking kits rather than the junk drawer.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "image": "https://images.unsplash.com/photo-1789289532006-6c565765205f?auto=format&fit=crop&w=960&q=75",
   "image_page": "https://unsplash.com/photos/leatherman-signal-multitool-on-pine-needles-VeoFCTb9Eus",
   "image_author": "Egor Myznik",

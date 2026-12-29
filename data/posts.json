@@ -222,7 +222,8 @@
      "**Pick the Rev** for a light glove box, desk or first Leatherman at the lowest price.",
      "**Pick the Bond** for a simple kitchen drawer tool with an awl and ruler, if you don't need locks.",
      "**Pick the Rebar** for yard work, the garage, an RV tool drawer or trade work.",
-     "Still deciding? See [which Leatherman to buy](/blog/which-leatherman-to-buy/), the [best multitools by budget](/blog/best-pocket-multitool/) or all of our [multitool picks](/gear/multitools/)."
+     "Still deciding? See [which Leatherman to buy](/blog/which-leatherman-to-buy/), the [best multitools by budget](/blog/best-pocket-multitool/) or all of our [multitool picks](/gear/multitools/).",
+     "Camping more than fixing? See [Leatherman Signal vs Rebar](/blog/leatherman-signal-vs-rebar/)."
     ]
    }
   ],
@@ -386,7 +387,8 @@
     "paras": [
      "**Pick the Wingman** for the kitchen drawer, the glove box, a first full-size Leatherman or a gift under $50.",
      "**Pick the Surge** for electricians, builders, farm and fleet work, or anyone who wants one heavy tool with a saw, bits and locking tools.",
-     "Still deciding? See [which Leatherman to buy](/blog/which-leatherman-to-buy/) or all of our [multitool picks](/gear/multitools/)."
+     "Still deciding? See [which Leatherman to buy](/blog/which-leatherman-to-buy/) or all of our [multitool picks](/gear/multitools/).",
+     "Weighing the Surge against the Wave+? See [Leatherman Surge vs Wave+](/blog/leatherman-surge-vs-wave-plus/)."
     ]
    }
   ],
@@ -570,10 +572,10 @@
    }
   ],
   "related": [
+   "leatherman-surge-vs-wave-plus",
    "leatherman-signal-vs-wave-plus",
    "leatherman-rev-vs-rebar-vs-bond",
-   "leatherman-wingman-vs-wave-plus",
-   "which-leatherman-to-buy"
+   "leatherman-wingman-vs-wave-plus"
   ]
  },
  {
@@ -803,10 +805,10 @@
    }
   ],
   "related": [
+   "leatherman-surge-vs-wave-plus",
    "leatherman-rev-vs-rebar-vs-bond",
    "leatherman-wingman-vs-surge",
-   "leatherman-skeletool-vs-wingman-vs-sidekick",
-   "leatherman-rev-vs-wave-plus"
+   "leatherman-skeletool-vs-wingman-vs-sidekick"
   ],
   "seo_title": "Which Leatherman to Buy (2026): Rev vs Wingman vs Sidekick | True EDC",
   "quick": "Pick the Sidekick for most people, the Rev ($44.95) or Wingman ($49.95) to spend less, the Skeletool to carry light, and the Signal for camping.",
@@ -1354,7 +1356,7 @@
  },
  {
   "slug": "best-keychain-flashlight",
-  "title": "Best Keychain Flashlights for EDC (2026): Small Lights for Your Keys",
+  "title": "Keychain Flashlights: The Best Small Lights for Your Keys (2026)",
   "description": "The best keychain flashlights for everyday carry, compared: Nitecore THUMB and THUMB LEO, plus when to step up to a pocket light.",
   "date": "2026-11-16",
   "tag": "Flashlights",
@@ -1363,7 +1365,8 @@
    {
     "h2": "Compared at a glance",
     "paras": [
-     "Prices are from each brand's own store, checked Dec 23, 2026."
+     "Prices are from each brand's own store, checked Dec 29, 2026. Nitecore Store showed both THUMB lights in stock that day.",
+     "Choosing between the two Nitecores? See [Nitecore THUMB vs THUMB LEO](/blog/nitecore-thumb-vs-thumb-leo/)."
     ],
     "table": {
      "head": [
@@ -1429,6 +1432,10 @@
   ],
   "faq": [
    {
+    "q": "Can I take a keychain flashlight on a plane?",
+    "a": "In the US, yes. TSA's own page lists flashlights as allowed in carry-on and checked bags, and says the final decision rests with the TSA officer at the checkpoint. Check the airline and country rules if you fly abroad."
+   },
+   {
     "q": "What is the smallest keychain flashlight worth carrying?",
     "a": "A clip-on light like the Nitecore THUMB is about as small as it gets while still being rechargeable and bright enough for keys, locks and a dark driveway."
    },
@@ -1450,8 +1457,9 @@
    "edc-flashlight-vs-headlamp",
    "edc-stocking-stuffers-under-25"
   ],
-  "updated": "2026-12-23",
-  "seo_title": "Best Keychain Flashlights for EDC (2026) | True EDC"
+  "updated": "2026-12-29",
+  "seo_title": "Keychain Flashlights: The Best Small Lights for Your Keys (2026) | True EDC",
+  "quick": "Pick the Nitecore THUMB ($19.95) for most keyrings: it's rechargeable, tilts over 120 degrees and has a red light for night. Pick the THUMB LEO ($24.99) if you'd use a UV light."
  },
  {
   "slug": "edc-flashlight-vs-headlamp",
@@ -2332,10 +2340,245 @@
    }
   ],
   "related": [
+   "leatherman-signal-vs-rebar",
    "leatherman-rev-vs-wave-plus",
    "leatherman-wingman-vs-wave-plus",
-   "which-leatherman-to-buy",
-   "gifts-for-hikers-and-campers"
+   "which-leatherman-to-buy"
+  ]
+ },
+ {
+  "slug": "leatherman-surge-vs-wave-plus",
+  "title": "Leatherman Surge vs Wave+: Belt Tool or Pocket Tool?",
+  "seo_title": "Leatherman Surge vs Wave+ (2026) | True EDC",
+  "description": "Leatherman Surge vs Wave+: the $159.95 Surge at 12.5 oz with a blade exchanger, or the $129.95 Wave+ at 8.5 oz that fits a pocket. Leatherman's specs side by side.",
+  "date": "2026-12-29",
+  "tag": "Comparison",
+  "quick": "Pick the Wave+ ($129.95) to carry every day: it's 8.5 oz and fits a pocket. Pick the Surge ($159.95) for a work belt or truck: it's 12.5 oz, with a stranded-wire cutter, an awl and a blade exchanger.",
+  "answer": "Leatherman lists the Wave+ at $129.95: 18 tools, 4 in closed and 8.5 oz. The Surge is $159.95: 21 tools, 4.5 in closed and 12.5 oz, adding a stranded-wire cutter, an awl and a blade exchanger. Both have spring-action scissors, plain and serrated 420HC knives, a saw and locking tools.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "The two look alike, and they share most of their tools. The difference is size: the Wave+ is the full-size tool people carry in a pocket, and the Surge is the bigger one that lives on a belt or in a truck.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 29, 2026. Leatherman's site also showed a 20% off offer on the Wave+, applied at checkout, on Dec 29. The prices here are before any discount."
+    ],
+    "products": [
+     "leatherman-wave-plus",
+     "leatherman-surge"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Wave+",
+      "Surge"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$129.95",
+       "$159.95"
+      ],
+      [
+       "Tools",
+       "18",
+       "21"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "4.5 in"
+      ],
+      [
+       "Weight",
+       "8.5 oz",
+       "12.5 oz"
+      ],
+      [
+       "Knife blade",
+       "2.92 in",
+       "3.1 in"
+      ],
+      [
+       "Only on this one",
+       "Small bit driver, medium screwdriver",
+       "Stranded-wire cutter, awl, blade exchanger"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Pocket tool vs belt tool",
+    "paras": [
+     "Leatherman lists the Wave+ at 4 in closed and 8.5 oz. The Surge is 4.5 in closed and 12.5 oz, so it's half an inch longer and 4 oz heavier, about the weight of a full deck of cards.",
+     "That extra weight is easy on a belt or in a glove box and harder in a jeans pocket. Both have tools you can open from outside, one-handed."
+    ]
+   },
+   {
+    "h2": "What the Surge adds",
+    "paras": [
+     "The Surge has three tools the Wave+ doesn't: a stranded-wire cutter, an awl with a thread loop, and a blade exchanger that Leatherman says lets you swap between a saw and a file.",
+     "It also has a large bit driver with large and small screwdrivers. The Wave+ swaps those for large and small bit drivers and a medium screwdriver."
+    ]
+   },
+   {
+    "h2": "Knives and the saw",
+    "paras": [
+     "Both tools have a 420HC plain knife, a 420HC serrated knife, a saw, spring-action scissors, an 8 in ruler and wood/metal and diamond-coated files. The Surge's knife is a little longer, 3.1 in against 2.92 in.",
+     "Leatherman says every tool on both locks open except the plier head."
+    ]
+   },
+   {
+    "h2": "Price and warranty",
+    "paras": [
+     "At Dec 29 prices the Surge costs $30 more: $159.95 against $129.95. Both carry Leatherman's 25-year limited warranty. Leatherman's site also showed a 20% off offer on the Wave+, applied at checkout, on Dec 29. The prices here are before any discount.",
+     "Neither can go in a US carry-on bag, since both have blades. Pack them in checked bags."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Wave+** for everyday carry, home repairs and most people.",
+     "**Pick the Surge** for trades, farm and truck use, where the extra tools matter more than 4 oz.",
+     "Want something lighter? See [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/), [which Leatherman to buy](/blog/which-leatherman-to-buy/) or [multitools by budget](/blog/best-pocket-multitool/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Surge too heavy to carry every day?",
+    "a": "For most people, yes in a pocket. Leatherman lists it at 12.5 oz, against 8.5 oz for the Wave+. On a belt it's easier to live with."
+   },
+   {
+    "q": "Do the Surge and Wave+ both have scissors?",
+    "a": "Yes. Both have spring-action scissors, along with plain and serrated knives and a saw."
+   },
+   {
+    "q": "What does the Surge's blade exchanger do?",
+    "a": "Leatherman says it lets you swap between a saw and a file, depending on the job."
+   }
+  ],
+  "related": [
+   "leatherman-wingman-vs-surge",
+   "leatherman-rev-vs-wave-plus",
+   "leatherman-signal-vs-wave-plus",
+   "which-leatherman-to-buy"
+  ]
+ },
+ {
+  "slug": "leatherman-signal-vs-rebar",
+  "title": "Leatherman Signal vs Rebar: Camp Tool or Workshop Tool?",
+  "seo_title": "Leatherman Signal vs Rebar (2026) | True EDC",
+  "description": "Leatherman Signal vs Rebar: a $149.95 camp tool with a fire starter, hammer and whistle, or the $99.95 Rebar with two knives and a crimper. Leatherman's specs side by side.",
+  "date": "2026-12-29",
+  "tag": "Comparison",
+  "quick": "Pick the Rebar ($99.95) for home and work fixes, with two knives and a crimper at $50 less. Pick the Signal ($149.95) for camping, with a fire starter, hammer, whistle and knife sharpener.",
+  "answer": "Leatherman lists the Rebar at $99.95: 17 tools including plain and serrated 420HC knives, a saw, an electrical crimper and an awl, 4 in closed and 6.65 oz. The Signal is $149.95: 19 tools including a 420HC combo knife, a saw, a hammer, a ferrocerium rod, a safety whistle and a diamond-coated sharpener, 4.5 in closed and 7.5 oz. Neither has scissors.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are locking Leatherman tools with pliers, replaceable wire cutters, a saw and an awl. The Rebar is a compact workshop tool. The Signal is built for the campsite.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 29, 2026. Leatherman's site also showed a 20% off offer on the Rebar, applied at checkout, that day. The prices here are before any discount."
+    ],
+    "products": [
+     "leatherman-rebar",
+     "leatherman-signal"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Rebar",
+      "Signal"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$99.95",
+       "$149.95"
+      ],
+      [
+       "Tools",
+       "17",
+       "19"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "4.5 in"
+      ],
+      [
+       "Weight",
+       "6.65 oz",
+       "7.5 oz"
+      ],
+      [
+       "Knives",
+       "Plain and serrated 420HC",
+       "One 420HC combo knife"
+      ],
+      [
+       "Camp extras",
+       "None",
+       "Ferro rod, hammer, whistle, sharpener"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Workshop tool vs camp tool",
+    "paras": [
+     "The Rebar adds an electrical crimper, a wire stripper, an 8 in ruler, a can opener and Phillips, large and small screwdrivers. That's a toolbox kit in a 4 in body.",
+     "The Signal swaps those for camp tools: a hammer, a ferrocerium rod for starting fires, a safety whistle, a diamond-coated sharpener, two box wrenches, a 1/4 in hex bit driver and a carabiner bottle opener. It keeps a wire stripper and a can opener."
+    ]
+   },
+   {
+    "h2": "Knives and the awl",
+    "paras": [
+     "The Rebar has two blades, a plain 420HC knife and a serrated 420HC knife. The Signal has one 420HC combo knife with plain and serrated sections.",
+     "Both have a saw and an awl with a thread loop. Neither has scissors, so if you cut tape or thread often, look at the [Wave+](/blog/leatherman-signal-vs-wave-plus/) instead."
+    ]
+   },
+   {
+    "h2": "Fire starter and whistle",
+    "paras": [
+     "Only the Signal has a ferro rod, a safety whistle and a hammer surface. Those are why people pick it for hiking and camping kits."
+    ]
+   },
+   {
+    "h2": "Weight and price",
+    "paras": [
+     "Leatherman lists the Rebar at 4 in closed and 6.65 oz, and the Signal at 4.5 in closed and 7.5 oz.",
+     "At Dec 29 prices the Signal costs $50 more: $149.95 against $99.95. Both carry Leatherman's 25-year limited warranty, and Leatherman says every tool on both locks open except the plier head."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Rebar** for home, work and electrical jobs, and to save $50.",
+     "**Pick the Signal** for camping and hiking, where a fire starter and whistle matter.",
+     "Comparing more? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/), [gifts for hikers and campers](/blog/gifts-for-hikers-and-campers/) or [which Leatherman to buy](/blog/which-leatherman-to-buy/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Rebar or the Signal have scissors?",
+    "a": "Neither. Both have a saw and an awl but no scissors. The Wave+ is the full-size Leatherman with spring-action scissors."
+   },
+   {
+    "q": "Is the Signal or the Rebar better for camping?",
+    "a": "The Signal. It adds a ferrocerium rod, a safety whistle, a hammer and a diamond-coated sharpener."
+   },
+   {
+    "q": "Which is lighter, the Signal or the Rebar?",
+    "a": "The Rebar: 6.65 oz against 7.5 oz for the Signal, according to Leatherman."
+   }
+  ],
+  "related": [
+   "leatherman-rev-vs-rebar-vs-bond",
+   "leatherman-signal-vs-wave-plus",
+   "gifts-for-hikers-and-campers",
+   "which-leatherman-to-buy"
   ]
  }
 ]

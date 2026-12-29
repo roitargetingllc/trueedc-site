@@ -242,10 +242,10 @@
    }
   ],
   "related": [
+   "leatherman-rebar-vs-wave-plus",
    "leatherman-rev-vs-wave-plus",
    "leatherman-wingman-vs-surge",
-   "which-leatherman-to-buy",
-   "best-pocket-multitool"
+   "which-leatherman-to-buy"
   ]
  },
  {
@@ -468,7 +468,8 @@
      "**Pick the Skeletool** if weight matters most and you'd use bits.",
      "**Pick the Wingman** for scissors and the lowest price of the three.",
      "**Pick the Sidekick** for a saw for yard work, camping and trim.",
-     "Want something bigger? Compare [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/)."
+     "Want something bigger? Compare [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/).",
+     "Deciding between the two Skeletools? See [Skeletool vs Skeletool CX](/blog/leatherman-skeletool-vs-skeletool-cx/)."
     ]
    }
   ],
@@ -487,6 +488,7 @@
    }
   ],
   "related": [
+   "leatherman-skeletool-vs-skeletool-cx",
    "leatherman-wingman-vs-surge",
    "leatherman-rev-vs-wave-plus",
    "which-leatherman-to-buy"
@@ -572,10 +574,10 @@
    }
   ],
   "related": [
+   "leatherman-rebar-vs-wave-plus",
    "leatherman-surge-vs-wave-plus",
    "leatherman-signal-vs-wave-plus",
-   "leatherman-rev-vs-rebar-vs-bond",
-   "leatherman-wingman-vs-wave-plus"
+   "leatherman-rev-vs-rebar-vs-bond"
   ]
  },
  {
@@ -1521,7 +1523,7 @@
  },
  {
   "slug": "best-pocket-multitool",
-  "title": "Best Multitool for Everyday Carry (2026): Keychain to Full Size, by Budget",
+  "title": "Best Multitool (2026): The Right Leatherman or Keychain Tool for Your Budget",
   "description": "How to choose between a keychain multitool, a pocket-size Leatherman and a full-size tool, with real picks from Victorinox, Gerber and Leatherman at every budget.",
   "date": "2026-11-16",
   "tag": "Multitools",
@@ -1530,7 +1532,7 @@
    {
     "h2": "Compared at a glance",
     "paras": [
-     "Prices and specs are from Leatherman's own product pages, checked Dec 24, 2026."
+     "Prices and specs are from Leatherman's own product pages, prices checked Dec 29, 2026. Leatherman's site showed a 20% off offer on the Rebar and Wave+ at checkout that day; the prices here are before any discount."
     ],
     "table": {
      "head": [
@@ -1551,14 +1553,6 @@
        "Keychain size"
       ],
       [
-       "Leatherman Bond",
-       "$49.95",
-       "14",
-       "5.8 oz",
-       "Nothing",
-       "[Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/)"
-      ],
-      [
        "Leatherman Rev",
        "$44.95",
        "14",
@@ -1575,20 +1569,36 @@
        "[Wingman vs Surge](/blog/leatherman-wingman-vs-surge/)"
       ],
       [
+       "Leatherman Bond",
+       "$49.95",
+       "14",
+       "5.8 oz",
+       "Nothing",
+       "[Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/)"
+      ],
+      [
+       "Leatherman Skeletool",
+       "$89.95",
+       "7",
+       "5 oz",
+       "Blade",
+       "[Skeletool vs Skeletool CX](/blog/leatherman-skeletool-vs-skeletool-cx/)"
+      ],
+      [
        "Leatherman Rebar",
        "$99.95",
        "17",
        "6.65 oz",
-       "Every tool",
-       "[Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/)"
+       "All but plier head",
+       "[Rebar vs Wave+](/blog/leatherman-rebar-vs-wave-plus/)"
       ],
       [
-       "Leatherman Signal",
-       "$149.95",
-       "19",
-       "7.5 oz",
-       "Blade and tools",
-       "[Which Leatherman to buy](/blog/which-leatherman-to-buy/)"
+       "Leatherman Wave+",
+       "$129.95",
+       "18",
+       "8.5 oz",
+       "All but plier head",
+       "[Surge vs Wave+](/blog/leatherman-surge-vs-wave-plus/)"
       ]
      ]
     }
@@ -1608,7 +1618,8 @@
     "h2": "Pocket size",
     "paras": [
      "A step up with real pliers or drivers, still small enough for a front pocket.",
-     "Not sure which Leatherman fits you? See [which Leatherman to buy](/blog/which-leatherman-to-buy/)."
+     "Not sure which Leatherman fits you? See [which Leatherman to buy](/blog/which-leatherman-to-buy/).",
+     "Skeletool or Skeletool CX? See [what the extra $10 buys](/blog/leatherman-skeletool-vs-skeletool-cx/)."
     ],
     "products": [
      "leatherman-rev",
@@ -1624,7 +1635,8 @@
      "Every Leatherman on this page is backed by Leatherman's 25-year limited warranty, according to Leatherman's own warranty page.",
      "Weighing a small Leatherman against the Wave+? See [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/).",
      "Choosing between mid-size and heavy duty? See [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/).",
-     "Want a saw in a compact body? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/)."
+     "Want a saw in a compact body? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/).",
+     "Rebar or Wave+? See [Leatherman Rebar vs Wave+](/blog/leatherman-rebar-vs-wave-plus/)."
     ],
     "products": [
      "leatherman-rebar",
@@ -1634,6 +1646,10 @@
    }
   ],
   "faq": [
+   {
+    "q": "What's the best multitool for most people?",
+    "a": "The Leatherman Rev ($44.95 at Leatherman) is the simplest first tool. If you want scissors, a saw and bit drivers, the Wave+ ($129.95) is the full-size tool most people compare everything else against."
+   },
    {
     "q": "Is a multitool or a pocket knife better for EDC?",
     "a": "A multitool is more versatile and more widely accepted. A pocket knife is better if most of what you do is cutting."
@@ -1668,9 +1684,9 @@
    "leatherman-rebar": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags.",
    "leatherman-bond": "Can it fly? Not in a US carry-on, since it has a blade. Pack it in checked bags."
   },
-  "updated": "2026-12-24",
-  "seo_title": "Best Multitool for Everyday Carry (2026), by Budget | True EDC",
-  "quick": "Pick the Rev ($44.95) or Wingman ($49.95) for most people, a Micra for your keys, and a saw-equipped tool like the Rebar if you do yard or trade work."
+  "updated": "2026-12-29",
+  "seo_title": "Best Multitool (2026), by Budget | True EDC",
+  "quick": "Pick the Rev ($44.95) for a first full-size tool, the Wave+ ($129.95) if you want scissors and a saw, and the Micra ($49.95) if it has to live on your keys."
  },
  {
   "slug": "best-edc-gifts-for-dads",
@@ -2578,6 +2594,240 @@
    "leatherman-rev-vs-rebar-vs-bond",
    "leatherman-signal-vs-wave-plus",
    "gifts-for-hikers-and-campers",
+   "which-leatherman-to-buy"
+  ]
+ },
+ {
+  "slug": "leatherman-skeletool-vs-skeletool-cx",
+  "title": "Leatherman Skeletool vs Skeletool CX: What the Extra $10 Buys",
+  "seo_title": "Leatherman Skeletool vs Skeletool CX (2026) | True EDC",
+  "description": "Leatherman Skeletool vs Skeletool CX: the same 5 oz frame and 7 tools, with a 420HC combo blade for $89.95 or a plain 154CM blade for $99.95. Leatherman's specs side by side.",
+  "date": "2026-12-29",
+  "tag": "Comparison",
+  "quick": "Pick the Skeletool ($89.95) if you want a partly serrated 420HC combo blade at $10 less. Pick the Skeletool CX ($99.95) if you want a plain-edge blade in 154CM steel. Same 5 oz frame, same 7 tools.",
+  "answer": "Leatherman lists both tools at 4 in closed and 5 oz, with the same 7 tools: needlenose and regular pliers, wire and hard-wire cutters, a knife, a carabiner bottle opener and a large bit driver with Phillips #1 and #2 and 1/4 in and 3/16 in screwdriver bits. The Skeletool ($89.95) has a 420HC combo knife. The Skeletool CX ($99.95) has a plain-edge 154CM knife.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "These are the same tool with a different knife. Everything else, from the frame and weight to the bits and the clip, matches.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 29, 2026. Leatherman's site also showed a 20% off offer on the Skeletool CX, applied at checkout, that day. The prices here are before any discount."
+    ],
+    "products": [
+     "leatherman-skeletool",
+     "leatherman-skeletool-cx"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Skeletool",
+      "Skeletool CX"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$89.95",
+       "$99.95"
+      ],
+      [
+       "Knife",
+       "420HC combo edge",
+       "154CM plain edge"
+      ],
+      [
+       "Blade length",
+       "2.6 in",
+       "2.6 in"
+      ],
+      [
+       "Weight",
+       "5 oz",
+       "5 oz"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "4 in"
+      ],
+      [
+       "In stock Dec 29",
+       "Stainless Steel",
+       "OD Green and Paradise"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "One difference: the blade",
+    "paras": [
+     "The Skeletool's knife is a combo edge: plain near the tip and serrated near the handle, which helps with rope, cord and strapping.",
+     "The Skeletool CX's knife is a plain straight edge. Leatherman describes its 154CM steel as having a good balance of corrosion resistance and toughness."
+    ]
+   },
+   {
+    "h2": "420HC vs 154CM in plain words",
+    "paras": [
+     "Both are stainless steels. 420HC is Leatherman's standard knife steel and is easy to sharpen. 154CM is the step up that Leatherman puts on the CX.",
+     "Leatherman doesn't publish edge-life numbers for either, so we don't either. If you sharpen your own knives, a plain edge is also simpler to keep sharp than a serrated section."
+    ]
+   },
+   {
+    "h2": "Same frame, weight and bits",
+    "paras": [
+     "Both weigh 5 oz and close to 4 in. Both have a locking blade, a replaceable pocket clip, bit storage in the handle and a carabiner that opens bottles.",
+     "The bit driver comes with Phillips #1 and #2 and 1/4 in and 3/16 in screwdriver bits on both. Leatherman says the CX's sheath is sold separately."
+    ]
+   },
+   {
+    "h2": "Price and which colors are in stock",
+    "paras": [
+     "At Dec 29 prices the CX costs $10 more: $99.95 against $89.95. Both carry Leatherman's 25-year limited warranty.",
+     "Stock was thin on Dec 29: the Skeletool showed Stainless Steel in stock and its Sublime color sold out, and the CX showed only OD Green and Paradise in stock out of 9 colors."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Skeletool** if you cut rope and cord often and want to save $10.",
+     "**Pick the Skeletool CX** if you want a plain edge in a better steel and one of the colors in stock suits you.",
+     "Comparing more? See [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/), [multitools by budget](/blog/best-pocket-multitool/), [which Leatherman to buy](/blog/which-leatherman-to-buy/) or [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Skeletool CX worth the extra $10?",
+    "a": "If you prefer a plain edge and like the idea of 154CM steel, yes. If you cut rope or cord a lot, the regular Skeletool's partly serrated edge may suit you better, and it costs less."
+   },
+   {
+    "q": "Do the Skeletool and Skeletool CX have the same tools?",
+    "a": "Yes. Both have the same 7 tools and 4 bits. Only the knife differs."
+   },
+   {
+    "q": "Can I fly with a Skeletool?",
+    "a": "Not in a US carry-on, since both have a blade. Pack it in checked bags."
+   }
+  ],
+  "related": [
+   "leatherman-skeletool-vs-wingman-vs-sidekick",
+   "best-pocket-multitool",
+   "which-leatherman-to-buy",
+   "leatherman-rev-vs-wave-plus"
+  ]
+ },
+ {
+  "slug": "leatherman-rebar-vs-wave-plus",
+  "title": "Leatherman Rebar vs Wave+: Toolbox Tool or Pocket Tool?",
+  "seo_title": "Leatherman Rebar vs Wave+ (2026) | True EDC",
+  "description": "Leatherman Rebar vs Wave+: the $99.95 Rebar with an awl and two knives, or the $129.95 Wave+ with spring scissors, bit drivers and outside-opening tools. Leatherman's specs side by side.",
+  "date": "2026-12-29",
+  "tag": "Comparison",
+  "quick": "Pick the Rebar ($99.95) for a toolbox or work tool with an awl and two knives at $30 less. Pick the Wave+ ($129.95) to carry every day: it adds spring scissors, bit drivers, a diamond file and tools that open from outside.",
+  "answer": "Leatherman lists the Rebar at $99.95: 17 tools including plain and serrated 420HC knives, a saw, an awl and an electrical crimper, 4 in closed and 6.65 oz. The Wave+ is $129.95: 18 tools that add spring-action scissors, a diamond-coated file and large and small bit drivers, 4 in closed and 8.5 oz. The Rebar has no scissors.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are 4 in Leatherman tools with pliers, replaceable wire cutters, a crimper, two 420HC knives, a saw and an 8 in ruler, and every tool but the plier head locks. The Wave+ is built for carrying every day. The Rebar is the leaner, cheaper work tool.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 29, 2026. Leatherman's site also showed a 20% off offer on both the Rebar and the Wave+, applied at checkout, on Dec 29. The prices here are before any discount."
+    ],
+    "products": [
+     "leatherman-rebar",
+     "leatherman-wave-plus"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Rebar",
+      "Wave+"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$99.95",
+       "$129.95"
+      ],
+      [
+       "Tools",
+       "17",
+       "18"
+      ],
+      [
+       "Weight",
+       "6.65 oz",
+       "8.5 oz"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "4 in"
+      ],
+      [
+       "Scissors",
+       "None",
+       "Spring-action"
+      ],
+      [
+       "Only on this one",
+       "Awl, Phillips screwdriver",
+       "Scissors, bit drivers, diamond file"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Toolbox tool vs pocket tool",
+    "paras": [
+     "Leatherman lists the Wave+ with outside-opening tools you can use one-handed, so the knives, saw and file come out without unfolding the pliers. The Rebar's page doesn't list those features, so plan on opening the tool to reach most of them.",
+     "The Rebar is lighter: 6.65 oz against 8.5 oz."
+    ]
+   },
+   {
+    "h2": "What the Wave+ adds: scissors and bits",
+    "paras": [
+     "The Wave+ has spring-action scissors, a diamond-coated file, large and small bit drivers and a medium screwdriver. The bit drivers take Leatherman's bits, which covers far more screw types."
+    ]
+   },
+   {
+    "h2": "What the Rebar keeps: the awl and $30",
+    "paras": [
+     "The Rebar has an awl with a thread loop and fixed Phillips, large and small screwdrivers instead of bit drivers. It costs $30 less at Dec 29 prices."
+    ]
+   },
+   {
+    "h2": "Weight, size and price",
+    "paras": [
+     "Both close to 4 in. Leatherman lists the Rebar at 6.65 oz and the Wave+ at 8.5 oz.",
+     "At Dec 29 prices the Wave+ costs $30 more: $129.95 against $99.95. Both carry Leatherman's 25-year limited warranty. Neither can go in a US carry-on bag, since both have blades."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Rebar** for a toolbox, truck or work bag, if you don't need scissors and want to save $30.",
+     "**Pick the Wave+** to carry every day, especially if you use scissors or want to swap bits.",
+     "Comparing more? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/), [Surge vs Wave+](/blog/leatherman-surge-vs-wave-plus/) or [which Leatherman to buy](/blog/which-leatherman-to-buy/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Leatherman Rebar have scissors?",
+    "a": "No. The Rebar has an awl, a saw and two knives but no scissors. The Wave+ has spring-action scissors."
+   },
+   {
+    "q": "Is the Wave+ worth $30 more than the Rebar?",
+    "a": "If you'll carry it every day or use scissors, yes. If it lives in a toolbox and you never cut tape or thread, the Rebar does the job for less."
+   },
+   {
+    "q": "Which is lighter, the Rebar or the Wave+?",
+    "a": "The Rebar: 6.65 oz against 8.5 oz for the Wave+, according to Leatherman."
+   }
+  ],
+  "related": [
+   "leatherman-rev-vs-rebar-vs-bond",
+   "leatherman-rev-vs-wave-plus",
+   "leatherman-wingman-vs-wave-plus",
    "which-leatherman-to-buy"
   ]
  }

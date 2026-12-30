@@ -223,7 +223,8 @@
      "**Pick the Bond** for a simple kitchen drawer tool with an awl and ruler, if you don't need locks.",
      "**Pick the Rebar** for yard work, the garage, an RV tool drawer or trade work.",
      "Still deciding? See [which Leatherman to buy](/blog/which-leatherman-to-buy/), the [best multitools by budget](/blog/best-pocket-multitool/) or all of our [multitool picks](/gear/multitools/).",
-     "Camping more than fixing? See [Leatherman Signal vs Rebar](/blog/leatherman-signal-vs-rebar/)."
+     "Camping more than fixing? See [Leatherman Signal vs Rebar](/blog/leatherman-signal-vs-rebar/).",
+     "Bond or Wingman at the same $49.95? See [Leatherman Bond vs Wingman](/blog/leatherman-bond-vs-wingman/)."
     ]
    }
   ],
@@ -242,10 +243,10 @@
    }
   ],
   "related": [
+   "leatherman-bond-vs-wingman",
    "leatherman-rebar-vs-wave-plus",
    "leatherman-rev-vs-wave-plus",
-   "leatherman-wingman-vs-surge",
-   "which-leatherman-to-buy"
+   "leatherman-wingman-vs-surge"
   ]
  },
  {
@@ -388,7 +389,8 @@
      "**Pick the Wingman** for the kitchen drawer, the glove box, a first full-size Leatherman or a gift under $50.",
      "**Pick the Surge** for electricians, builders, farm and fleet work, or anyone who wants one heavy tool with a saw, bits and locking tools.",
      "Still deciding? See [which Leatherman to buy](/blog/which-leatherman-to-buy/) or all of our [multitool picks](/gear/multitools/).",
-     "Weighing the Surge against the Wave+? See [Leatherman Surge vs Wave+](/blog/leatherman-surge-vs-wave-plus/)."
+     "Weighing the Surge against the Wave+? See [Leatherman Surge vs Wave+](/blog/leatherman-surge-vs-wave-plus/).",
+     "Bond or Wingman at the same $49.95? See [Leatherman Bond vs Wingman](/blog/leatherman-bond-vs-wingman/)."
     ]
    }
   ],
@@ -407,6 +409,7 @@
    }
   ],
   "related": [
+   "leatherman-bond-vs-wingman",
    "leatherman-wingman-vs-wave-plus",
    "leatherman-skeletool-vs-wingman-vs-sidekick",
    "which-leatherman-to-buy"
@@ -807,10 +810,10 @@
    }
   ],
   "related": [
+   "leatherman-bond-vs-wingman",
    "leatherman-surge-vs-wave-plus",
    "leatherman-rev-vs-rebar-vs-bond",
-   "leatherman-wingman-vs-surge",
-   "leatherman-skeletool-vs-wingman-vs-sidekick"
+   "leatherman-wingman-vs-surge"
   ],
   "seo_title": "Which Leatherman to Buy (2026): Rev vs Wingman vs Sidekick | True EDC",
   "quick": "Pick the Sidekick for most people, the Rev ($44.95) or Wingman ($49.95) to spend less, the Skeletool to carry light, and the Signal for camping.",
@@ -1239,7 +1242,7 @@
  {
   "slug": "best-edc-knife-under-50",
   "title": "Best Pocket Knife Under $50 (2026): Simple Folders That Last",
-  "description": "The best pocket knives under $50 with today's prices: Opinel No.08 ($23), Gerber Paraframe I ($31.99) and SENCUT Tauron ($46.50), plus folders worth stretching for.",
+  "description": "The best pocket knives under $50 with prices checked Dec 30: Opinel No.08 ($23), Gerber Paraframe I ($31.99) and SENCUT Tauron ($46.50), plus folders worth stretching for.",
   "date": "2026-11-16",
   "tag": "Knives",
   "answer": "SENCUT raised its prices, so four of its five knives here are now over $50 and sit in Worth stretching for. Under $50 today: the Opinel No.08 at $23, the Gerber Paraframe I from $31.99 and the SENCUT Tauron at $46.50, each at the brand's own store on Dec 25, 2026. The Buck 110 LT shows no price on Buck's page today.",
@@ -1247,7 +1250,7 @@
    {
     "h2": "Compared at a glance",
     "paras": [
-     "Prices are from each brand's own store, checked Dec 25, 2026."
+     "Prices are from each brand's own store, checked Dec 30, 2026. Gerber's $31.99 is a sale price on the plain edge; its list price is $39.99, the same as the serrated version."
     ],
     "table": {
      "head": [
@@ -1291,7 +1294,7 @@
    {
     "h2": "Slim locking folder",
     "paras": [
-     "The Paraframe I is a thin open-frame folder that disappears in a pocket. Gerber sells a plain edge for $31.99 and a serrated one for $39.99."
+     "The Paraframe I is a thin open-frame folder that disappears in a pocket. On Dec 30 Gerber had the plain edge on sale at $31.99 (list $39.99) and the serrated one at $39.99."
     ],
     "products": [
      "gerber-paraframe-1"
@@ -1309,7 +1312,7 @@
    {
     "h2": "Worth stretching for (over $50)",
     "paras": [
-     "SENCUT's prices went up: the ArcBlast is now $55, the Sachse $53.50 and the Squiggy $56.50 at SENCUT. The Serene is $55 but showed as out of stock on Dec 25.",
+     "SENCUT's prices went up: the ArcBlast is $55 at SENCUT (checked Dec 30), and on Dec 25 the Sachse was $53.50 and the Squiggy $56.50. The Serene was $55 but showed as out of stock on Dec 25.",
      "The Spyderco Tenacious lists at $91 at Spyderco. Comparing it with the Kershaw Leek? See [Spyderco Tenacious vs Kershaw Leek](/blog/spyderco-tenacious-vs-kershaw-leek/)."
     ],
     "products": [
@@ -1335,6 +1338,10 @@
   ],
   "faq": [
    {
+    "q": "What's the best pocket knife under $30?",
+    "a": "The Opinel No.08 in stainless, $23 at Opinel USA on Dec 30: a 3.3 inch blade, a beech handle and a locking ring, from a French maker that has made the same shape for generations."
+   },
+   {
     "q": "What blade length is best for EDC?",
     "a": "Somewhere between 2.5 and 3.5 inches suits most everyday tasks. Under 3 inches is the most widely accepted size."
    },
@@ -1352,9 +1359,9 @@
    "best-edc-gifts-2026",
    "how-to-build-an-edc-kit"
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "seo_title": "Best Pocket Knife Under $50 (2026): Simple Folders That Last | True EDC",
-  "quick": "Pick the Opinel No.08 ($23) for a light, simple blade, the Gerber Paraframe I ($31.99) for a slim locking folder, and the SENCUT Tauron ($46.50) if you want a bigger D2 blade."
+  "quick": "Pick the Opinel No.08 ($23) for a light, simple blade, the Gerber Paraframe I ($31.99) for a slim locking folder, or the SENCUT Tauron ($46.50) for a larger D2 blade."
  },
  {
   "slug": "best-keychain-flashlight",
@@ -1619,7 +1626,8 @@
     "paras": [
      "A step up with real pliers or drivers, still small enough for a front pocket.",
      "Not sure which Leatherman fits you? See [which Leatherman to buy](/blog/which-leatherman-to-buy/).",
-     "Skeletool or Skeletool CX? See [what the extra $10 buys](/blog/leatherman-skeletool-vs-skeletool-cx/)."
+     "Skeletool or Skeletool CX? See [what the extra $10 buys](/blog/leatherman-skeletool-vs-skeletool-cx/).",
+     "Bond or Wingman? See [two $49.95 Leathermans compared](/blog/leatherman-bond-vs-wingman/)."
     ],
     "products": [
      "leatherman-rev",
@@ -1636,7 +1644,8 @@
      "Weighing a small Leatherman against the Wave+? See [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/).",
      "Choosing between mid-size and heavy duty? See [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/).",
      "Want a saw in a compact body? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/).",
-     "Rebar or Wave+? See [Leatherman Rebar vs Wave+](/blog/leatherman-rebar-vs-wave-plus/)."
+     "Rebar or Wave+? See [Leatherman Rebar vs Wave+](/blog/leatherman-rebar-vs-wave-plus/).",
+     "Rebar or Surge? See [Leatherman Surge vs Rebar](/blog/leatherman-surge-vs-rebar/)."
     ],
     "products": [
      "leatherman-rebar",
@@ -2455,7 +2464,8 @@
     "paras": [
      "**Pick the Wave+** for everyday carry, home repairs and most people.",
      "**Pick the Surge** for trades, farm and truck use, where the extra tools matter more than 4 oz.",
-     "Want something lighter? See [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/), [which Leatherman to buy](/blog/which-leatherman-to-buy/) or [multitools by budget](/blog/best-pocket-multitool/)."
+     "Want something lighter? See [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/), [Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/), [Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/), [which Leatherman to buy](/blog/which-leatherman-to-buy/) or [multitools by budget](/blog/best-pocket-multitool/).",
+     "Surge or Rebar? See [Leatherman Surge vs Rebar](/blog/leatherman-surge-vs-rebar/)."
     ]
    }
   ],
@@ -2474,10 +2484,10 @@
    }
   ],
   "related": [
+   "leatherman-surge-vs-rebar",
    "leatherman-wingman-vs-surge",
    "leatherman-rev-vs-wave-plus",
-   "leatherman-signal-vs-wave-plus",
-   "which-leatherman-to-buy"
+   "leatherman-signal-vs-wave-plus"
   ]
  },
  {
@@ -2572,7 +2582,8 @@
     "paras": [
      "**Pick the Rebar** for home, work and electrical jobs, and to save $50.",
      "**Pick the Signal** for camping and hiking, where a fire starter and whistle matter.",
-     "Comparing more? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/), [gifts for hikers and campers](/blog/gifts-for-hikers-and-campers/) or [which Leatherman to buy](/blog/which-leatherman-to-buy/)."
+     "Comparing more? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [Signal vs Wave+](/blog/leatherman-signal-vs-wave-plus/), [gifts for hikers and campers](/blog/gifts-for-hikers-and-campers/) or [which Leatherman to buy](/blog/which-leatherman-to-buy/).",
+     "Rebar or Surge? See [Leatherman Surge vs Rebar](/blog/leatherman-surge-vs-rebar/)."
     ]
    }
   ],
@@ -2591,10 +2602,10 @@
    }
   ],
   "related": [
+   "leatherman-surge-vs-rebar",
    "leatherman-rev-vs-rebar-vs-bond",
    "leatherman-signal-vs-wave-plus",
-   "gifts-for-hikers-and-campers",
-   "which-leatherman-to-buy"
+   "gifts-for-hikers-and-campers"
   ]
  },
  {
@@ -2828,6 +2839,239 @@
    "leatherman-rev-vs-rebar-vs-bond",
    "leatherman-rev-vs-wave-plus",
    "leatherman-wingman-vs-wave-plus",
+   "which-leatherman-to-buy"
+  ]
+ },
+ {
+  "slug": "leatherman-bond-vs-wingman",
+  "title": "Leatherman Bond vs Wingman: Two $49.95 Leathermans, Two Different Ideas",
+  "seo_title": "Leatherman Bond vs Wingman (2026) | True EDC",
+  "description": "Leatherman Bond vs Wingman: both $49.95. The Bond keeps the classic PST layout with an awl at 5.8 oz; the Wingman adds spring-action pliers, scissors and a locking blade at 7 oz. Leatherman's specs side by side.",
+  "date": "2026-12-30",
+  "tag": "Comparison",
+  "quick": "Pick the Bond ($49.95 in stainless) for the classic PST layout with an awl and a plain 420HC blade at 5.8 oz. Pick the Wingman ($49.95) for spring-action pliers and scissors and a locking combo blade, at 7 oz.",
+  "answer": "Leatherman lists both at $49.95 with 14 tools. The Bond is 4 in closed and 5.8 oz, with pliers, hard-wire and regular wire cutters, a wire stripper, a 420HC blade, an awl, a file, three screwdrivers and an 8 in ruler, and nothing locks. The Wingman is 3.8 in closed and 7 oz, with spring-action pliers, wire cutters and scissors, a 420HC combo knife that locks, a package opener and three screwdrivers.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Same price, same count of 14 tools, but they're built around different ideas. The Bond is Leatherman's take on its first tool: simple, light and with an awl. The Wingman is the modern budget tool: springs on the pliers and scissors, a pocket clip and a blade that locks.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 30, 2026. Write-ups elsewhere may show older prices."
+    ],
+    "products": [
+     "leatherman-bond",
+     "leatherman-wingman"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Bond",
+      "Wingman"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$49.95 stainless",
+       "$49.95"
+      ],
+      [
+       "Tools",
+       "14",
+       "14"
+      ],
+      [
+       "Weight",
+       "5.8 oz",
+       "7 oz"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "3.8 in"
+      ],
+      [
+       "Only on this one",
+       "Awl, hard-wire cutters, 8 in ruler",
+       "Scissors, package opener, spring pliers"
+      ],
+      [
+       "What locks",
+       "Nothing",
+       "The blade"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Same price, two different ideas",
+    "paras": [
+     "Leatherman says the Bond is inspired by Tim Leatherman's original Pocket Survival Tool. It has a lanyard ring, and a pocket clip can be added but is sold separately.",
+     "The Wingman comes with a replaceable pocket clip, and Leatherman lists its knife and other features as reachable from outside with one hand."
+    ]
+   },
+   {
+    "h2": "Spring pliers and scissors vs an awl",
+    "paras": [
+     "The Wingman's needlenose pliers, wire cutters and scissors are spring-action, so they open on their own after each squeeze. Leatherman pitches that as less hand fatigue. It also has a package opener for boxes and tape.",
+     "The Bond has no scissors. In their place it has an awl for starting holes and a longer 8 in ruler, plus a separate hard-wire cutter."
+    ]
+   },
+   {
+    "h2": "Locks: what each one does",
+    "paras": [
+     "Leatherman lists the Wingman's blade as locking; its other tools don't lock.",
+     "The Bond has no locks at all, like the old PST. Fold it carefully, and don't push hard on the blade or screwdrivers in the closing direction."
+    ]
+   },
+   {
+    "h2": "Size, weight and colors",
+    "paras": [
+     "The Bond is the lighter tool at 5.8 oz against 7 oz, though it's a touch longer closed: 4 in against 3.8 in.",
+     "The Bond is $49.95 in stainless and $59.95 in Heathered Cranberry; Burnt Sienna and Mossy Slate showed as sold out on Dec 30. The Wingman comes in stainless at $49.95. Both carry Leatherman's 25-year limited warranty."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Bond** for a light first Leatherman, a gift, or a drawer tool you'll use for screws, wire and opening things.",
+     "**Pick the Wingman** if you cut tape, tags and packaging and want scissors, a pocket clip and a blade that locks.",
+     "Comparing more? See [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/), [which Leatherman to buy](/blog/which-leatherman-to-buy/), [multitools by budget](/blog/best-pocket-multitool/), [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/) or [Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Leatherman Bond have scissors?",
+    "a": "No. The Bond has an awl, a file, three screwdrivers and an 8 in ruler but no scissors. The Wingman has spring-action scissors."
+   },
+   {
+    "q": "Does the Leatherman Bond lock?",
+    "a": "No. Leatherman lists no blade or tool locks on the Bond. The Wingman's blade locks."
+   },
+   {
+    "q": "What's the best Leatherman under $50?",
+    "a": "At Dec 30 prices, the Bond and Wingman are both $49.95 and the Rev is $44.95. Pick the Bond for an awl and a light tool, the Wingman for scissors and a locking blade."
+   }
+  ],
+  "related": [
+   "leatherman-rev-vs-rebar-vs-bond",
+   "which-leatherman-to-buy",
+   "best-pocket-multitool",
+   "leatherman-wingman-vs-surge"
+  ]
+ },
+ {
+  "slug": "leatherman-surge-vs-rebar",
+  "title": "Leatherman Surge vs Rebar: What the Extra $60 Buys",
+  "seo_title": "Leatherman Surge vs Rebar (2026) | True EDC",
+  "description": "Leatherman Surge vs Rebar: the $99.95 Rebar at 6.65 oz with two knives, a saw and an awl, or the $159.95 Surge at 12.5 oz that adds scissors, bit drivers, a stranded-wire cutter and a blade exchanger.",
+  "date": "2026-12-30",
+  "tag": "Comparison",
+  "quick": "Pick the Rebar ($99.95) for a 6.65 oz work tool with two knives, a saw and an awl. Pick the Surge ($159.95) if you also want scissors, bit drivers, a stranded-wire cutter and a blade exchanger, and don't mind 12.5 oz.",
+  "answer": "Leatherman lists the Rebar at $99.95: 17 tools, 4 in closed, 6.65 oz. The Surge is $159.95: 21 tools, 4.5 in closed, 12.5 oz. Both have plain and serrated 420HC knives, a saw, an awl, a crimper and replaceable wire cutters, and on both every tool but the plier head locks. The Surge adds spring-action scissors, a stranded-wire cutter, a diamond file, a large bit driver and a blade exchanger.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are Leatherman's heavy-use tools, and the Surge is basically a Rebar with more on it: scissors, bits, a diamond file and a blade exchanger. It's also nearly twice the weight.",
+     "Prices and specs are from Leatherman's own product pages, checked Dec 30, 2026. Leatherman's site showed a 20% off offer on select best sellers, applied at checkout, on Dec 30. The prices here are before any discount."
+    ],
+    "products": [
+     "leatherman-rebar",
+     "leatherman-surge"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Rebar",
+      "Surge"
+     ],
+     "rows": [
+      [
+       "Price (Leatherman)",
+       "$99.95",
+       "$159.95"
+      ],
+      [
+       "Tools",
+       "17",
+       "21"
+      ],
+      [
+       "Weight",
+       "6.65 oz",
+       "12.5 oz"
+      ],
+      [
+       "Closed length",
+       "4 in",
+       "4.5 in"
+      ],
+      [
+       "Scissors",
+       "None",
+       "Spring-action"
+      ],
+      [
+       "Bit driver",
+       "None",
+       "Large bit driver"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "What both share",
+    "paras": [
+     "Needlenose and regular pliers, replaceable wire and hard-wire cutters, a crimper and wire stripper, plain and serrated 420HC knives, a saw, an awl, an 8 in ruler, can and bottle openers and a wood/metal file. On both, every tool but the plier head locks."
+    ]
+   },
+   {
+    "h2": "What the extra $60 buys",
+    "paras": [
+     "The Surge adds spring-action scissors, a stranded-wire cutter, a diamond-coated file, a large bit driver and a blade exchanger that Leatherman says swaps between a saw and a file.",
+     "The Rebar has fixed screwdrivers and no scissors or bit driver."
+    ]
+   },
+   {
+    "h2": "6.65 oz vs 12.5 oz",
+    "paras": [
+     "This is the real trade. The Rebar weighs 6.65 oz and closes to 4 in, so it still works in a pocket. The Surge weighs 12.5 oz and closes to 4.5 in, which is belt, bag or truck territory for most people."
+    ]
+   },
+   {
+    "h2": "Price and warranty",
+    "paras": [
+     "At Dec 30 prices the Surge costs $60 more: $159.95 against $99.95. The Rebar came in 6 colors and the Surge in black and stainless. Both carry Leatherman's 25-year limited warranty. Neither can go in a US carry-on bag, since both have blades."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Rebar** for a lighter work tool you can still pocket, if you don't need scissors or bits.",
+     "**Pick the Surge** for trade, farm or truck use where scissors, bit drivers and a stranded-wire cutter earn their weight.",
+     "Comparing more? See [Surge vs Wave+](/blog/leatherman-surge-vs-wave-plus/), [Rebar vs Wave+](/blog/leatherman-rebar-vs-wave-plus/), [Signal vs Rebar](/blog/leatherman-signal-vs-rebar/), [Wingman vs Surge](/blog/leatherman-wingman-vs-surge/) or [which Leatherman to buy](/blog/which-leatherman-to-buy/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does the Leatherman Rebar have scissors or a bit driver?",
+    "a": "No. The Rebar has fixed screwdrivers and no scissors. The Surge has spring-action scissors and a large bit driver."
+   },
+   {
+    "q": "Is the Surge too heavy to carry every day?",
+    "a": "At 12.5 oz, most people carry it on a belt or keep it in a bag or truck. The Rebar is 6.65 oz."
+   },
+   {
+    "q": "Do the Surge and Rebar both have an awl?",
+    "a": "Yes. Both have an awl."
+   }
+  ],
+  "related": [
+   "leatherman-surge-vs-wave-plus",
+   "leatherman-rebar-vs-wave-plus",
+   "leatherman-signal-vs-rebar",
    "which-leatherman-to-buy"
   ]
  }

@@ -27,7 +27,7 @@
   "brand": "Nitecore",
   "category": "Flashlight",
   "price": 24.99,
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "facts": [
    "45 lumens white plus a 500mW UV light",
    "Red and blue signal light",
@@ -44,7 +44,7 @@
    "awin_mid": 81173,
    "url": "https://nitecorestore.com/products/nitecore-thumb-leo-uv-usb-rechargeable-led-keychain-light",
    "price": 24.99,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   }
  },
  {
@@ -243,7 +243,7 @@
   "category": "Knife",
   "asin": "B000UGYWTO",
   "price": 23.0,
-  "checked": "2026-12-25",
+  "checked": "2026-12-30",
   "facts": [
    "3.3 inch Sandvik 12C27 stainless blade",
    "Beech wood handle",
@@ -267,7 +267,7 @@
   "brand": "SENCUT",
   "category": "Knife",
   "price": 46.5,
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "facts": [
    "3.48 inch D2 steel blade, stonewashed",
    "Black G10 handle",
@@ -284,7 +284,7 @@
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-tauron-s25060-1",
    "price": 46.5,
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   }
  },
  {
@@ -294,9 +294,9 @@
   "category": "Knife",
   "asin": "B000U7LU20",
   "price": 31.99,
-  "checked": "2026-12-25",
+  "checked": "2026-12-30",
   "facts": [
-   "3 inch partly serrated stainless blade",
+   "3 inch stainless blade, plain or partly serrated",
    "Open stainless frame lock",
    "Pocket clip"
   ],
@@ -314,7 +314,7 @@
   "brand": "SENCUT",
   "category": "Knife",
   "price": 55.0,
-  "checked": "2026-12-25",
+  "checked": "2026-12-30",
   "facts": [
    "2.98 inch 9Cr18MoV stainless blade",
    "Silver aluminum handle, under 3 ounces",
@@ -331,7 +331,7 @@
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-arcblast-s22043b-2",
    "price": 55.0,
-   "checked": "2026-12-25"
+   "checked": "2026-12-30"
   }
  },
  {
@@ -590,7 +590,7 @@
    "Nothing locks, in the style of the old PST"
   ],
   "pitch": "A simple, made-in-Portland Leatherman modeled on the original PST: pliers, cutters, a 420HC blade, an awl and a ruler, with no locks to fuss with.",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "id": "leatherman-rebar",
@@ -605,7 +605,7 @@
    "Every tool locks into place"
   ],
   "pitch": "The working Leatherman in a compact size: a saw, plain and serrated blades, replaceable wire cutters and an electrical crimper, and every tool locks open.",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "id": "leatherman-wingman",
@@ -620,7 +620,7 @@
    "3.8 in closed, locking blade"
   ],
   "pitch": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
   "image_author": "GerifalteDelSabana",
@@ -663,7 +663,7 @@
    "12.5 oz, 4.5 in closed"
   ],
   "pitch": "Leatherman's heavy-duty full-size tool. It adds a saw, a large bit driver, replaceable wire cutters and a blade exchanger, and nearly every tool locks open.",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "id": "leatherman-skeletool",

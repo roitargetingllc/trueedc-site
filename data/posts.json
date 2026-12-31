@@ -138,7 +138,8 @@
     "paras": [
      "**Pick the Tenacious** for more blade, a grippy handle and the lower price.",
      "**Pick the Leek** for a slim, light knife that opens fast and is made in the USA.",
-     "Want to spend less? See our [best pocket knives under $50](/blog/best-edc-knife-under-50/), all of our [knife picks](/gear/knives/) or [splurge-worthy gear](/budget/splurge/)."
+     "Want to spend less? See our [best pocket knives under $50](/blog/best-edc-knife-under-50/), all of our [knife picks](/gear/knives/) or [splurge-worthy gear](/budget/splurge/).",
+     "Want a D2 folder under $50 instead? See [Spyderco Tenacious vs SENCUT Tauron](/blog/spyderco-tenacious-vs-sencut-tauron/)."
     ]
    }
   ],
@@ -157,6 +158,7 @@
    }
   ],
   "related": [
+   "spyderco-tenacious-vs-sencut-tauron",
    "best-edc-knife-under-50",
    "how-to-build-an-edc-kit",
    "best-edc-gifts-for-dads"
@@ -665,18 +667,18 @@
  },
  {
   "slug": "which-leatherman-to-buy",
-  "title": "Which Leatherman to Buy (2026): Rev vs Wingman vs Sidekick, by Budget",
-  "description": "Which Leatherman to buy: Rev ($44.95), Wingman ($49.95) or Sidekick ($69.95), with Leatherman's own prices and weights, plus the Skeletool and Signal.",
+  "title": "Which Leatherman to Buy (2027): Rev, Wingman, Sidekick and More by Budget",
+  "description": "Which Leatherman to buy: Rev ($44.95), Wingman ($49.95) or Sidekick ($69.95), with Leatherman's own prices and weights checked Dec 31, plus the Skeletool, Signal, Bond and bigger tools.",
   "date": "2026-11-19",
   "tag": "Multitools",
-  "answer": "At Leatherman's store on Dec 26, 2026 the Rev is $44.95, the Wingman $49.95 and the Sidekick $69.95. All three have 14 tools, a locking 2.6 in blade and a 3.8 in closed length. The Sidekick adds a saw, the Wingman adds spring scissors, and the Rev is the lightest at 5.9 oz.",
+  "answer": "At Leatherman's store on Dec 31, 2026 the Rev is $44.95, the Wingman $49.95 and the Sidekick $69.95. All three have 14 tools, a locking 2.6 in blade and a 3.8 in closed length. The Sidekick adds a saw, a serrated blade and spring pliers, the Wingman adds spring pliers and scissors, and the Rev is the lightest at 5.9 oz.",
   "sections": [
    {
     "h2": "The short version",
     "paras": [
      "Every full-size Leatherman has pliers, wire cutters, a knife and screwdrivers. What changes from model to model is how many extras you get, how heavy the tool is, and whether you can reach the blades without opening the handles.",
      "Leatherman lists a 25-year warranty on all of the tools below, so the choice is about fit, not about which one will last.",
-     "Prices and specs below are from Leatherman's own product pages, checked Dec 26, 2026."
+     "Prices and specs below are from Leatherman's own product pages, checked Dec 31, 2026."
     ],
     "table": {
      "head": [
@@ -693,28 +695,34 @@
        "$69.95"
       ],
       [
-       "Tools",
-       "14",
-       "14",
-       "14"
-      ],
-      [
        "Weight",
        "5.9 oz",
        "7 oz",
        "7 oz"
       ],
       [
-       "Standout",
-       "Lightest, no springs",
-       "Spring scissors",
-       "Saw"
+       "Scissors",
+       "No",
+       "Yes, spring",
+       "No"
+      ],
+      [
+       "Saw",
+       "No",
+       "No",
+       "Yes"
+      ],
+      [
+       "Spring pliers",
+       "No",
+       "Yes",
+       "Yes"
       ],
       [
        "Blade",
        "2.6 in, locks",
        "2.6 in, locks",
-       "2.6 in, locks"
+       "2.6 in plain + serrated"
       ]
      ]
     }
@@ -731,7 +739,8 @@
    {
     "h2": "Spending less: Wingman or Rev",
     "paras": [
-     "Both have 14 tools and both sit under $50 at Leatherman's own store. The Wingman's pliers and scissors are spring-loaded, so they open on their own, which makes it feel like a more expensive tool. The Rev skips the scissors and the springs. If you just want real pliers for the least money, get the Rev. If you'll use it every day, the Wingman is worth the small step up."
+     "Both have 14 tools and both sit under $50 at Leatherman's own store. The Wingman's pliers and scissors are spring-loaded, so they open on their own, which makes it feel like a more expensive tool. The Rev skips the scissors and the springs. If you just want real pliers for the least money, get the Rev. If you'll use it every day, the Wingman is worth the small step up.",
+     "Bond or Wingman at the same $49.95? See [Leatherman Bond vs Wingman](/blog/leatherman-bond-vs-wingman/)."
     ],
     "products": [
      "leatherman-wingman",
@@ -779,11 +788,16 @@
      "If you're torn between a small tool and the Wave+, we compare them in [Leatherman Rev vs Wave+](/blog/leatherman-rev-vs-wave-plus/) and [Leatherman Wingman vs Wave+](/blog/leatherman-wingman-vs-wave-plus/).",
      "Weighing the Surge against a lighter tool? See [Leatherman Wingman vs Surge](/blog/leatherman-wingman-vs-surge/), or [Skeletool vs Wingman vs Sidekick](/blog/leatherman-skeletool-vs-wingman-vs-sidekick/) for the mid-size picks.",
      "Between the Rev and the Wave+ sits the Rebar: see [Rev vs Rebar vs Bond](/blog/leatherman-rev-vs-rebar-vs-bond/).",
-     "Want something for your keys instead? See [Leatherman Micra vs Victorinox Classic SD](/blog/leatherman-micra-vs-victorinox-classic-sd/)."
+     "Want something for your keys instead? See [Leatherman Micra vs Victorinox Classic SD](/blog/leatherman-micra-vs-victorinox-classic-sd/).",
+     "Choosing between Leatherman's work tools? See [Surge vs Rebar](/blog/leatherman-surge-vs-rebar/)."
     ]
    }
   ],
   "faq": [
+   {
+    "q": "Rev or Sidekick?",
+    "a": "The Sidekick if you'd use a saw or a serrated blade; it also has spring-action pliers and costs $69.95. The Rev is $44.95 and 1.1 oz lighter at 5.9 oz."
+   },
    {
     "q": "What is the most popular Leatherman?",
     "a": "The Wave+ is the best-known full-size model. For a first Leatherman, the Sidekick gives you outside-opening blades, a saw and spring-loaded pliers for less."
@@ -815,9 +829,9 @@
    "leatherman-rev-vs-rebar-vs-bond",
    "leatherman-wingman-vs-surge"
   ],
-  "seo_title": "Which Leatherman to Buy (2026): Rev vs Wingman vs Sidekick | True EDC",
-  "quick": "Pick the Sidekick for most people, the Rev ($44.95) or Wingman ($49.95) to spend less, the Skeletool to carry light, and the Signal for camping.",
-  "updated": "2026-12-26"
+  "seo_title": "Which Leatherman to Buy (2027): Rev, Wingman, Sidekick | True EDC",
+  "quick": "Pick the Rev ($44.95) for the lightest 5.9 oz tool, the Wingman ($49.95) for scissors and spring pliers, or the Sidekick ($69.95) for a saw and a serrated blade.",
+  "updated": "2026-12-31"
  },
  {
   "slug": "secret-santa-gifts-under-25",
@@ -923,7 +937,8 @@
    {
     "h2": "A watch that doesn't need babying",
     "paras": [
-     "The square G-Shock is built to take knocks and is water resistant to 200 meters. The solar GW-M5610U charges from light, so it never needs a battery swap on a long trip."
+     "The square G-Shock is built to take knocks and is water resistant to 200 meters. The solar GW-M5610U charges from light, so it never needs a battery swap on a long trip.",
+     "Torn between two Casios? See [F-91W vs G-Shock DW-5600UE](/blog/casio-f91w-vs-g-shock-dw5600/)."
     ],
     "products": [
      "gshock-dw5600ue",
@@ -965,6 +980,7 @@
    }
   ],
   "related": [
+   "casio-f91w-vs-g-shock-dw5600",
    "best-edc-gifts-2026",
    "edc-flashlight-vs-headlamp"
   ],
@@ -1303,7 +1319,8 @@
    {
     "h2": "Bigger blade for outdoor and yard work",
     "paras": [
-     "A blade around 3.5 inches gives more reach for camping, gardening and breaking down cardboard. The Tauron is the one SENCUT still sells under $50, at $46.50."
+     "A blade around 3.5 inches gives more reach for camping, gardening and breaking down cardboard. The Tauron is the one SENCUT still sells under $50, at $46.50.",
+     "How does the Tauron stack up against a Spyderco? See [Tenacious vs Tauron](/blog/spyderco-tenacious-vs-sencut-tauron/)."
     ],
     "products": [
      "sencut-tauron"
@@ -1355,6 +1372,7 @@
    }
   ],
   "related": [
+   "spyderco-tenacious-vs-sencut-tauron",
    "spyderco-tenacious-vs-kershaw-leek",
    "best-edc-gifts-2026",
    "how-to-build-an-edc-kit"
@@ -1735,7 +1753,8 @@
     "h2": "How to pick",
     "paras": [
      "Think about what he already does. A dad who fixes things wants pliers and drivers. A dad who walks the dog at night wants a light. A dad who still writes lists wants a pen that always works. Check local knife laws before gifting a blade.",
-     "A dad who fishes wants pliers that cut braided line. See [EDC for fishing](/blog/edc-for-fishing/)."
+     "A dad who fishes wants pliers that cut braided line. See [EDC for fishing](/blog/edc-for-fishing/).",
+     "Picking a Casio? See [F-91W vs G-Shock DW-5600UE](/blog/casio-f91w-vs-g-shock-dw5600/)."
     ]
    }
   ],
@@ -1754,6 +1773,7 @@
    }
   ],
   "related": [
+   "casio-f91w-vs-g-shock-dw5600",
    "leatherman-rev-vs-wave-plus",
    "best-edc-gifts-2026",
    "edc-stocking-stuffers-under-25"
@@ -1789,7 +1809,8 @@
    {
     "h2": "Built to take knocks: G-Shock",
     "paras": [
-     "The square G-Shock is shock resistant and water resistant to 200 meters. The [solar, atomic-time version](/blog/gifts-for-hikers-and-campers/) charges from light and sets its own time."
+     "The square G-Shock is shock resistant and water resistant to 200 meters. The [solar, atomic-time version](/blog/gifts-for-hikers-and-campers/) charges from light and sets its own time.",
+     "F-91W or square G-Shock? See [Casio F-91W vs G-Shock DW-5600UE](/blog/casio-f91w-vs-g-shock-dw5600/)."
     ],
     "products": [
      "gshock-dw5600ue",
@@ -1831,6 +1852,7 @@
    }
   ],
   "related": [
+   "casio-f91w-vs-g-shock-dw5600",
    "best-edc-gifts-for-dads",
    "best-edc-gifts-2026",
    "gear/watches"
@@ -3073,6 +3095,238 @@
    "leatherman-rebar-vs-wave-plus",
    "leatherman-signal-vs-rebar",
    "which-leatherman-to-buy"
+  ]
+ },
+ {
+  "slug": "spyderco-tenacious-vs-sencut-tauron",
+  "title": "Spyderco Tenacious vs SENCUT Tauron: A Classic Folder or a $46.50 D2 Knife?",
+  "seo_title": "Spyderco Tenacious vs SENCUT Tauron (2026) | True EDC",
+  "description": "Spyderco Tenacious vs SENCUT Tauron: the $46.50 Tauron has a 3.48 in D2 blade and a flipper at 3.84 oz; the Tenacious ($91 list at Spyderco) has a 3.39 in 8Cr13MoV blade and Spyderco's round hole at 4.2 oz. Brand specs side by side.",
+  "date": "2026-12-31",
+  "tag": "Comparison",
+  "quick": "Pick the SENCUT Tauron ($46.50) for a slightly longer D2 blade and a flipper at 3.84 oz. Pick the Spyderco Tenacious ($91 list at Spyderco) for Spyderco's round-hole opener and a 3.39 in 8Cr13MoV blade at 4.2 oz.",
+  "answer": "SENCUT lists the Tauron at $46.50: a 3.48 in stonewashed D2 blade, 4.52 in closed, 3.84 oz, black G10 scales, a flipper and thumb stud on a ceramic ball-bearing pivot, and a liner lock. Spyderco lists the Tenacious G-10 at $91: a 3.39 in 8Cr13MoV blade, 4.38 in closed, 4.2 oz, G-10 scales over skeletonized steel liners, the Trademark Round Hole and a LinerLock. It showed as unavailable in Spyderco's own store on Dec 31.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are mid-size liner-lock folders with G10 handles and blades a little under 3.5 in. The Tauron is cheaper and lighter and uses D2 steel. The Tenacious is Spyderco's long-running value folder, with its round thumb hole and a four-position clip.",
+     "Prices and specs are from SENCUT's and Spyderco's own product pages, checked Dec 31, 2026. The Tenacious was listed at $91 but showed as unavailable at Spyderco's store that day; other dealers may have it."
+    ],
+    "products": [
+     "sencut-tauron",
+     "spyderco-tenacious"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Tauron",
+      "Tenacious G-10"
+     ],
+     "rows": [
+      [
+       "Price (brand store)",
+       "$46.50",
+       "$91 list"
+      ],
+      [
+       "Blade",
+       "3.48 in D2",
+       "3.39 in 8Cr13MoV"
+      ],
+      [
+       "Weight",
+       "3.84 oz",
+       "4.2 oz"
+      ],
+      [
+       "Closed length",
+       "4.52 in",
+       "4.38 in"
+      ],
+      [
+       "Opening",
+       "Flipper or thumb stud",
+       "Round thumb hole"
+      ],
+      [
+       "Lock",
+       "Liner lock",
+       "LinerLock"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "D2 vs 8Cr13MoV in plain words",
+    "paras": [
+     "D2 is a tool steel that holds an edge well, but it has less chromium than a true stainless, so it can spot if you put it away wet. Wipe it dry after messy jobs.",
+     "8Cr13MoV is a budget stainless steel. It's easy to sharpen and resists rust well, but it needs a touch-up sooner than D2."
+    ]
+   },
+   {
+    "h2": "Opening: round hole vs flipper",
+    "paras": [
+     "The Tenacious opens with Spyderco's Trademark Round Hole, which works with either thumb, gloves on or off.",
+     "The Tauron has a flipper tab and a thumb stud on a ceramic ball-bearing pivot, so it can be flicked open with a finger or opened with the thumb."
+    ]
+   },
+   {
+    "h2": "Size and weight in the pocket",
+    "paras": [
+     "The Tauron is 4.52 in closed and 3.84 oz. The Tenacious is 4.38 in closed and 4.2 oz, so it's a touch shorter but heavier, with steel liners running the length of the handle.",
+     "The Tenacious's clip can be moved to four positions for left or right hand and tip-up or tip-down carry. The Tauron's clip swaps left or right."
+    ]
+   },
+   {
+    "h2": "Price: $46.50 vs $91",
+    "paras": [
+     "At brand prices on Dec 31 the Tauron costs about half as much. Spyderco's list price for the plain G-10 Tenacious was $91, or $97 with a black blade, and all versions showed as unavailable in Spyderco's own store."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the Tauron** if you want the most blade steel for under $50 and like a flipper.",
+     "**Pick the Tenacious** if you want Spyderco's proven shape and round-hole opener, a stainless blade that's easy to care for, and don't mind paying more.",
+     "Comparing more? See [Tenacious vs Kershaw Leek](/blog/spyderco-tenacious-vs-kershaw-leek/), [the best pocket knives under $50](/blog/best-edc-knife-under-50/), [how to build an EDC kit](/blog/how-to-build-an-edc-kit/) or [what EDC means](/blog/what-is-edc/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is D2 better than 8Cr13MoV?",
+    "a": "D2 usually holds an edge longer. 8Cr13MoV is more rust resistant and easier to sharpen. For a knife that gets wet a lot, the stainless is less fuss."
+   },
+   {
+    "q": "Is there a Spyderco Tenacious alternative under $50?",
+    "a": "The SENCUT Tauron is $46.50 at SENCUT: a 3.48 in D2 blade, liner lock and G10 handle at 3.84 oz. It opens with a flipper instead of a round hole."
+   },
+   {
+    "q": "Do both knives lock?",
+    "a": "Yes. Both use a liner lock."
+   }
+  ],
+  "related": [
+   "spyderco-tenacious-vs-kershaw-leek",
+   "best-edc-knife-under-50",
+   "how-to-build-an-edc-kit",
+   "what-is-edc"
+  ]
+ },
+ {
+  "slug": "casio-f91w-vs-g-shock-dw5600",
+  "title": "Casio F-91W vs G-Shock DW-5600UE: 21 g or 200 m?",
+  "seo_title": "Casio F-91W vs G-Shock DW-5600UE (2026) | True EDC",
+  "description": "Casio F-91W vs G-Shock DW-5600UE: the $29.95 F-91W weighs 21 g with about 7 years of battery; the $99.95 DW-5600UE adds 200 m water resistance, shock resistance and a countdown timer at 52 g. Casio's specs side by side.",
+  "date": "2026-12-31",
+  "tag": "Comparison",
+  "quick": "Pick the F-91W for a 21 g watch with a 7 year battery that you forget is there. Pick the G-Shock DW-5600UE for 200 m water resistance, shock resistance and a countdown timer, at 52 g.",
+  "answer": "Casio lists the F-91W-1 at $29.95: 38.2 x 35.2 x 8.5 mm, 21 g, a resin case and glass, water resistant with no depth rating, and about 7 years on a CR2016. The G-Shock DW-5600UE-1 is $99.95: 48.9 x 42.8 x 13.4 mm, 52 g, mineral glass, shock resistant, 200 m water resistant, about 5 years on a CR2016, an LED backlight, a 1/100-second stopwatch and a countdown timer.",
+  "sections": [
+   {
+    "h2": "The short answer",
+    "paras": [
+     "Both are Casio digitals that run for years on one coin cell. The F-91W is the tiny, cheap classic. The DW-5600UE is the square G-Shock, bigger and heavier but built for water and knocks.",
+     "Prices and specs are from Casio's own US pages, checked Dec 31, 2026. The F-91W-1 showed \"Notify me\" there that day, so it was out of stock at Casio; the DW-5600UE-1 could be bought."
+    ],
+    "products": [
+     "casio-f91w",
+     "gshock-dw5600ue"
+    ],
+    "table": {
+     "head": [
+      "",
+      "F-91W-1",
+      "DW-5600UE-1"
+     ],
+     "rows": [
+      [
+       "Price (Casio US)",
+       "$29.95",
+       "$99.95"
+      ],
+      [
+       "Weight",
+       "21 g",
+       "52 g"
+      ],
+      [
+       "Case",
+       "38.2 x 35.2 x 8.5 mm",
+       "48.9 x 42.8 x 13.4 mm"
+      ],
+      [
+       "Water",
+       "Water resistant, no depth",
+       "200 m"
+      ],
+      [
+       "Shock resistant",
+       "No",
+       "Yes"
+      ],
+      [
+       "Battery",
+       "About 7 years, CR2016",
+       "About 5 years, CR2016"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Size and weight",
+    "paras": [
+     "The F-91W is 21 g and 8.5 mm thick, light enough to forget about and thin enough to slide under a cuff. The DW-5600UE is 52 g and 13.4 mm thick, still small for a G-Shock."
+    ]
+   },
+   {
+    "h2": "Water and knocks",
+    "paras": [
+     "Casio rates the F-91W only as water resistant, with no depth, so it's fine for rain and hand washing but not for swimming. The DW-5600UE is rated to 200 m and is shock resistant, which is the whole point of a G-Shock.",
+     "The F-91W has a resin crystal; the DW-5600UE has mineral glass set inside a raised resin bezel."
+    ]
+   },
+   {
+    "h2": "Battery and light",
+    "paras": [
+     "Both run on a CR2016. Casio estimates about 7 years for the F-91W and about 5 years for the DW-5600UE. Both have an LED light."
+    ]
+   },
+   {
+    "h2": "Alarms, stopwatch and timer",
+    "paras": [
+     "Both have a daily alarm and a 1/100-second stopwatch. The DW-5600UE adds a countdown timer, and Casio lists its accuracy at about 15 seconds a month."
+    ]
+   },
+   {
+    "h2": "Who should pick which",
+    "paras": [
+     "**Pick the F-91W** for a cheap, light daily watch you'll barely notice.",
+     "**Pick the DW-5600UE** for swimming, work sites, sport and anything rough.",
+     "More watches? See [the best EDC watch](/blog/best-edc-watch/), [gifts for hikers and campers](/blog/gifts-for-hikers-and-campers/) or [EDC gifts for dads](/blog/best-edc-gifts-for-dads/)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can you swim with a Casio F-91W?",
+    "a": "Casio rates it only as water resistant, with no depth, so it's not made for swimming. The G-Shock DW-5600UE is rated to 200 m."
+   },
+   {
+    "q": "Is the F-91W a G-Shock?",
+    "a": "No. It's in Casio's standard line. G-Shocks like the DW-5600UE are built to be shock resistant."
+   },
+   {
+    "q": "How long do the batteries last?",
+    "a": "Casio estimates about 7 years for the F-91W and about 5 years for the DW-5600UE, both on a CR2016."
+   }
+  ],
+  "related": [
+   "best-edc-watch",
+   "gifts-for-hikers-and-campers",
+   "best-edc-gifts-for-dads",
+   "what-is-edc"
   ]
  }
 ]

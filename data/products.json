@@ -95,7 +95,7 @@
   "category": "Watch",
   "asin": "B000GAWSDG",
   "price": 29.95,
-  "checked": "2026-12-27",
+  "checked": "2026-12-31",
   "facts": [
    "Digital watch with a resin strap, alarm and stopwatch",
    "About 7 years on one CR2016 battery, per Casio",
@@ -222,7 +222,7 @@
   "category": "Multitool",
   "asin": "B005DI2QTC",
   "price": 69.95,
-  "checked": "2026-12-26",
+  "checked": "2026-12-31",
   "facts": [
    "14 tools, including a saw",
    "Spring-action pliers, 7 oz",
@@ -267,10 +267,10 @@
   "brand": "SENCUT",
   "category": "Knife",
   "price": 46.5,
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "facts": [
-   "3.48 inch D2 steel blade, stonewashed",
-   "Black G10 handle",
+   "3.48 inch D2 steel blade, stonewashed, 3.84 oz",
+   "Black G10 handle, 4.52 in closed",
    "Flipper or thumb stud, ball-bearing pivot, liner lock"
   ],
   "pitch": "A full-size folder with a grippy G10 handle and a hard-wearing D2 blade, for camping, yard work and a lot of cardboard.",
@@ -284,7 +284,7 @@
    "awin_mid": 51423,
    "url": "https://www.sencut.com/products/sencut-tauron-s25060-1",
    "price": 46.5,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   }
  },
  {
@@ -341,7 +341,7 @@
   "category": "Knife",
   "asin": "B001EI7578",
   "price": 91.0,
-  "checked": "2026-12-25",
+  "checked": "2026-12-31",
   "facts": [
    "3.39 in 8Cr13MoV blade, 4.38 in closed",
    "G-10 handle, liner lock, 4.2 oz",
@@ -569,7 +569,7 @@
    "3.8 in closed, no scissors or springs"
   ],
   "pitch": "Leatherman's entry-level pocket tool. It has real pliers and drivers at a price that makes it an easy first Leatherman.",
-  "checked": "2026-12-29",
+  "checked": "2026-12-31",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leatherman_Rev_%2849114781097%29.jpg/960px-Leatherman_Rev_%2849114781097%29.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Rev_(49114781097).jpg",
   "image_author": "Olgierd",
@@ -620,7 +620,7 @@
    "3.8 in closed, locking blade"
   ],
   "pitch": "The value pick in Leatherman's full-size lineup. The spring-loaded pliers and scissors open on their own, which people notice the first time they use them.",
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Leatherman_Wingman%2C_folded.jpg/960px-Leatherman_Wingman%2C_folded.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wingman,_folded.jpg",
   "image_author": "GerifalteDelSabana",
@@ -641,7 +641,7 @@
    "8.5 oz, 4 in closed"
   ],
   "pitch": "Leatherman's best-known full-size tool. It adds a saw, spring scissors, a serrated blade and bit drivers to the pliers, and almost everything locks open.",
-  "checked": "2026-12-29",
+  "checked": "2026-12-31",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Leatherman_Wave.jpg",
   "image_page": "https://commons.wikimedia.org/wiki/File:Leatherman_Wave.jpg",
   "image_author": "Andy / Andrew Fogg",
@@ -736,12 +736,12 @@
   "brand": "Casio",
   "category": "Watch",
   "asin": "B0H2FNLT98",
-  "price": 80.57,
-  "checked": "2026-11-16",
+  "price": 99.95,
+  "checked": "2026-12-31",
   "facts": [
-   "Shock resistant",
-   "200M water resistant, LED backlight",
-   "5-year battery"
+   "Shock resistant, 200 m water resistant",
+   "LED backlight, countdown timer",
+   "About 5 years on one CR2016 battery, per Casio"
   ],
   "pitch": "The classic square G-Shock. It is built to take knocks, so it's the watch for people who work with their hands and don't want to baby a watch.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Casio_G-Shock_DW-5600E_wristwatch.jpg",
